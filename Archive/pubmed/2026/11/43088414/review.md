@@ -1,0 +1,91 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract, introduction, methods, results, discussion, acknowledgments)
+- **Assessment boundary** Scientific content, methodological soundness, evidence quality, and internal consistency of the reported findings
+- **Shared manuscript claim summary** The authors propose that PCK2 is a key hub gene in TSC-associated epilepsy, regulated by ATF4 under ER stress, and that carbamazepine may bind PCK2 as a potential additional mechanism of action
+- **Visible evidence base** Transcriptomic analyses of public datasets (GSE62019, GSE16969, GSE239412, GSE277844, GSE93325), WGCNA, differential expression, machine learning (Random Forest, SHAP), TF prediction databases, molecular docking, and 100 ns MD simulations
+- **Missing materials affecting confidence** Figures and tables referenced but not provided; supplementary tables (Table S1, S2, S3, S4) and figures (Figure S1, S2) not accessible; no experimental validation data; no raw data or code availability statement
+
+## Reviewer
+- **Overall assessment** This manuscript presents a bioinformatics-driven hypothesis that PCK2, under ATF4 regulation, links ER stress to metabolic dysfunction in TSC-related epilepsy, and that carbamazepine may directly bind PCK2. The analytical workflow is systematic and the authors demonstrate awareness of key limitations. However, the study is entirely computational and the central claims rest on indirect evidence. The inconsistency between the Methods section (which describes the yellow module as the disease-associated module) and the Results section (which refers to the green module for hub gene selection) is a substantive internal contradiction that undermines confidence in the analytical pipeline. The structural predictions and docking results, while technically plausible, lack experimental validation and the biological interpretation extends beyond what the data can support.
+- **Who would be interested in the results, and why** Researchers studying TSC pathophysiology, particularly those focused on mTORC1 downstream mechanisms and epilepsy. The metabolic angle (PCK2, mitochondrial carbon flux) may interest investigators working on neuronal metabolism and neurodegeneration. The drug repurposing hypothesis for carbamazepine could attract clinical researchers in epilepsy pharmacology. However, the purely computational nature of the findings limits the immediate utility for experimental or clinical audiences.
+- **Major strengths** The study addresses an important clinical problem (TSC-related epilepsy) with a clear hypothesis. The multi-dataset integration and cross-validation approach is methodologically sound. The use of multiple complementary bioinformatics tools (GSVA, WGCNA, RF, SHAP) is appropriate. The authors acknowledge limitations candidly and avoid overclaiming causal relationships. The structural analysis, while preliminary, follows a reasonable pipeline from structure prediction to MD simulation.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Internal consistency
+  - **Claim pointer** The manuscript claims that hub genes were selected from the disease-associated module identified by WGCNA, and that PCK2 was among these hub genes.
+  - **Evidence pointer** Section 2.3 (Methods) and Section 3.1 (Results); location not provided
+  - **Concern** The Methods section (2.3) states that modules with positive correlation coefficients were retained as hub modules, and Section 3.1 identifies the yellow module as having the highest correlation with TSC (r = 0.89). However, Section 3.3 states that hub genes were intersected with DEGs from the "green module" (Table S1). The manuscript does not explain why the green module was used instead of the yellow module, nor does it clarify the relationship between these modules.
+  - **Why it matters** This inconsistency directly affects the reproducibility and validity of the hub gene selection process. If the green module was not the disease-associated module identified in Section 3.1, the rationale for selecting PCK2 from it is unclear. This is a fundamental methodological issue that must be resolved before the central claim about PCK2 can be evaluated.
+  - **Resolution test** The authors must clarify which module was used for hub gene selection and why, and reconcile the discrepancy between the yellow and green module descriptions. If the green module was indeed the disease-associated module, the text in Section 3.1 must be corrected. If the yellow module was used, the Results section must be corrected.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The manuscript claims that carbamazepine binds PCK2 at Gly254, Gly255, and Ser257, forming a stable complex with a binding free energy of −37.61 kcal/mol.
+  - **Evidence pointer** Section 3.8 and Figure 5; location not provided
+  - **Concern** The binding free energy of −37.61 kcal/mol is reported without error estimates or replicate simulations. The manuscript does not state how many independent MD runs were performed, whether the MM/GBSA calculation was averaged over multiple trajectories, or what the standard deviation was. Additionally, the interaction analysis at 100 ns identifies hydrogen bonds with Ser257, Gly254, and Gly255, but the docking section (3.7) mentions interactions with Gly252 and Gly255, which is inconsistent.
+  - **Why it matters** The claim of a stable carbamazepine-PCK2 interaction is a central finding of the study. Without error estimates, replicate simulations, or convergence analysis, the reliability of the binding free energy cannot be assessed. The inconsistency in the reported interacting residues further weakens confidence in the structural analysis.
+  - **Resolution test** The authors should provide the mean and standard deviation of the binding free energy from multiple independent MD simulations, clarify the number of replicates, and reconcile the discrepancy between the residues reported in the docking and MD sections.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Biological plausibility
+  - **Claim pointer** The manuscript proposes that PCK2 connects mTORC1 dysfunction, ER stress, mitochondrial metabolism, and neuronal impairment in TSC epilepsy, and that ATF4 is the upstream regulator of PCK2.
+  - **Evidence pointer** Sections 3.4, 4 (Discussion); location not provided
+  - **Concern** The ATF4-PCK2 regulatory relationship is supported only by correlation analysis (R = 0.77) and prior literature. The manuscript does not provide direct evidence that ATF4 regulates PCK2 in TSC-relevant cell types. The discussion speculates extensively about the functional consequences of PCK2 upregulation (e.g., metabolic reprogramming, neuroinflammation, energy crisis) without experimental support. The causal chain from mTORC1 to ER stress to ATF4 to PCK2 to neuronal hyperexcitability is presented as a coherent model, but each link is inferred rather than demonstrated.
+  - **Why it matters** The central hypothesis of the manuscript rests on this proposed regulatory axis. Without experimental validation (e.g., ATF4 knockdown/overexpression, PCK2 manipulation in TSC models, measurement of metabolic fluxes), the biological significance of the findings remains speculative. The discussion should more clearly distinguish between established facts and hypotheses.
+  - **Resolution test** The authors should either provide experimental evidence supporting the ATF4-PCK2 axis in TSC-relevant systems or substantially temper the claims in the discussion to reflect the hypothesis-generating nature of the study.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states that carbamazepine forms a "relative stable complex" with PCK2. The phrase "relative stable" is imprecise and should be replaced with a more specific description, such as "stable over the 100 ns simulation" or "stable within the simulation timescale."
+  - **Required correction** Revise the abstract to use precise language regarding the stability of the predicted complex.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Methods, Section 2.8
+  - **Evidence pointer** Section 2.8; location not provided
+  - **Issue** The manuscript states that Chai-1 was used to predict the PCK2 structure but does not provide the confidence metrics for the prediction (e.g., pLDDT scores) or the rationale for choosing Chai-1 over other structure prediction tools.
+  - **Required correction** Add confidence metrics for the predicted structure and justify the choice of prediction tool.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Methods, Section 2.9
+  - **Evidence pointer** Section 2.9; location not provided
+  - **Issue** The docking protocol is described briefly. The manuscript does not specify the search space dimensions, exhaustiveness settings, or the number of docking poses generated and analyzed.
+  - **Required correction** Provide detailed docking parameters to enable reproducibility.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Data availability
+  - **Affected element** Methods, Section 2.1
+  - **Evidence pointer** Section 2.1; location not provided
+  - **Issue** The manuscript does not include a data availability statement or a code availability statement, which is expected for computational studies.
+  - **Required correction** Add statements describing where the data and analysis code can be accessed.
+  - **Concern ID** R1-m5
+  - **Severity** Minor
+  - **Axis** Statistical reporting
+  - **Affected element** Results, Section 3.1
+  - **Evidence pointer** Section 3.1; location not provided
+  - **Issue** The correlation coefficients for module-trait relationships are reported without confidence intervals or effect size measures beyond the p-values.
+  - **Required correction** Report confidence intervals or additional effect size metrics for the key correlations.
+  - **Concern ID** R1-m6
+  - **Severity** Minor
+  - **Axis** Language
+  - **Affected element** Discussion, first paragraph
+  - **Evidence pointer** Section 4; location not provided
+  - **Issue** The sentence "the mechanisms by which mTORC1 dysregulation disrupts neuronal metabolism, cellular stress responses, and neuronal excitability remain incompletely understood" begins without a capital letter and is grammatically incomplete.
+  - **Required correction** Correct the grammatical error and ensure consistent capitalization.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (module inconsistency), R1-M2 (lack of error estimates and residue inconsistency in structural analysis), R1-M3 (absence of experimental validation for the central regulatory axis)
+
+## Risk / unsupported claims
+- The claim that PCK2 is a "key hub gene" in TSC is not supported by the evidence presented, given the module inconsistency described in R1-M1.
+- The claim that carbamazepine binds PCK2 with a binding free energy of −37.61 kcal/mol is not adequately supported without error estimates and replicate simulations.
+- The proposed ATF4-PCK2 regulatory axis in TSC is speculative and not directly validated in TSC-relevant cell types.
+- The discussion's extensive speculation about the functional consequences of PCK2 upregulation (metabolic reprogramming, neuroinflammation, energy crisis) extends beyond the data.
+- The statement that PCK2 dysregulation "may be related to TSC1/2 deficiency itself rather than merely representing a secondary consequence of seizures" is not supported by the data, as the mouse samples were from postnatal day 0 and the human samples were from surgical resections with unknown seizure history.
+- The claim that carbamazepine may have a "previously underappreciated" mechanism of action via PCK2 is speculative and not supported by functional data.

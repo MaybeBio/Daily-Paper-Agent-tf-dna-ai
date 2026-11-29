@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors propose that mechanical deformation of DNA by bound proteins encodes functional identity beyond direct sequence readout. They analyze 3411 crystal structures of protein-DNA complexes, extract 58,875 base-pair step vectors, compute class-specific stiffness tensors, free-energy landscapes, and twist-potential expansions, and report that six functional classes of proteins impose statistically distinguishable mechanical states. A random forest classifier trained on mechanical descriptors recovers protein functional class at balanced accuracy 0.66. The authors conclude that mechanical signals are largely redundant with local sequence composition but encode function in interpretable physical units.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary information
+- **Missing materials affecting confidence** Full methods, statistical details, classifier implementation and validation, sequence-matching procedure, crystallographic redundancy correction, error bars, and all numerical results beyond those stated in the abstract
+
+## Reviewer
+- **Overall assessment** The abstract presents an interesting and potentially valuable idea: that DNA mechanical properties, as inferred from crystallographic structures, carry functional information about bound proteins. The scale of the analysis (3411 structures, 58,875 base-pair steps) is substantial, and the attempt to connect structural mechanics to protein function is timely. However, the abstract alone provides insufficient detail to evaluate the validity of the statistical framework, the robustness of the classification results, or the biological significance of the reported distinctions. Several claims are stated without supporting numerical detail or methodological transparency. The work may be of interest to the biophysics and structural biology communities, but the case is not fully established from the supplied material.
+- **Who would be interested in the results, and why** Researchers in DNA biophysics, protein-DNA recognition, structural bioinformatics, and computational biology would be interested. The claim that mechanical deformation of DNA encodes functional identity could inform studies of transcription, replication, and DNA repair. The use of crystallographic data as an empirical ensemble is a creative approach that may appeal to method developers in statistical mechanics applied to biomolecules.
+- **Major strengths** The study addresses a gap in systematic thermodynamic comparison across protein functional classes. The use of a large crystallographic dataset and the extraction of mechanical descriptors without simulation is a practical and potentially powerful approach. The explicit comparison of mechanical signal versus sequence composition is a thoughtful control that strengthens the interpretation. The finding that twist-bend coupling scales with function is a specific, testable claim.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim to extract "class-specific stiffness tensors, free-energy landscapes, and anharmonic twist-potential expansions" from 58,875 base-pair step vectors using a statistical-mechanical framework.
+  - **Evidence pointer** Abstract only; methods not provided
+  - **Concern** The abstract does not describe how stiffness tensors and free-energy landscapes are derived from base-pair step vectors. The statistical-mechanical framework is not specified, and no equations, assumptions, or validation are given. The conversion of structural variability into thermodynamic quantities requires a model (e.g., harmonic or anharmonic approximations), and the choice of model directly affects the reported values.
+  - **Why it matters** Without a clear description of the framework, the reported persistence lengths (35-77 nm) and torsional stiffnesses cannot be assessed for accuracy or compared to existing literature. The central claim of the paper depends on these derived quantities being physically meaningful.
+  - **Resolution test** Provide a detailed methods section describing the statistical-mechanical model, the relationship between base-pair step fluctuations and stiffness, and validation against known DNA mechanical properties (e.g., comparison with experimental persistence lengths).
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The random forest classifier recovers the bound protein's functional class at balanced accuracy 0.66 after correcting for protein-level redundancy.
+  - **Evidence pointer** Abstract only; classifier details not provided
+  - **Concern** Balanced accuracy of 0.66 for six classes is modest, and the abstract does not report chance level, confidence intervals, cross-validation scheme, or feature importance. The correction for protein-level redundancy is mentioned but not described. It is unclear whether the classifier performance is statistically significant and whether the mechanical descriptors add predictive value beyond sequence alone.
+  - **Why it matters** The classification result is a key piece of evidence for the claim that mechanical descriptors encode functional identity. If the performance is not robust or if the descriptors are redundant with sequence, the biological significance is weakened.
+  - **Resolution test** Report the full classification methodology, including cross-validation, chance level, feature importance, and a comparison of classifier performance using mechanical descriptors alone, sequence alone, and combined. Provide confidence intervals and statistical tests for significance.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** The authors state that "the mechanical signal is largely redundant with, rather than dominant over, local sequence composition."
+  - **Evidence pointer** Abstract only; no quantitative comparison provided
+  - **Concern** This statement is central to the interpretation, but the abstract provides no quantitative measure of redundancy or dominance. It is unclear how this conclusion was reached and whether it is supported by the classifier analysis or by separate statistical tests.
+  - **Why it matters** If the mechanical signal is redundant with sequence, the claim that mechanics "encodes functional identity" is weakened, and the novelty of the work is reduced. The authors need to demonstrate that mechanical descriptors provide independent information or that the redundancy itself is biologically meaningful.
+  - **Resolution test** Provide a quantitative analysis of the relationship between mechanical descriptors and sequence composition, such as correlation coefficients, mutual information, or a variance decomposition. Show that the redundancy claim is based on a defined metric.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract only
+  - **Issue** The abstract uses technical terms such as "anharmonic twist-potential expansions" and "reference-frame parameter extraction" without brief definitions, which may limit accessibility for readers outside the immediate field.
+  - **Required correction** Add a brief explanatory phrase for these terms, or rephrase to make the methods more accessible.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract only
+  - **Issue** The abstract does not state the biological implications of the findings. It is unclear how the mechanical distinctions between functional classes might inform understanding of protein-DNA recognition or gene regulation.
+  - **Required correction** Add a sentence in the abstract or discussion that connects the mechanical descriptors to potential biological mechanisms or predictions.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract only
+  - **Issue** The abstract reports "bending persistence lengths spanning 35-77 nm" but does not specify whether these values are for the DNA in the complex or for the free DNA, nor how they compare to known values (e.g., ~50 nm for free B-DNA).
+  - **Required correction** Clarify the context of the persistence length values and provide a comparison to known experimental or theoretical values.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The statistical-mechanical framework, classifier methodology, and redundancy analysis must be fully described and validated before the central claims can be assessed.
+- **Assessment against Nature-style criteria** Originality: The idea of using crystallographic structures as an empirical ensemble to extract mechanical descriptors is creative and potentially original. Scientific importance: The connection between DNA mechanics and protein function is of broad interest, but the significance is not yet demonstrated from the abstract alone. Interdisciplinary readership: The work bridges biophysics, structural biology, and bioinformatics, which could attract a broad audience. Technical soundness: Not assessable from the abstract; the methods are not described in sufficient detail. Readability for nonspecialists: The abstract is dense and uses field-specific jargon without explanation, which may limit accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an intriguing hypothesis and a large-scale analysis, but the lack of methodological detail and quantitative support prevents evaluation of the central claims. The authors should be encouraged to provide a full manuscript with detailed methods and validation.
+
+## Risk / unsupported claims
+- The claim that "six major functional classes impose statistically distinguishable mechanical states" is unsupported without details of the statistical tests and effect sizes.
+- The claim that "twist-bend coupling is not universal but scales with function" is unsupported without quantitative values and statistical comparisons.
+- The claim that "the ordering survives matching for local sequence composition" is unsupported without a description of the matching procedure and its results.
+- The claim that "a quartic expansion of the per-class twist landscape is single-welled throughout" is unsupported without the expansion coefficients or a figure showing the landscapes.
+- The claim that "class-specific torsional stiffnesses are statistically resolved between polymerases and restriction enzymes" is unsupported without numerical values and statistical tests.

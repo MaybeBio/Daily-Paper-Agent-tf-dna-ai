@@ -1,0 +1,108 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract, introduction, results, discussion, methods, conclusions)
+- **Assessment boundary** Scientific validity, methodological soundness, reproducibility, and claims as supported by the provided evidence
+- **Shared manuscript claim summary** The authors present prot2motif, a generative LSTM encoder–decoder with additive attention, which predicts transcription factor DNA-binding motif position probability matrices directly from amino acid sequences, and simultaneously classifies proteins as TFs or non-TFs. The model reportedly outperforms uniform baselines, relies on amino acid order rather than composition, and enables human proteome screening for putative TF binding sites.
+- **Visible evidence base** Tables 1–7, Figures 1–6, methods descriptions, baseline comparisons, negative controls, ablation studies, and a human proteome screening example
+- **Missing materials affecting confidence** No code repository, no trained model weights, no hyperparameter search details, no confidence intervals or variance estimates for reported metrics, no comparison to existing sequence-to-motif prediction methods, no statistical test details for most comparisons, no data availability statement, no details on the logistic regression feature dimensionality or regularization search range
+
+## Reviewer
+- **Overall assessment** The manuscript addresses a relevant and underexplored problem: predicting DNA-binding motifs directly from TF amino acid sequences. The architecture is reasonable, and the inclusion of negative controls and ablations is commendable. However, the evidence as presented does not fully establish the central claims. Key concerns include the absence of comparisons to existing computational methods, unclear evaluation protocol details, potential circularity in the classification task, and insufficient statistical rigor. The human proteome screening result is presented as a single anecdotal example without systematic validation. The work is potentially interesting to a specialized audience but requires substantial additional evidence and methodological clarification before the claims can be considered established.
+- **Who would be interested in the results, and why** Computational biologists studying transcription factor–DNA recognition, developers of sequence-based prediction tools, and researchers interested in generative models for regulatory genomics. The approach could be of interest to those seeking to predict binding motifs for TFs lacking experimental characterization.
+- **Major strengths** The problem is well-motivated and timely. The architecture is clearly described. The inclusion of negative controls (sequence shuffling, permuted pairs) and ablations (non-autoregressive, no attention) is methodologically sound. The use of multiple complementary metrics is thoughtful. The human proteome screening demonstrates a potential practical application.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance / novelty
+  - **Claim pointer** The manuscript implies the task of predicting motifs from amino acid sequences is "underexplored" and that prot2motif is a novel contribution.
+  - **Evidence pointer** Introduction, Section 1; Discussion, Section 3
+  - **Concern** The authors do not compare prot2motif to any existing computational method for predicting TF binding motifs from protein sequences. Several such methods exist (e.g., those based on homology transfer, structural modeling, or protein language models). Without a comparison to state-of-the-art alternatives, the novelty and added value of prot2motif cannot be assessed.
+  - **Why it matters** A new method must demonstrate advantage over existing approaches to justify its contribution. The absence of any comparative evaluation leaves the scientific importance of the work unsubstantiated.
+  - **Resolution test** Add a comparative evaluation against at least one or two existing sequence-based motif prediction methods, using the same evaluation metrics and data splits.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The model "successfully reconstructs binding motifs" and "substantially outperforms" baselines (Abstract; Section 2.1).
+  - **Evidence pointer** Table 1; Section 2.1
+  - **Concern** The reported performance metrics (SWscore, KLdiv, Motif Similarity, Normalized SW) are presented as point estimates without confidence intervals, standard deviations, or statistical significance tests. It is unclear whether the differences between models and baselines are statistically significant. Additionally, the evaluation protocol for the "TF subset" versus the "full test set" is not fully described (e.g., how many TFs are in the test set, how the baselines are applied to negative examples).
+  - **Why it matters** Without measures of variance and significance, the robustness of the reported improvements cannot be evaluated. The reader cannot determine whether the observed differences are meaningful or within noise.
+  - **Resolution test** Report confidence intervals or standard errors for all metrics, perform statistical significance tests (e.g., bootstrap or permutation tests) for model-versus-baseline comparisons, and clearly describe the evaluation protocol for both positive and negative examples.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The model "enables reliable discrimination between TFs and non-TF proteins" (Abstract; Section 2.4).
+  - **Evidence pointer** Section 2.4; Table 5; Figure 1
+  - **Concern** The classification task may be circular. The model is trained to generate a "no motif" signal for non-TFs, and the classifier is trained on the decoder hidden states of the same model. It is unclear whether the classifier is learning meaningful biological features or simply exploiting artifacts of the training procedure (e.g., the model's tendency to output uniform distributions for non-TFs). The F1 score of 0.924 is reported without comparison to a baseline classifier trained on raw sequence features (e.g., amino acid composition or k-mer frequencies).
+  - **Why it matters** If the classification performance is driven by trivial features, the claim of "reliable discrimination" is overstated. A baseline comparison is needed to establish that the learned representations add value beyond simple sequence statistics.
+  - **Resolution test** Train a simple baseline classifier (e.g., logistic regression on amino acid composition or k-mer frequencies) on the same train/test split and compare its F1 score to the prot2motif-based classifier. Also, evaluate the classifier on sequences with shuffled amino acid order to test whether order information contributes to classification.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility
+  - **Claim pointer** The methods are described in sufficient detail for replication.
+  - **Evidence pointer** Section 4 (Materials and Methods)
+  - **Concern** The manuscript does not provide a data availability statement, code repository link, or details on how to access the trained model. The hyperparameters are listed (Table 7), but the training procedure lacks specifics such as the number of training epochs actually run, the learning rate schedule behavior, and the random seed handling beyond a single seed (42). The negative control shuffling procedure is described, but the number of shuffles per sequence and the random seed for shuffling are not specified.
+  - **Why it matters** Reproducibility is a core requirement for computational biology research. Without code, data, and detailed training procedures, other researchers cannot replicate or build upon this work.
+  - **Resolution test** Provide a public code repository, trained model weights, and a data availability statement. Specify all random seeds, the number of shuffles, and the actual training duration.
+  - **Concern ID** R1-M5
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scientific importance
+  - **Claim pointer** The human proteome screening "enabled the formulation of novel hypotheses regarding regulatory interactions" (Section 3; Section 2.5).
+  - **Evidence pointer** Section 2.5; Figure 2
+  - **Concern** The screening result is presented as a single example (HLA-DRA and Q8N718) without any systematic validation. It is unclear how many of the 634 proteins with significant motif hits were previously known TFs, how many are novel predictions, and whether the predicted motifs for known TFs match their experimentally characterized motifs. The false positive rate of the screening pipeline is not assessed.
+  - **Why it matters** The claim of generating "novel hypotheses" requires evidence that the screening produces biologically plausible predictions at a rate better than chance. Without validation, the screening result is anecdotal.
+  - **Resolution test** Provide a systematic evaluation of the screening results: (a) fraction of predicted TFs that are known TFs, (b) comparison of predicted motifs for known TFs to their experimental motifs, (c) an estimate of the false positive rate using a negative control set (e.g., shuffled or non-TF proteins).
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Section 2.1, Table 1
+  - **Evidence pointer** Table 1
+  - **Issue** The table reports metrics for "full test set" and "TF subset" but the reader is not told how many examples are in each. The baseline definitions are clear, but the interpretation of the "negative examples" metrics is not fully explained.
+  - **Required correction** Add the number of examples in each subset to the table caption or text, and briefly explain how the metrics are computed for negative examples.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Section 4.3, Equation 1
+  - **Evidence pointer** Equation 1
+  - **Issue** The attention score formula uses "si−1" for the decoder hidden state, but the text does not specify whether this is the hidden state before or after the previous output embedding is processed. This is a minor ambiguity.
+  - **Required correction** Clarify the notation, e.g., "si−1 is the decoder hidden state at the previous time step, after processing the previous output."
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Section 2.2
+  - **Evidence pointer** Section 2.2
+  - **Issue** The text states that "the ROC AUC in this control remains substantially above the chance level" but does not provide the actual value. This makes it difficult to assess the magnitude of the residual signal.
+  - **Required correction** Report the ROC AUC value for the shuffled-sequence control.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Section 4.1
+  - **Evidence pointer** Section 4.1
+  - **Issue** The dataset construction is described, but the number of unique TFs and the distribution of TF families are not reported. This information is relevant for assessing the diversity of the training data.
+  - **Required correction** Report the number of unique TFs, the number of TF families represented, and the distribution of motif lengths.
+  - **Concern ID** R1-m5
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Section 2.5
+  - **Evidence pointer** Figure 2
+  - **Issue** The figure shows a predicted motif logo for Q8N718, but the experimental motif for this protein (if known) is not shown for comparison. This would strengthen the example.
+  - **Required correction** If an experimental motif is available for Q8N718, include it in the figure for comparison. If not, state that no experimental motif is available.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (no comparison to existing methods), R1-M2 (no statistical significance testing), R1-M3 (potential circularity in classification), R1-M4 (lack of reproducibility materials)
+- **Assessment against Nature-style criteria**
+  - **Originality** The problem formulation is somewhat original, but the lack of comparison to existing methods prevents assessment of whether the approach is genuinely novel or a reimplementation of known ideas.
+  - **Scientific importance** The problem is important, but the evidence does not yet demonstrate that prot2motif advances the state of the art. The single anecdotal application example is insufficient to establish broad utility.
+  - **Interdisciplinary readership** The work is primarily of interest to computational biologists and bioinformaticians. The presentation is technical and assumes familiarity with deep learning and motif analysis, which may limit accessibility to a broader biological audience.
+  - **Technical soundness** The architecture and training procedure are plausible, but the lack of statistical rigor and the potential circularity in the classification task undermine confidence in the reported results.
+  - **Readability for nonspecialists** The manuscript is generally well-written, but the methods section is dense and would benefit from a high-level summary of the approach for non-experts. The abstract is clear and accessible.
+- **Recommendation posture** Currently not established from the provided evidence. The manuscript addresses a relevant problem and the methodology is reasonable, but the central claims require additional evidence: comparison to existing methods, statistical significance testing, validation of the classification task, and reproducibility materials. I would be supportive if these technical concerns are resolved.
+
+## Risk / unsupported claims
+- The claim that prot2motif "substantially outperforms" baselines is unsupported without statistical significance testing or confidence intervals.
+- The claim of "reliable discrimination between TFs and non-TF proteins" is potentially circular and requires a baseline classifier comparison.
+- The claim that the human proteome screening "enabled the formulation of novel hypotheses" is unsupported by the single anecdotal example provided.
+- The claim that the model "relies on the linear order of amino acid residues" is supported by the shuffling control, but the residual ROC AUC above chance is not quantified, leaving the magnitude of the effect unclear.
+- The claim that the model "successfully reconstructs binding motifs" is only supported relative to uniform baselines, not against existing prediction methods.

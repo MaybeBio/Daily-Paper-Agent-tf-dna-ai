@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43100557",
+  "title": "Regulatory grammar design of tissue-specific enhancers across species.",
+  "authors": "Yao, Liwen; Tran, Mai Ngoc; Ruffus, Alexandra S; Xiong, Le; Jana, Aniket; Bhuleshkar, Sanaa; Conlon, Ronald A; Sakaguchi, Takuya F; Xie, Liangqi",
+  "journal": "bioRxiv : the preprint server for biology",
+  "published_date": "2026-11-27",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 6,
+  "one_liner_zh": "该文用强化学习显式设计组织特异性增强子的调控语法，涉及TF基序组合与排列，但核心是增强子序列设计而非TF-DNA结合机制建模，方法可迁移至TF-DNA互作研究。",
+  "abstract": "Enhancers encode tissue-specific gene expression through the combinatorial identity, number, and arrangement of transcription factor motifs, collectively known as regulatory grammar. However, existing deep-learning methods directly optimize nucleotide sequences, leaving enhancer regulatory grammar implicit. Here we introduce REgulatory Grammar Architecture via reinforcement Learning (REGAL), a framework that explicitly programs enhancer grammar under sequence-to-function oracles. REGAL generated tissue-specific enhancers across species using the same placement architecture with interchangeable oracles and motif vocabularies. Experimental validation and perturbation revealed that tissue specificity requires coordinated target-tissue activation and off-target repression, depends on both motif composition and spatial organization, and employs distinct regulatory strategies across tissues. REGAL-designed enhancers drove predicted lineage-specific expression in transgenic mouse embryos, outperformed a nucleotide-level optimizer in human cells, and matched or exceeded leading designs in zebrafish and Drosophila at notably shorter length. Together, these findings establish regulatory grammar as a programmable and experimentally testable substrate underlying enhancer design and specificity.",
+  "abstract_zh": "增强子通过转录因子基序的组合身份、数量和排列来编码组织特异性基因表达，这些统称为调控语法。然而，现有的深度学习方法直接优化核苷酸序列，使增强子调控语法隐含其中。在此，我们引入了基于强化学习的调控语法架构（REgulatory Grammar Architecture via reinforcement Learning, REGAL），这是一个在序列到功能预言机下显式编程增强子语法的框架。REGAL使用相同的放置架构，配合可互换的预言机和基序词汇表，跨物种生成了组织特异性增强子。实验验证和扰动分析表明，组织特异性需要靶组织激活和脱靶抑制的协调配合，既依赖于基序组成也依赖于空间组织，并在不同组织中采用不同的调控策略。REGAL设计的增强子在转基因小鼠胚胎中驱动了预测的谱系特异性表达，在人类细胞中优于核苷酸级优化器，并在斑马鱼和果蝇中以显著更短的长度达到或超过领先设计。综合来看，这些发现确立了调控语法作为增强子设计和特异性背后可编程且可实验测试的基础。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43100557/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43100557/",
+  "paper_page_path": "papers/pubmed/43100557/index.html"
+}

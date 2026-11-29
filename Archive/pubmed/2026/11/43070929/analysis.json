@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43070929",
+  "title": "DNA Mechanics Encodes the Functional Identity of Bound Proteins.",
+  "authors": "Choudhary, Shrawan Kumar; Bhattacherjee, Arnab",
+  "journal": "Chemphyschem : a European journal of chemical physics and physical chemistry",
+  "published_date": "2026-11-23",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 7,
+  "one_liner_zh": "该文通过统计力学框架解析蛋白-DNA复合物晶体结构，提取力学特征并用于预测结合蛋白功能类别，虽非直接TF-DNA体系，但蛋白-DNA互作建模与机器学习方法可迁移至TF-DNA研究。",
+  "abstract": "The mechanical deformation of DNA by bound proteins encodes functional information beyond direct sequence readout, yet a systematic thermodynamic comparison across protein functional classes has been lacking. We interpret 3411 RCSB crystal structures of protein-DNA complexes as an empirical structural ensemble within a statistical-mechanical framework, and extract, without simulation, class-specific stiffness tensors, free-energy landscapes, and anharmonic twist-potential expansions from 58,875 base-pair step vectors obtained with reference-frame parameter extraction. The six major functional classes impose statistically distinguishable mechanical states, with bending persistence lengths spanning 35-77 nm. Twist-bend coupling is not universal but scales with function-weakest in polymerases and strongest in the topoisomerases and restriction enzymes that physically wind and cleave DNA-and this ordering survives matching for local sequence composition. A random forest trained on these mechanical descriptors recovers the bound protein's functional class at balanced accuracy 0.66 after correcting for protein-level redundancy in the crystallographic ensemble; the mechanical signal is largely redundant with, rather than dominant over, local sequence composition, so the class signatures encode function in directly interpretable physical units rather than merely restating sequence. A quartic expansion of the per-class twist landscape is single-welled throughout and yields class-specific torsional stiffnesses that are statistically resolved between polymerases and restriction enzymes.",
+  "abstract_zh": "结合蛋白对DNA的机械形变编码了超越直接序列读取的功能信息，然而，跨蛋白质功能类别的系统性热力学比较一直缺乏。我们将3411个RCSB蛋白-DNA复合物晶体结构解释为统计力学框架内的经验结构系综，并通过参考系参数提取获得的58,875个碱基对步长向量，无需模拟即可提取类别特异性的刚度张量、自由能景观和非简谐扭转势展开。六个主要功能类别施加了统计上可区分的机械状态，弯曲持久长度范围在35-77纳米之间。扭转-弯曲耦合并非普遍存在，而是随功能变化——在聚合酶中最弱，在物理上缠绕并切割DNA的拓扑异构酶和限制性内切酶中最强——且这一排序在匹配局部序列组成后依然成立。基于这些机械描述符训练的随机森林，在校正晶体学系综中蛋白质水平冗余后，以平衡准确度0.66恢复结合蛋白的功能类别；机械信号与局部序列组成在很大程度上是冗余的，而非主导性的，因此类别签名以直接可解释的物理单位编码功能，而非仅仅重述序列。每类扭转景观的四次展开在整个范围内为单阱，并产生类别特异性的扭转刚度，这些刚度在聚合酶和限制性内切酶之间在统计上可分辨。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43070929/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43070929/",
+  "paper_page_path": "papers/pubmed/43070929/index.html"
+}

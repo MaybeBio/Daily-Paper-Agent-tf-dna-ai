@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors report use of AlphaFold3 and complementary computational analysis to predict structures of three human GLI-SUFU complexes and the Drosophila Ci-Sufu complex, identify previously unrecognized contact interfaces, validate key interface residues by site-directed mutagenesis and binding assays, and link several of these residues to disease-associated SUFU variants in medulloblastoma and Gorlin syndrome. They propose an expanded framework for interpreting clinically observed SUFU variants.
+- **Visible evidence base** Abstract text only; no experimental details, structural coordinates, mutagenesis data, binding assay results, or variant annotations are available for inspection
+- **Missing materials affecting confidence** Full manuscript, methods, figures, tables, supplementary data, structural models, and variant lists; without these, quantitative assessment of binding effects, structural confidence, and clinical variant interpretation is not possible
+
+## Reviewer
+- **Overall assessment** The abstract describes a potentially valuable structure-function study of a clinically important signaling complex. The combination of AlphaFold3-based structural prediction with experimental validation is timely and could provide a useful resource for interpreting SUFU variants of unknown significance. However, the abstract alone does not permit evaluation of the technical rigor of the computational predictions, the quality of the experimental validation, or the strength of the clinical correlations claimed. Several claims are plausible but currently unverifiable from the supplied material.
+- **Who would be interested in the results, and why** Researchers in Hedgehog signaling, structural biology of protein-protein interactions, cancer genetics, and rare disease genetics would be interested. Clinicians and geneticists interpreting SUFU variants in medulloblastoma, Gorlin syndrome, and Joubert syndrome would also find an expanded variant interpretation framework directly useful. The work may also interest computational biologists evaluating AlphaFold3 performance on multi-protein complexes.
+- **Major strengths** The study addresses a genuine gap in structural knowledge of GLI-SUFU complexes. The inclusion of orthologous Drosophila Ci-Sufu adds evolutionary perspective. The explicit goal of improving clinical variant interpretation is practically valuable. The combination of computational prediction with experimental validation is an appropriate strategy for this problem.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness of computational predictions
+  - **Claim pointer** The abstract claims that AlphaFold3 and complementary computational analysis predicted structures of the three human GLI-SUFU complexes and the Drosophila Ci-Sufu complex, revealing previously unrecognized contact interfaces.
+  - **Evidence pointer** Abstract only; no methods or structural figures provided
+  - **Concern** No information is provided on the confidence metrics of the AlphaFold3 predictions, such as predicted aligned error or interface pLDDT scores, nor on how the "complementary computational analysis" was performed. Without these details, the reliability of the predicted interfaces cannot be assessed. AlphaFold3 predictions of protein-protein interfaces, especially for complexes with limited template homology, can be unreliable.
+  - **Why it matters** The entire study rests on the validity of the predicted structures. If the predicted interfaces are incorrect, the subsequent mutagenesis and variant interpretation would be built on an unsound foundation.
+  - **Resolution test** Provide AlphaFold3 confidence metrics for each predicted complex, compare predicted interfaces with any available experimental structures or cross-linking data, and describe the complementary computational methods in sufficient detail for replication.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Experimental validation strength
+  - **Claim pointer** The abstract claims that site-directed mutagenesis and GLI-SUFU binding assays validated the importance of key interface residues.
+  - **Evidence pointer** Abstract only; no assay details, quantitative binding data, or mutagenesis tables provided
+  - **Concern** The abstract does not specify which residues were mutated, how many mutants were tested, what binding assay was used, or the magnitude of binding defects observed. Without quantitative data, it is impossible to judge whether the validation is robust or whether only weak effects were seen. The number of validated residues and the consistency of effects across the three GLI paralogs are also unclear.
+  - **Why it matters** The claim of experimental validation is central to the paper's contribution. Weak or inconsistent binding effects would not support the conclusion that the predicted interfaces are functionally important.
+  - **Resolution test** Provide a table of all mutants tested with quantitative binding affinities or fold-changes relative to wild type, specify the assay format, and report statistical significance and replicates.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Clinical variant interpretation
+  - **Claim pointer** The abstract claims that many key interface residues are mutated in familial medulloblastoma and Gorlin syndrome, and that the findings offer an expanded framework for interpreting clinically observed SUFU variants.
+  - **Evidence pointer** Abstract only; no variant list or clinical data provided
+  - **Concern** The abstract does not specify which disease-associated variants map to the validated interface residues, how many such variants exist, or whether these variants were previously of unknown significance. The claim that the framework is "expanded" implies comparison with prior classification schemes, but no such comparison is shown. It is also unclear whether the disease variants are predicted to disrupt binding based on the structural data or merely co-located at the interface.
+  - **Why it matters** The clinical relevance of the study depends on the strength of the link between structural disruption and disease. If the disease variants are not functionally tested or if their pathogenicity is not supported by segregation or functional data, the clinical claims would be overstated.
+  - **Resolution test** List all disease-associated variants mapped to the interface, state their prior classification status, and provide functional or segregation evidence supporting pathogenicity. Clarify whether the structural data reclassify any variants from unknown significance.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract background
+  - **Evidence pointer** Abstract, first two sentences
+  - **Issue** The abstract assumes familiarity with GLI-SUFU biology and does not explain why SUFU is a tumor suppressor or how GLI transcription factors drive oncogenesis. Nonspecialist readers in structural biology or clinical genetics may struggle to appreciate the significance.
+  - **Required correction** Add one sentence briefly explaining the role of GLI-SUFU in Hedgehog signaling and the consequence of SUFU loss of function.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness of reporting
+  - **Affected element** Drosophila Ci-Sufu claim
+  - **Evidence pointer** Abstract, sentence on orthologous complex
+  - **Issue** The abstract mentions the Drosophila Ci-Sufu complex but does not state whether this complex was experimentally validated or only computationally predicted. The purpose of including the orthologous complex is also not explained.
+  - **Required correction** Clarify whether Ci-Sufu was experimentally tested and state the rationale for including the Drosophila complex, such as evolutionary conservation analysis or functional comparison.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Precision of language
+  - **Affected element** "Previously unrecognized contact interfaces"
+  - **Evidence pointer** Abstract, results sentence
+  - **Issue** The phrase "previously unrecognized" is strong and implies a definitive statement about prior literature. Without a clear comparison to existing structural data, this claim is difficult to verify.
+  - **Required correction** Soften to "interfaces not described in prior structural studies" or provide explicit comparison with previously published GLI-SUFU structures.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The computational predictions must be shown to be reliable, the experimental validation must be quantitatively demonstrated, and the clinical variant claims must be supported by specific data.
+- **Assessment against Nature-style criteria** Originality: The study addresses a known gap in structural coverage of GLI-SUFU complexes, and the use of AlphaFold3 for this specific complex is timely. However, the abstract does not establish whether the predicted interfaces are genuinely novel or largely consistent with prior low-resolution data. Scientific importance: The clinical motivation is strong, and an improved variant interpretation framework would be valuable. Interdisciplinary readership: The work could appeal to structural biologists, cancer geneticists, and Hedgehog signaling researchers, but the abstract is currently too specialized for broad interdisciplinary reach. Technical soundness: Cannot be assessed from the abstract alone; the absence of confidence metrics, assay details, and quantitative data is a major limitation. Readability for nonspecialists: The abstract is concise but assumes domain knowledge; minor improvements would broaden accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a plausible and potentially valuable study, but the absence of methodological detail, quantitative validation data, and specific clinical variant information prevents assessment of whether the central claims are supported. A full manuscript with the missing materials would be required to evaluate the study properly.
+
+## Risk / unsupported claims
+- The claim that AlphaFold3 predictions "revealed previously unrecognized contact interfaces" is unsupported without confidence metrics or comparison to prior structural data.
+- The claim that mutagenesis and binding assays "validated the importance of key interface residues" is unsupported without quantitative binding data or a list of tested residues.
+- The claim that "many" key interface residues are mutated in familial medulloblastoma and Gorlin syndrome is unsupported without a specific variant list and prior classification status.
+- The claim that the findings "offer an expanded framework for interpreting clinically observed SUFU variants" is not assessable without demonstration of how the framework improves on existing approaches.
+- The functional significance of the Drosophila Ci-Sufu complex prediction is not assessable from the abstract.

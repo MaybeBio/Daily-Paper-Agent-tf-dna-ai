@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43095780",
+  "title": "TFRegDB v2.0: an integrated database of human transcription factor effector domains.",
+  "authors": "Carmen-Sifuentes, Sheyla; Munoz-Esquivel, George; Hualpa-Rodriguez, Paola Fabiola; Plaza, Edgardo; Andaluz, Almudena; Medico, Jack Aldhair; Fuxman Bass, Juan Ignacio; Soto-Ugaldi, Luis Fernando",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 5,
+  "one_liner_zh": "该文构建人类转录因子效应结构域数据库，虽涉及TF与DNA结合域，但核心是效应域注释与资源整合，非TF-DNA互作机制建模，方法上仅用语言模型辅助文献筛选，缺乏AI/物理模拟的互作建模深度。",
+  "abstract": "Transcription factors (TFs) recognize DNA through well-defined DNA-binding domains, but their regulatory output depends on effector domains that activate or repress transcription. Most effector domains have been mapped one protein at a time in low-throughput reporter assays, and the resulting annotations remain scattered across decades of literature. We present TFRegDB v2.0, a curated database of experimentally supported transcriptional effector domains resolved at the level of individual protein isoforms. By combining language-model-assisted screening of the published literature with manual verification of every record, and merging these annotations with high-throughput domain-mapping screens, we consolidated 5277 experimentally supported domain reports across 1268 human TFs from 64 families, curated from 1072 publications and representing an 8.7-fold expansion over our previous compendium. Every activation and repression domain annotation is delivered together with precomputed AlphaFold structural models, per-residue conservation at amino acid and nucleotide resolution, computational predictions, short linear motifs, biophysical and disorder profiles, post-translational modifications, germline variants, and the exon-intron structure encoding the domain, allowing users to evaluate how alternative isoforms and genetic variation compromise effector-domain integrity. TFRegDB v2.0 is freely accessible through an interactive portal, a public REST API and bulk downloads at https://tfregdb.com, and accepts community-submitted annotations for future releases.",
+  "abstract_zh": "转录因子（TFs）通过明确的DNA结合域识别DNA，但其调控输出取决于激活或抑制转录的效应域。大多数效应域是在低通量报告基因检测中逐一映射的，由此产生的注释分散在数十年的文献中。我们推出TFRegDB v2.0，这是一个经过整理的数据库，收录了在单个蛋白质异构体水平上解析的实验支持的转录效应域。通过将语言模型辅助的已发表文献筛选与每条记录的人工验证相结合，并将这些注释与高通量域映射筛选合并，我们整合了来自64个家族、1268个人类TFs的5277条实验支持的域报告，这些报告从1072篇出版物中整理而来，较我们之前的汇编扩展了8.7倍。每个激活和抑制域注释均附带预计算的AlphaFold结构模型、氨基酸和核苷酸分辨率下的逐残基保守性、计算预测、短线性基序、生物物理和紊乱特征、翻译后修饰、种系变异以及编码该域的外显子-内含子结构，使用户能够评估替代异构体和遗传变异如何损害效应域完整性。TFRegDB v2.0通过交互式门户、公共REST API和批量下载在https://tfregdb.com免费访问，并接受社区提交的注释以供未来版本使用。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43095780/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43095780/",
+  "paper_page_path": "papers/pubmed/43095780/index.html"
+}

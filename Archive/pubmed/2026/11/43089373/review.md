@@ -1,0 +1,92 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract, introduction, methods, results, discussion)
+- **Assessment boundary** Scientific soundness, methodological clarity, evidence quality, and claims as presented in the provided text
+- **Shared manuscript claim summary** The authors propose DiSCGRN, a method for inferring sparse, stage-specific gene regulatory networks from time-series expression data with irregular sampling and unknown change points. The method uses a piecewise affine differential equation model with matrix-exponential propagation, L1-regularized estimation, and a penalized comparison of single- versus two-stage models. Claims include superior or competitive network recovery across simulations and identification of a two-stage regulatory structure in mouse lung development with Meis1 and Gata2 as key regulators.
+- **Visible evidence base** Simulation experiments (affine, BEELINE, Hill, DREAM4), real-data application to GSE74243, figures referenced (Figures 1–4), tables referenced (Tables 1, S1–S10), and supplementary methods described
+- **Missing materials affecting confidence** Figures and tables are referenced but not provided in the submitted text; supplementary methods and tables are not available; code and data availability statements are absent; no detailed parameter settings or convergence diagnostics are shown in the main text
+
+## Reviewer
+- **Overall assessment** The manuscript addresses a relevant problem in gene regulatory network inference: handling sparse, irregularly sampled time-series data with unknown structural changes. The methodological combination of continuous-time propagation and discrete switching is sensible and potentially useful. However, the evidence as presented is incomplete. Key figures and tables are not available for inspection, several claims are stated without sufficient quantitative support, and some experimental design choices raise questions about the strength of the conclusions. The real-data analysis is suggestive but limited by the lack of validation details and the acknowledged ambiguity in interpreting predicted edges. The manuscript would benefit from clearer reporting of experimental conditions, additional baseline comparisons, and more cautious interpretation of the biological findings.
+- **Who would be interested in the results, and why** Researchers developing or applying gene regulatory network inference methods, particularly those working with time-series or pseudotime expression data. The method's focus on nonstationary networks and irregular sampling is relevant to developmental biology and single-cell studies. The comparison with existing tools (GENIE3, dynGENIE3, SCODE, etc.) may interest practitioners seeking practical guidance on method selection.
+- **Major strengths** The problem is well-motivated and practically important. The continuous-time formulation with matrix-exponential propagation is a principled way to handle irregular sampling intervals. The joint estimation of stage networks and change points within a penalized framework is a coherent design. The evaluation spans multiple simulation settings and a real dataset, and the authors acknowledge several limitations of their approach.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence completeness
+  - **Claim pointer** The manuscript claims superior or competitive network recovery across simulations and a two-stage regulatory structure in mouse lung development, supported by Figures 1–4 and Tables 1 and S1–S10.
+  - **Evidence pointer** Figures 1–4, Tables 1 and S1–S10 (not provided in the submitted text)
+  - **Concern** The core results are presented through figures and tables that are not included in the submitted material. Without these, the claims cannot be independently assessed. The text provides some numerical values (e.g., F1 scores, p-values), but these are insufficient to evaluate the full scope of the results, including variance, statistical significance, and the behavior of comparators.
+  - **Why it matters** A central requirement for a methods paper is that the evidence supporting performance claims is fully available for scrutiny. The absence of the primary data displays prevents verification of the stated conclusions and undermines the reproducibility of the evaluation.
+  - **Resolution test** Provide all figures and tables with full captions, including error bars, sample sizes, and statistical test details. Ensure that all claims in the text are traceable to specific panels or table entries.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological validation
+  - **Claim pointer** The method's change-point detection is evaluated against EDISON, and the authors report improved balanced accuracy with calibrated thresholds (Section 3.2, Table 1).
+  - **Evidence pointer** Section 3.2, Table 1 (not provided)
+  - **Concern** The comparison with EDISON is limited to a single reference method. The choice of EDISON as the only baseline for change-point detection is not justified, and the manuscript does not discuss alternative approaches for nonstationary network inference. Additionally, the calibration procedure uses simulated data with the same generative model as the test data, which may lead to optimistic estimates of performance. The authors acknowledge this in the discussion, but the extent of the bias is not quantified.
+  - **Why it matters** A method's utility depends on its performance relative to a range of existing approaches. A single comparator, especially one that may not be representative of current best practice, is insufficient to establish the method's advantages. The calibration procedure's potential for optimistic bias needs to be addressed or at least discussed with supporting analysis.
+  - **Resolution test** Include additional change-point detection baselines (e.g., methods based on dynamic Bayesian networks, hidden Markov models, or change-point regression). Provide a sensitivity analysis showing how performance varies with the calibration dataset's similarity to the test conditions. Quantify the potential bias introduced by using the same generative model for calibration and testing.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Biological interpretation
+  - **Claim pointer** The authors state that Meis1 and Gata2 have the most predicted outgoing connections in the two stages of mouse lung development, and that these provide candidates for experimental validation (Sections 3.5, 4).
+  - **Evidence pointer** Section 3.5, Figure 4d–e (not provided)
+  - **Concern** The biological interpretation relies on predicted edge counts and GO enrichment. The authors acknowledge that correlated expression can concentrate predictions on a few factors, but the manuscript does not provide any validation of the predicted edges against known regulatory interactions or independent data. The GO enrichment results are presented for two regulators only, and the choice of these regulators is based on the method's output, which may introduce selection bias.
+  - **Why it matters** The real-data application is intended to demonstrate the method's practical utility. Without any form of validation (e.g., comparison with ChIP-seq data, known TF-target databases, or literature curation), the biological claims remain speculative. The manuscript's own caveats weaken the strength of the conclusions.
+  - **Resolution test** Add a validation step comparing predicted edges with external evidence (e.g., ENCODE ChIP-seq, TRANSFAC, or literature-curated interactions). Discuss the limitations of the GO analysis more thoroughly, including the potential for bias in selecting regulators based on the method's output.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Technical soundness
+  - **Claim pointer** The method uses a piecewise affine ODE model with matrix-exponential propagation, and the optimization is performed via proximal gradient descent with L1 regularization (Sections 2.2, 2.3).
+  - **Evidence pointer** Sections 2.2, 2.3, Equations (4)–(14)
+  - **Concern** The manuscript does not discuss the identifiability of the model parameters, particularly the interaction matrix A and baseline b, under sparse and irregular sampling. The nonconvexity of the objective is acknowledged, but the sensitivity of the results to initialization and the choice of regularization parameter α is not systematically explored. The authors mention that some fits (e.g., Hill100) did not meet convergence criteria, but the implications for the reported results are not discussed.
+  - **Why it matters** For a method to be reliable, users need to understand its limitations regarding parameter identifiability, convergence, and sensitivity to hyperparameters. The current presentation does not provide sufficient guidance on these practical aspects.
+  - **Resolution test** Include a theoretical or empirical analysis of parameter identifiability. Provide a sensitivity analysis for α and initialization, and report convergence diagnostics for all experiments, including those that failed to converge. Discuss the practical implications of nonconvergence.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Section 2.1, Equation (1)
+  - **Evidence pointer** Section 2.1
+  - **Issue** The notation for the candidate stage interval I(s,e) and its transition index set E_I(s,e) is introduced but not used consistently in the subsequent text. The relationship between these definitions and the actual implementation in Algorithm 1 is not immediately clear.
+  - **Required correction** Clarify the notation and ensure consistent usage throughout the methods and algorithm description.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Section 2.4, Section 3
+  - **Evidence pointer** Section 2.4, Section 3
+  - **Issue** The manuscript does not state whether the code and data are publicly available. For a methods paper, this is a significant omission.
+  - **Required correction** Add a data and code availability statement, including links to repositories if applicable.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Statistical rigor
+  - **Affected element** Section 3.3, Figure 2
+  - **Evidence pointer** Section 3.3, Figure 2 (not provided)
+  - **Issue** The comparison across BEELINE topologies reports mean F1 and standard deviation, but the number of instances (five per topology) is small. The manuscript does not report any statistical test for differences between methods.
+  - **Required correction** Consider reporting per-instance results and, if appropriate, a paired statistical test (e.g., Wilcoxon signed-rank test) across instances.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Presentation
+  - **Affected element** Section 3.5, Figure 4
+  - **Evidence pointer** Section 3.5, Figure 4 (not provided)
+  - **Issue** The UMAP visualization is described as showing sample distributions, but the text does not explain how the UMAP embedding was computed (e.g., which features, preprocessing steps) or how it relates to the network inference.
+  - **Required correction** Provide details on the UMAP computation and clarify its role as a descriptive tool, not as part of the inference.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (missing figures/tables), R1-M2 (limited baseline comparison and calibration bias), R1-M4 (identifiability and convergence analysis)
+- **Assessment against Nature-style criteria**
+  - **Originality** The combination of continuous-time propagation with discrete change-point detection is a reasonable contribution, but the individual components (affine ODE models, L1 regularization, change-point penalties) are established. The originality lies in their integration, which is moderate.
+  - **Scientific importance** The problem of nonstationary GRN inference is important, and the method addresses a practical gap. However, the impact depends on demonstrated performance gains over existing methods, which are not fully established from the provided evidence.
+  - **Interdisciplinary readership** The method is relevant to computational biology, systems biology, and developmental biology. The presentation is technical but accessible to a specialized audience. The biological application adds interdisciplinary appeal.
+  - **Technical soundness** The mathematical formulation is sound, but the evaluation is incomplete. The lack of convergence diagnostics, limited baseline comparisons, and potential calibration bias weaken the technical case.
+  - **Readability for nonspecialists** The abstract and introduction are clear, but the methods section is dense. The biological results are presented in a way that is understandable, though the caveats are not always prominent.
+- **Recommendation posture** Supportive if technical concerns are resolved. The method has potential, but the current evidence is insufficient to establish its advantages. The authors must provide the missing figures/tables, expand the baseline comparisons, address calibration bias, and discuss identifiability and convergence. The biological claims should be tempered or supported with external validation.
+
+## Risk / unsupported claims
+- The claim that DiSCGRN "had higher mean network-recovery F1 than both full-series and split fits of four comparators" on affine simulations is not verifiable without the corresponding figures/tables.
+- The claim that "threshold calibration reduced false segmentations in stationary test systems" is stated but not quantified in the text.
+- The claim that DiSCGRN "had the highest or tied-highest F1 in all six ten-gene Hill and DREAM4 cases" is not verifiable without the corresponding figures/tables.
+- The biological interpretation of Meis1 and Gata2 as key regulators in lung development is presented as a finding, but the manuscript acknowledges that correlated expression can confound edge counts, and no external validation is provided.
+- The statement that "the independent contributions of the method's components remain to be established" is an appropriate caveat, but it also means that the method's design choices are not fully justified.

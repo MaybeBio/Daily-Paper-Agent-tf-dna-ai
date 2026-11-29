@@ -1,0 +1,24 @@
+{
+  "source": "chemrxiv",
+  "id": "10.26434/chemrxiv.15009072/v2",
+  "title": "Accurate modeling of ion-protein binding in solution: molecular mechanics force field innovation and validation on Mg2+",
+  "authors": "Giorgio Schillaci; Julian Mélendez Delgado; Péter R. Nagy; Sameer Varma",
+  "journal": "ChemRxiv",
+  "published_date": "2026-11-24",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 4,
+  "one_liner_zh": "该文聚焦离子-蛋白质结合的热力学建模与力场优化，虽涉及蛋白质结合机制但非DNA互作体系，且方法为分子力学力场开发，与TF-DNA互作课题关联较弱。",
+  "abstract": "Multivalent ions bind to proteins to control many biological processes. Molecular simulations can effectively supplement experiments to resolve underlying mechanisms, but reliability and feasibility remain as concerning issues when describing ion-protein binding thermodynamics in the condensed phase. Quantum mechanical (QM) based methods, and now even machine learned force fields, can achieve high accuracy in describing local ion-protein interactions, but either they are prohibitively expensive, or have not been shown to properly describe ion-protein binding in solution. Molecular mechanics (MM) force fields, which are orders-in-magnitude faster than these methods and are used routinely to simulate ion-protein complexes, have not yet been proven to accurately predict ion-protein binding free energies. Here we propose a generalizable approach for achieving high accuracy in MM force fields. Using the divalent Mg2+ as a model, we show that polarizable force fields can achieve QM-level accuracy in local Mg protein interaction energies, with a mean absolute error of 3.3 kcal/mol (0.5%). The Mg-protein binding geometries also match experiment. The Mg-protein binding free energies in solution are also within a couple of kcal/mol from experimental estimates, and the force field is able to thermodynamically distinguish between different chemical binding sites, reproducing the experimentally observed trend in relative binding affinity. Achieving this required improving the electric field responses of ion-coordinating protein chemical groups, including both energetic and structural targets in optimization functions, accounting for interaction energy errors outside the ion’s inner-shell, and accounting for biases in reference energies obtained from quantum mechanical density functional theory. Overall, our work demonstrates that MM force fields are capable of achieving the precision needed for quantitatively studying mechanisms involving ion-protein binding, and lays foundation for future development of MM force fields for other ions. Additionally, our new version of the polarizable AMOEBA-HFC force field opens the way to quantitatively study Mg-dependent mechanisms in hundreds of enzymes and proteins.",
+  "abstract_zh": "多价离子与蛋白质结合以调控许多生物过程。分子模拟能有效补充实验以解析潜在机制，但在描述凝聚相中离子-蛋白质结合热力学时，可靠性和可行性仍是令人担忧的问题。基于量子力学（QM）的方法，乃至现在的机器学习力场，能在描述局部离子-蛋白质相互作用时达到高精度，但它们要么计算成本过高，要么尚未被证明能正确描述溶液中的离子-蛋白质结合。分子力学（MM）力场比这些方法快数个数量级，并常规用于模拟离子-蛋白质复合物，但尚未被证明能准确预测离子-蛋白质结合自由能。在此，我们提出一种在MM力场中实现高精度的通用方法。以二价Mg2+为模型，我们表明极化力场能在局部Mg-蛋白质相互作用能上达到QM级精度，平均绝对误差为3.3 kcal/mol（0.5%）。Mg-蛋白质结合几何结构也与实验相符。溶液中的Mg-蛋白质结合自由能也与实验估计值相差在几个kcal/mol以内，且该力场能在热力学上区分不同的化学结合位点，重现实验观察到的相对结合亲和力趋势。实现这一目标需要改进离子配位蛋白质化学基团的电场响应，包括在优化函数中同时考虑能量和结构目标，考虑离子内壳层之外的相互作用能误差，以及校正从量子力学密度泛函理论获得的参考能量中的偏差。总体而言，我们的工作表明MM力场能够达到定量研究涉及离子-蛋白质结合机制所需的精度，并为未来开发其他离子的MM力场奠定基础。此外，我们新版本的极化AMOEBA-HFC力场为定量研究数百种酶和蛋白质中Mg依赖性机制开辟了道路。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://doi.org/10.26434/chemrxiv.15009072/v2",
+  "source_url": "https://doi.org/10.26434/chemrxiv.15009072/v2",
+  "paper_page_path": "papers/chemrxiv/10.26434_chemrxiv.15009072_v2/index.html"
+}

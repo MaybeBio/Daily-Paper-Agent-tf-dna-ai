@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no experimental details, figures, tables, or supporting information were available for verification
+- **Shared manuscript claim summary** The authors report the synthesis and characterization of new cationic bis-cyclometallated Rh(III) complexes bearing cyano-substituted alpha-diimine ancillary ligands (dpq-o-CN and dppz-o-CN). They claim that cyano substitution preserves the distorted octahedral geometry while red-shifting absorption and low-temperature emission, that DFT/TD-DFT calculations reproduce experimental electronic structures, that electrochemical data show systematic frontier orbital modulation yielding strongly photo-oxidizing complexes, and that DNA-binding studies (with docking and QM/MM support) show higher CT-DNA affinity for dppz-o-CN versus dpq-o-CN analogs.
+- **Visible evidence base** Abstract text only; no figures, tables, experimental procedures, crystallographic data, spectra, or computational details were provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, crystallographic data (CCDC deposition), electrochemical data, emission spectra, DNA-binding titration data, computational coordinates and methods, and any supporting information
+
+## Reviewer
+- **Overall assessment** The abstract presents a coherent and potentially interesting structure-property study of cyano-substituted Rh(III) complexes, with a logical progression from synthesis to photophysics, electrochemistry, and biomolecular interactions. However, the evidence base available for this review is limited to the abstract, which precludes independent verification of the central claims. The conclusions are plausible and internally consistent, but several quantitative and mechanistic claims cannot be assessed without the underlying data. The work may be of interest to specialists in coordination chemistry and photophysics, but its broader significance and novelty relative to prior dppz/dpq-Rh(III) literature cannot be established from the abstract alone.
+- **Who would be interested in the results, and why** Researchers in inorganic photochemistry, coordination chemistry, and bioinorganic chemistry, particularly those working on cyclometallated d-block complexes for photo-oxidizing applications, DNA-binding probes, or photodynamic therapy. The systematic electronic tuning approach may also appeal to computational chemists interested in structure-property predictions for photoactive metal complexes.
+- **Major strengths** The abstract describes a systematic series of complexes with two complementary cyclometallating ligands and two cyano-substituted ancillary ligands, enabling comparative analysis. The integration of experimental spectroscopy, electrochemistry, X-ray diffraction, and computational methods (DFT, TD-DFT, docking, QM/MM) suggests a comprehensive approach. The claim that cyano substitution red-shifts absorption and emission via pi* stabilization is mechanistically reasonable and testable.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "Compared with the corresponding dpq- and dppz-based analogs, the cyano-substituted complexes display redshifted absorption and low-temperature emission due to stabilization of the ligand pi* orbitals."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that cyano substitution causes red-shifted absorption and emission, but no quantitative data (wavelengths, extinction coefficients, emission maxima, quantum yields, or lifetimes) are provided. The attribution to "stabilization of the ligand pi* orbitals" is presented as a conclusion, but the supporting computational and electrochemical evidence is not shown.
+  - **Why it matters** The red-shift claim is a central photophysical result. Without quantitative spectral data and orbital energy analysis, the reader cannot evaluate the magnitude of the effect, whether it is consistent across all four complexes, or whether the pi* stabilization interpretation is uniquely supported versus alternative explanations (e.g., geometric changes, vibronic coupling).
+  - **Resolution test** Provide absorption and emission spectra with tabulated maxima and extinction coefficients for all complexes and their non-cyano analogs, along with computed orbital energies and difference densities for the relevant excited states.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "Electrochemical studies reveal systematic modulation of the frontier orbital energies by cyano substitution and fluorination, resulting in strongly photo-oxidizing complexes."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims systematic frontier orbital modulation and strong photo-oxidizing character, but no electrochemical potentials, HOMO/LUMO energy values, or comparisons to reference complexes are given. The term "strongly photo-oxidizing" is not quantified (e.g., estimated excited-state oxidation potentials).
+  - **Why it matters** The photo-oxidizing capability is a key functional claim that would determine potential applications. Without redox potentials and excited-state energy estimates, the claim is not verifiable and the practical significance cannot be assessed.
+  - **Resolution test** Provide cyclic voltammetry data (E1/2 or Ep values) for all complexes, calculated HOMO/LUMO energies from DFT, and estimated excited-state reduction potentials using the emission maxima.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "DNA-binding studies, supported by molecular docking and QM/MM calculations, show that the dppz-o-CN complexes exhibit higher affinity for CT-DNA than the dpq-o-CN analogs owing to their larger pi-conjugated aromatic surface and favorable electrostatic interactions."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract reports higher DNA-binding affinity for dppz-o-CN complexes but provides no binding constants, stoichiometries, or experimental methods (e.g., spectrophotometric titration, viscosity, competitive displacement). The mechanistic attribution to "larger pi-conjugated aromatic surface and favorable electrostatic interactions" is presented without quantitative support from docking scores or QM/MM interaction energies.
+  - **Why it matters** DNA-binding affinity and mode are central to the bioinorganic relevance of the work. Without quantitative binding data and computational energy decomposition, the comparative claim and its mechanistic basis cannot be evaluated.
+  - **Resolution test** Provide binding constants (Kb) with errors for all complexes, experimental conditions, and docking scores or QM/MM interaction energies that support the stated structural and electrostatic rationale.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Ligand nomenclature
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The ligand abbreviations dpq-o-CN and dppz-o-CN are introduced without defining the parent ligands dpq and dppz in the abstract. Readers unfamiliar with the field may not know these are dipyridoquinoxaline and dipyridophenazine derivatives.
+  - **Required correction** Define dpq and dppz at first mention, or provide full chemical names for the cyano-substituted ligands.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Precision
+  - **Affected element** Emission description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract specifies "low-temperature emission" but does not state the temperature or matrix used (e.g., 77 K glass). This is relevant because emission energies and band shapes can vary with matrix and temperature.
+  - **Required correction** Specify the measurement temperature and solvent or matrix in the abstract or methods.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Complex naming
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not indicate how many complexes were synthesized (e.g., four combinations of ppz/dfppz with dpq-o-CN/dppz-o-CN) or whether all were fully characterized.
+  - **Required correction** State the number of complexes and any cases where full characterization was not achieved.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The central photophysical, electrochemical, and DNA-binding claims are not quantitatively supported in the abstract, and the underlying data are not available for verification.
+- **Assessment against Nature-style criteria** 
+  - Originality: The use of cyano-substituted dppz/dpq ligands for electronic tuning of Rh(III) complexes appears incremental rather than conceptually novel, but this cannot be fully assessed without comparison to prior literature.
+  - Scientific importance: The work addresses a relevant question in photoactive metal complex design, but the abstract does not demonstrate a significant advance beyond existing dppz/dpq-Rh(III) studies.
+  - Interdisciplinary readership: The topic bridges coordination chemistry, photophysics, and bioinorganic chemistry, but the abstract is written for specialists and does not frame the broader significance for a general scientific audience.
+  - Technical soundness: The combination of experimental and computational methods is appropriate, but the absence of quantitative data prevents assessment of technical rigor.
+  - Readability for nonspecialists: The abstract is dense with abbreviations and assumes familiarity with cyclometallated Rh(III) photophysics; it would benefit from clearer contextualization.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a plausible and potentially valuable study, but the central quantitative claims cannot be verified without the full manuscript. A supportive recommendation would require access to the experimental and computational data.
+
+## Risk / unsupported claims
+- The claim that cyano substitution "leaves the distorted octahedral coordination geometry" is unsupported in the abstract, as no structural parameters or comparison metrics are provided.
+- The claim that DFT/TD-DFT calculations "reproduce the experimental electronic structures" is unverifiable without computational details or error metrics.
+- The claim that the complexes are "strongly photo-oxidizing" is not quantified and cannot be assessed.
+- The comparative DNA-binding affinity claim is unsupported without binding constants or statistical significance.
+- The mechanistic attribution of DNA-binding differences to "larger pi-conjugated aromatic surface and favorable electrostatic interactions" is not backed by quantitative computational or experimental evidence in the abstract.

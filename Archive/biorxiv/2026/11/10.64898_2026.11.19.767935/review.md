@@ -1,0 +1,99 @@
+## Review setup
+- **Input scope** Full manuscript text including abstract, introduction, methods, results, discussion, data availability, and supplementary figure descriptions.
+- **Assessment boundary** Structural and functional claims regarding SaPIbov1 Rep helicase, including crystal and cryo-EM structures, DNA binding modes, conformational dynamics, and predicted primase interactions.
+- **Shared manuscript claim summary** The authors report crystal and cryo-EM structures of the homohexameric AAA+ helicase SaPIbov1 Rep in apo and nucleotide plus duplex DNA-bound states. They identify that the protein uses PL1 and an elongated PS1 for DNA binding in the absence of H2i, observe asymmetric ring conformations via 3DVA, and propose a hand-over-hand translocation model. They also report that the N-terminus binds the cognate primase and predict primase-mediated recruitment of host DNA polymerase III.
+- **Visible evidence base** Crystal structure at 2.7 Å (apo), cryo-EM consensus reconstruction at 3.06 Å, 3DVA analyses, sequence alignments, structural comparisons to Cch and MCM, AlphaFold3 predictions, and biochemical binding assays for primase interaction.
+- **Missing materials affecting confidence** Extended Data Tables 1 and 2 (crystallographic and cryo-EM statistics) are referenced but not provided. Supplementary Figures 1–9 and Supplementary Movies 1–3 are referenced but not included. No experimental validation of the proposed translocation model is provided. No functional data (e.g., ATPase activity, unwinding assays) are shown.
+
+## Reviewer
+- **Overall assessment** This manuscript presents a substantial structural characterization of a minimal self-loading helicase from a mobile genetic element. The crystal structure of the apo form and the cryo-EM structure of the DNA-bound form provide valuable insights into how this SF6 helicase engages duplex DNA without the H2i motif found in MCM helicases. The 3DVA analysis revealing conformational dynamics of seam subunits is a notable strength. However, several technical details and interpretive claims require clarification or additional support. The proposed translocation model, while plausible, is not directly tested. The primase interaction data are limited to binding assays, and the prediction of DNA polymerase III recruitment is speculative. Overall, the structural work appears technically sound, but the broader functional implications are not fully established from the provided evidence.
+- **Who would be interested in the results, and why** Structural biologists studying hexameric helicases, particularly AAA+ and SF6 family members, will find the structures valuable for understanding alternative DNA engagement strategies. Researchers working on mobile genetic elements, phage biology, and horizontal gene transfer in Staphylococcus aureus will be interested in the mechanistic details of SaPI replication initiation. The comparison to MCM helicases may also appeal to those studying eukaryotic DNA replication origins.
+- **Major strengths** 1. The first DNA-bound structure of a SF6 SaPI-encoded Rep helicase, filling a gap in the field. 2. Clear demonstration that PL1 and elongated PS1 compensate for the absence of H2i. 3. Use of 3DVA to capture conformational dynamics of seam subunits, providing insight into ring opening and closing. 4. Structural comparison to Cch and MCM is informative and well contextualized. 5. The proposed hand-over-hand translocation model is mechanistically coherent and testable.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The cryo-EM structure at 3.06 Å resolution is used to support detailed claims about nucleotide occupancy at specific subunit interfaces and DNA binding modes.  
+  - **Evidence pointer** Methods section "Image processing"; Extended Data Table 2 (not provided)  
+  - **Concern** The consensus reconstruction at 3.06 Å is used to assign AMP-PNP to B-C, C-D, and D-E interfaces and ADP to the E-F interface. At this resolution, unambiguous discrimination between AMP-PNP and ADP is challenging, especially without clear density for the gamma-phosphate or the imido group. The authors do not describe how nucleotide identity was assigned, nor do they provide local resolution estimates for the nucleotide binding sites.  
+  - **Why it matters** The nucleotide occupancy gradient is central to the proposed translocation model. If nucleotide assignments are incorrect, the model's foundation is weakened.  
+  - **Resolution test** Provide local resolution maps, difference maps (e.g., AMP-PNP vs ADP), or omit maps for the nucleotide binding sites. Alternatively, state explicitly the criteria used for nucleotide assignment and acknowledge the resolution limitations.  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The authors state that the duplex DNA in the lower part of the staircase adopts an intermediate A-B form (ABI 0.49) transitioning to a more A-form (ABI 0.15) toward the top.  
+  - **Evidence pointer** Results section "Substrate binding induces an asymmetric staircase architecture"; Figure 2 (not provided)  
+  - **Concern** The ABI values are presented as quantitative measures, but the methodology for calculating ABI is not described in the Methods. It is unclear whether this is a published metric or a custom calculation. Additionally, the significance of the ABI difference (0.49 vs 0.15) is not statistically assessed, and the number of base pairs analyzed (8 bp) is small.  
+  - **Why it matters** The ABI transition is used to support the claim that the helicase distorts duplex DNA, which is a key functional interpretation. Without a clear methodology and statistical support, this claim is not fully substantiated.  
+  - **Resolution test** Describe the ABI calculation method, provide per-base-pair values, and include an uncertainty estimate. If ABI is a published metric, cite it appropriately.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Scientific importance  
+  - **Claim pointer** The authors propose that the duplex-bound single hexamer represents a pre-replicative intermediate preceding double hexamer assembly.  
+  - **Evidence pointer** Results section "Substrate binding induces an asymmetric staircase architecture"; Discussion  
+  - **Concern** This is a speculative interpretation. The authors acknowledge that they cannot resolve whether this state is a productive intermediate or a kinetically trapped state. However, the framing in the abstract and discussion leans toward the former without direct evidence. No experiments are presented to test whether this single hexamer can progress to a double hexamer or initiate unwinding.  
+  - **Why it matters** The significance of the structure depends partly on whether it represents a physiologically relevant state. Overinterpretation could mislead the field.  
+  - **Resolution test** Soften the language to clearly distinguish between observation and hypothesis. Alternatively, provide biochemical data (e.g., gel filtration, crosslinking) showing that the single hexamer can form double hexamers under appropriate conditions.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The authors state that the N-terminus of SaPIbov1 Rep binds its cognate primase, and predict that the primase recruits the host DNA polymerase III.  
+  - **Evidence pointer** Results section "Primase is predicted to recruit a host polymerase"; Supplementary Figure 8 (not provided)  
+  - **Concern** The binding data are not shown in the main text or described in sufficient detail. It is unclear whether this is a co-purification, pull-down, or quantitative binding assay. The AlphaFold prediction of DNA polymerase III interaction is presented without experimental validation.  
+  - **Why it matters** The primase interaction is presented as a key finding, but the evidence is thin. The prediction about DNA polymerase III recruitment is speculative and could be overstated.  
+  - **Resolution test** Provide the binding data with appropriate controls and quantitative analysis. Clearly label the DNA polymerase III interaction as a prediction requiring experimental testing.  
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Readability for nonspecialists  
+  - **Affected element** Abstract  
+  - **Evidence pointer** Abstract  
+  - **Issue** The abstract uses terms like "pre-sensor 1 β-hairpin" and "3D variability analysis" without brief explanations. Nonspecialists may struggle to understand the significance.  
+  - **Required correction** Add brief parenthetical explanations for specialized terms, or rephrase to make the abstract more accessible.  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Technical soundness  
+  - **Affected element** Methods section "SaPIbov1 Rep crystallization"  
+  - **Evidence pointer** Methods section  
+  - **Issue** The crystallization conditions are described only as "hanging-drop vapor diffusion method" without specifying the precipitant, pH, or temperature. This limits reproducibility.  
+  - **Required correction** Provide full crystallization conditions, including reservoir composition and temperature.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Technical soundness  
+  - **Affected element** Methods section "Image processing"  
+  - **Evidence pointer** Methods section  
+  - **Issue** The number of particles used for the final reconstruction is stated (217,928), but the resolution estimation method (gold-standard FSC) is not explicitly described.  
+  - **Required correction** State the FSC criterion and whether masking or other corrections were applied.  
+  - **Concern ID** R1-m4  
+  - **Severity** Minor  
+  - **Axis** Scientific importance  
+  - **Affected element** Discussion  
+  - **Evidence pointer** Discussion  
+  - **Issue** The comparison to SF3 SaPI Reps is brief and could be expanded to highlight the evolutionary implications more clearly.  
+  - **Required correction** Add a short paragraph discussing the potential evolutionary pathways that led to SF3 versus SF6 helicase usage in related mobile elements.  
+  - **Concern ID** R1-m5  
+  - **Severity** Minor  
+  - **Axis** Readability for nonspecialists  
+  - **Affected element** Figure legends (not provided)  
+  - **Evidence pointer** Figure legends (not provided)  
+  - **Issue** Figure legends are not included in the manuscript text, making it difficult to assess figure clarity.  
+  - **Required correction** Ensure figure legends are self-contained and describe all panels, including any color coding or abbreviations.  
+- **Technical failings that need to be addressed before the case is established** 1. Nucleotide identity assignment at 3.06 Å requires justification (R1-M1). 2. ABI calculation methodology is missing (R1-M2). 3. Primase binding data are not shown in sufficient detail (R1-M4). 4. Extended Data Tables and Supplementary Figures are not provided, preventing full assessment of data quality.
+- **Assessment against Nature-style criteria**  
+  - Originality: The work is original in providing the first DNA-bound structure of a SF6 SaPI Rep helicase. The finding that an elongated PS1 compensates for the absence of H2i is novel.  
+  - Scientific importance: The results are important for understanding minimal helicase systems and the diversity of AAA+ helicase mechanisms. However, the functional implications are not fully tested, limiting the immediate impact.  
+  - Interdisciplinary readership: The work will appeal primarily to structural biologists and those studying DNA replication and mobile genetic elements. The broader readership may find the specialized terminology challenging.  
+  - Technical soundness: The structural work appears technically sound, but the nucleotide assignment and ABI calculations need clarification. The functional claims require additional support.  
+  - Readability for nonspecialists: The abstract and introduction are reasonably accessible, but the results section assumes significant background knowledge.  
+- **Recommendation posture** Supportive if technical concerns are resolved. The structural data are valuable and likely to be of interest to the field. However, the nucleotide assignment, ABI methodology, and primase interaction data must be clarified or strengthened. The speculative aspects of the translocation model should be clearly labeled as hypotheses.
+
+## Risk / unsupported claims
+- The claim that the captured single hexamer represents a pre-replicative intermediate preceding double hexamer assembly is not directly supported by the data and is acknowledged by the authors as unresolved.
+- The prediction that primase recruits host DNA polymerase III is based solely on AlphaFold modeling and lacks experimental validation.
+- The statement that SaPIbov1 Rep may preferentially bind duplex DNA over ssDNA is inferred from a single structure with a short, low-Tm duplex and is not tested biochemically.
+- The proposed hand-over-hand translocation model is speculative and not directly tested in this study.
+- The claim that the elongated PS1 functionally compensates for the absence of H2i is based on structural comparison and is not supported by functional assays.

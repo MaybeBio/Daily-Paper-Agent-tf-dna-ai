@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors introduce REGAL, a reinforcement learning framework that explicitly programs enhancer regulatory grammar (motif identity, number, and arrangement) under sequence-to-function oracles. They claim that REGAL generates tissue-specific enhancers across species, that tissue specificity requires coordinated activation and repression, depends on motif composition and spatial organization, and uses distinct strategies across tissues, and that REGAL-designed enhancers outperform nucleotide-level optimizers and match or exceed leading designs in multiple model systems.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary data were supplied
+- **Missing materials affecting confidence** Full manuscript, methods description, all figures and tables, experimental validation details, statistical analyses, and comparison benchmarks
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually appealing framework that treats enhancer regulatory grammar as an explicit, programmable substrate. The claim that grammar can be designed and validated across multiple species is potentially significant. However, the abstract alone provides insufficient detail to assess the technical soundness of the reinforcement learning approach, the rigor of the experimental validations, or the strength of the comparative claims. Several assertions, particularly regarding the necessity of coordinated activation and repression and the superiority over existing methods, are stated without supporting quantitative evidence. The work is likely of interest to the gene regulation and synthetic biology communities, but the case is not established from the supplied material.
+- **Who would be interested in the results, and why** Researchers in gene regulation, enhancer biology, computational genomics, and synthetic biology would be interested. The framework offers a potential route from sequence-to-function models to programmable enhancer design, which is relevant for understanding tissue-specific gene control and for applications in gene therapy and synthetic circuits.
+- **Major strengths** The conceptual shift from optimizing nucleotide sequences to explicitly programming regulatory grammar is a clear and potentially impactful idea. The claim of cross-species applicability using interchangeable oracles and motif vocabularies suggests a modular and generalizable design. The inclusion of in vivo validation in transgenic mouse embryos and comparisons across zebrafish and Drosophila indicates an ambitious experimental scope.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "REGAL generated tissue-specific enhancers across species using the same placement architecture with interchangeable oracles and motif vocabularies."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not describe the reinforcement learning formulation, the state and action spaces, the reward functions, or how the oracles are trained and validated. Without this information, it is impossible to evaluate whether the framework is technically sound, reproducible, or whether the reported successes could arise from artifacts such as oracle overfitting or reward hacking.
+  - **Why it matters** The central claim of the paper rests on the validity of the REGAL framework. If the learning procedure or the oracles are flawed, the designed enhancers may not reflect genuine regulatory grammar but rather artifacts of the optimization process.
+  - **Resolution test** Provide a detailed methods section describing the reinforcement learning setup, oracle training and evaluation, and controls demonstrating that the framework learns grammar rather than memorizing training sequences.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence strength
+  - **Claim pointer** "tissue specificity requires coordinated target-tissue activation and off-target repression, depends on both motif composition and spatial organization, and employs distinct regulatory strategies across tissues."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** This is a strong mechanistic claim, but the abstract provides no quantitative data, perturbation results, or statistical comparisons to support it. The phrase "experimental validation and perturbation revealed" is vague and does not indicate the scale, controls, or reproducibility of the experiments.
+  - **Why it matters** The claim that coordinated activation and repression is a general requirement for tissue specificity is a significant biological assertion. If not rigorously supported, it could overstate the universality of the finding and mislead subsequent research.
+  - **Resolution test** Present perturbation data with appropriate controls, effect sizes, and statistical significance for multiple enhancers and tissues, and show that the requirement for coordinated activation and repression holds across the tested contexts.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Comparative validity
+  - **Claim pointer** "REGAL-designed enhancers drove predicted lineage-specific expression in transgenic mouse embryos, outperformed a nucleotide-level optimizer in human cells, and matched or exceeded leading designs in zebrafish and Drosophila at notably shorter length."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The comparative claims are stated without any metrics, benchmarks, or statistical tests. It is unclear what "outperformed" and "matched or exceeded" mean in quantitative terms, how the comparators were chosen, or whether the comparisons were fair in terms of optimization effort and evaluation criteria.
+  - **Why it matters** The claim of superiority over existing methods is a key selling point. Without transparent benchmarks and statistical rigor, the comparison cannot be independently assessed, and the claim may not hold under closer scrutiny.
+  - **Resolution test** Provide detailed benchmark results with defined metrics, error bars, and statistical tests, and describe the comparator methods and their optimization budgets to ensure fair comparison.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "regulatory grammar" is used as a central concept but is not defined precisely. It is unclear whether it refers to motif identity, spacing, orientation, or higher-order interactions.
+  - **Required correction** Provide a clear operational definition of regulatory grammar in the abstract or introduction.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Framework availability
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** No mention is made of code or data availability, which is important for a computational framework.
+  - **Required correction** State in the abstract or methods that code and data will be made publicly available.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scope
+  - **Affected element** Species coverage
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract claims cross-species applicability but does not specify which species were tested beyond mouse, human, zebrafish, and Drosophila.
+  - **Required correction** List the species used and clarify whether the framework is applicable to species not tested.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3
+- **Assessment against Nature-style criteria** Originality is high, as the explicit programming of regulatory grammar is a novel angle relative to nucleotide-level optimization. Scientific importance is potentially high, given the relevance to gene regulation and design. Interdisciplinary readership is plausible, spanning computational biology, molecular biology, and synthetic biology. Technical soundness cannot be assessed from the abstract alone, and the lack of methodological detail is a major gap. Readability for nonspecialists is adequate, though the abstract assumes familiarity with enhancer biology and reinforcement learning.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual framework is promising, but the abstract does not provide sufficient technical or quantitative detail to support the major claims. A full manuscript with methods, data, and benchmarks is required for a fair assessment.
+
+## Risk / unsupported claims
+- The claim that tissue specificity requires coordinated target-tissue activation and off-target repression is unsupported without perturbation data.
+- The claim that REGAL outperforms a nucleotide-level optimizer and matches or exceeds leading designs is unsupported without defined metrics and statistical tests.
+- The claim of cross-species generalizability is unverifiable without details on the species tested and the oracle configurations.
+- The overall effectiveness of the reinforcement learning framework is not assessable without a description of the algorithm and its training procedure.

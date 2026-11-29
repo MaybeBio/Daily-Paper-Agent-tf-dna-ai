@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43079967",
+  "title": "Locating resolution-dependent behavioral correspondence in qualitative DNA-damage response models.",
+  "authors": "Ovalle, Carlos Ramirez",
+  "journal": "Journal of bioinformatics and computational biology",
+  "published_date": "2026-11-25",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 2,
+  "one_liner_zh": "该文比较DNA损伤反应模型的动态行为对应性，但聚焦于系统建模与形式化验证，无蛋白质-DNA互作、无AI/物理模拟方法，与本课题仅边缘相关。",
+  "abstract": "Models with the same stable-fate predictions can differ in whether a response persists after a signal is withdrawn. We compare the published Calzone death-receptor model with its documented CASP3-to-CASP8 feedback-deletion variant, using one fixed interface observing NFkB, CASP3 and mitochondrial permeability transition. Both variants reach survival, apoptosis and necrosis under sustained TNF. An automatically extracted shared state follows 8 asynchronous updates and the visible history CASP3 activation. From that state, sustained-stimulation continuations have the same exact observable language. Allowing TNF withdrawal breaks correspondence: the feedback-positive continuation preserves CASP3 and has only an apoptotic terminal fate, whereas the feedback-negative continuation permits CASP3 deactivation and has only the model's naive terminal signature. Exact simulation certificates and an independent model checker verify this conditioned comparison. A verified 12-action counterexample also refutes global sustained trace equivalence; the reverse trace inclusion remains undecided. Thus, branching alone does not separate globally trace-equivalent biological models in this case. A secondary DNA-damage example illustrates correspondence changes across three declared interfaces. The study provides a reproducible relational reconstruction of a published commitment phenomenon, not a newly discovered mechanism or wet-lab validation.",
+  "abstract_zh": "具有相同稳定命运预测的模型，在信号撤除后反应是否持续方面可能有所不同。我们比较了已发表的Calzone死亡受体模型与其记录的CASP3至CASP8反馈缺失变体，使用一个固定接口观察NFkB、CASP3和线粒体通透性转变。两种变体在持续TNF刺激下均达到生存、凋亡和坏死状态。自动提取的共享状态遵循8次异步更新及可见历史CASP3激活。从该状态出发，持续刺激的延续具有完全相同的可观察语言。允许TNF撤除则打破对应关系：反馈阳性延续保持CASP3活性，仅具有凋亡终末命运；而反馈阴性延续允许CASP3失活，仅具有模型的原始终末特征。精确模拟证书和独立模型检查器验证了这一条件化比较。一个经过验证的12动作反例也反驳了全局持续迹等价性；反向迹包含关系仍未确定。因此，在此案例中，仅分支结构并不能区分全局迹等价的生物模型。一个次要的DNA损伤示例说明了三种声明接口下的对应关系变化。本研究提供了已发表承诺现象的可复现关系重建，而非新发现的机制或湿实验验证。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43079967/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43079967/",
+  "paper_page_path": "papers/pubmed/43079967/index.html"
+}

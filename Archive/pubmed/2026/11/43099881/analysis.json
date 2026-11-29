@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43099881",
+  "title": "Identification of MAM-Related Biomarkers NBEAL2 and TNIP1 in Osteoporosis: Evidence From Bioinformatics and Experimental Validation.",
+  "authors": "Liu, Zhitao; Tang, Yuquan; Tang, Jia; Zhang, Zhen; Hai, Yuanping; Huang, Heqing; Meng, Kaishun",
+  "journal": "Immunity, inflammation and disease",
+  "published_date": "2026-11-27",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 2,
+  "one_liner_zh": "该文通过生物信息学与实验验证识别骨质疏松相关MAM生物标志物，仅涉及TF-mRNA调控网络中的转录因子列举，无蛋白质-DNA互作建模或AI/物理模拟方法，与本课题关联微弱。",
+  "abstract": "BACKGROUND: Osteoporosis (OP) is a chronic skeletal disorder characterized by decreased bone mass and microarchitectural deterioration, leading to an increased risk of fractures. Mitochondria-associated endoplasmic reticulum membranes (MAMs) are critical hubs for inter-organelle communication, regulating calcium homeostasis, lipid metabolism, and apoptosis; however, their role in OP remains largely unexplored. This study aimed to investigate the potential mechanisms of MAMs in OP using bioinformatics approaches. METHODS: Publicly available low- and high-BMD monocyte datasets (GSE56815 and GSE56814) and MAM-related genes were analyzed. DEGs between low- and high-BMD groups and between MAM-related clusters were intersected to obtain candidate genes. The Boruta algorithm and expression validation were used to screen for potential biomarkers. A back-propagation (BP) neural network was constructed to distinguish low- from high-BMD samples. Additionally, functional enrichment analysis, immune cell infiltration profiling, molecular regulatory network construction, and compound prediction were performed. The expression levels of candidate biomarkers were validated by reverse transcription quantitative polymerase chain reaction (RT-qPCR). In addition, an ovariectomy-induced osteoporosis model was established in female C57BL/6 J mice, and tibial NBEAL2 and TNIP1 expression was assessed by immunohistochemistry (IHC). RESULTS: NBEAL2 and TNIP1 were retained as candidate biomarkers and showed lower expression in the low-BMD group than in the high-BMD group. The BP neural network showed discriminative ability across the training and validation datasets. Pathways co-enriched by NBEAL2 and TNIP1 included the ribosome, chemokine signaling pathway, and regulation of the actin cytoskeleton. xCell analysis identified five differential cell-type signatures, including a CD8 + T-cell signature. Transcription factors (TFs) shared by both biomarkers in the TF-mRNA regulatory network included JUN, GATA2, and SRF. CTD analysis identified two compounds associated with NBEAL2 upregulation and six associated with TNIP1 upregulation. RT-qPCR results confirmed that both biomarkers were significantly downregulated in the OP group. IHC showed significantly lower NBEAL2 expression in OVX bone tissue than in sham controls (p < 0.05), whereas TNIP1 expression did not differ significantly between the groups. CONCLUSION: NBEAL2 and TNIP1 were identified as candidate biomarkers associated with low BMD and OP, providing hypotheses for further mechanistic investigation. Animal-model validation further supported the tissue-level relevance of NBEAL2 in OP.",
+  "abstract_zh": "背景：骨质疏松症（OP）是一种慢性骨骼疾病，其特征为骨量减少和微结构退化，导致骨折风险增加。线粒体相关内质网膜（MAMs）是细胞器间通讯的关键枢纽，调节钙稳态、脂质代谢和凋亡；然而，其在OP中的作用仍 largely 未被探索。本研究旨在利用生物信息学方法探讨MAMs在OP中的潜在机制。方法：分析了公开可用的低和高骨密度单核细胞数据集（GSE56815和GSE56814）及MAM相关基因。将低和高BMD组之间以及MAM相关簇之间的差异表达基因（DEGs）取交集，以获得候选基因。使用Boruta算法和表达验证筛选潜在生物标志物。构建了反向传播（BP）神经网络以区分低和高BMD样本。此外，进行了功能富集分析、免疫细胞浸润谱分析、分子调控网络构建和化合物预测。通过逆转录定量聚合酶链反应（RT-qPCR）验证候选生物标志物的表达水平。此外，在雌性C57BL/6 J小鼠中建立了卵巢切除诱导的骨质疏松模型，并通过免疫组织化学（IHC）评估胫骨NBEAL2和TNIP1的表达。结果：NBEAL2和TNIP1被保留为候选生物标志物，且在低BMD组中的表达低于高BMD组。BP神经网络在训练和验证数据集中显示出区分能力。NBEAL2和TNIP1共同富集的通路包括核糖体、趋化因子信号通路和肌动蛋白细胞骨架的调控。xCell分析识别出五种差异细胞类型特征，包括CD8 + T细胞特征。在TF-mRNA调控网络中，两种生物标志物共享的转录因子（TFs）包括JUN、GATA2和SRF。CTD分析识别出两种与NBEAL2上调相关的化合物和六种与TNIP1上调相关的化合物。RT-qPCR结果证实，两种生物标志物在OP组中均显著下调。IHC显示，OVX骨组织中NBEAL2表达显著低于假手术对照组（p < 0.05），而TNIP1表达在两组间无显著差异。结论：NBEAL2和TNIP1被确定为与低BMD和OP相关的候选生物标志物，为进一步机制研究提供了假设。动物模型验证进一步支持了NBEAL2在OP中的组织水平相关性。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43099881/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43099881/",
+  "paper_page_path": "papers/pubmed/43099881/index.html"
+}

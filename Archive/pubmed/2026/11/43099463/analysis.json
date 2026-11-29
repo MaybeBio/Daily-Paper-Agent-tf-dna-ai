@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43099463",
+  "title": "Integrated multi-omics analysis identifies ELF1 as a B-Cell-associated prognostic biomarker in breast cancer.",
+  "authors": "Zhang, Shiheng; Cui, Jintao; Cheng, Yajie; Wang, Xinshuai",
+  "journal": "BMC cancer",
+  "published_date": "2026-11-27",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 3,
+  "one_liner_zh": "该研究通过多组学整合和机器学习将转录因子ELF1鉴定为乳腺癌B细胞相关预后标志物，但核心是预后生物标志物发现与免疫微环境分析，未涉及TF-DNA结合位点预测、互作界面或三维结构建模，仅边缘涉及转录因子，与本课题的蛋白质-DNA互作机制建模关联较弱。",
+  "abstract": "BACKGROUND: Breast cancer progression is influenced not only by tumor-intrinsic alterations but also by interactions within the tumor immune microenvironment (TIME). We aimed to identify genetically regulated susceptibility genes associated with immune-related cellular states in breast cancer. METHODS: We first performed a transcriptome-wide association study (TWAS) using FinnGen summary statistics to identify candidate genetically regulated genes associated with breast cancer susceptibility. Their transcriptional activity was subsequently mapped onto the GSE176078 single-cell atlas using AUCell, UCell, and AddModuleScore. Because B cells consistently showed the highest enrichment, we further applied hdWGCNA to characterize co-expression modules associated with the high TWAS score (HTS) state. We then integrated LASSO, Random Forest, Boruta, and XGBoost analyses to prioritize candidate hub genes. The prognostic and immunological relevance of ELF1 was further evaluated in GSE96058 (n = 3,273) and METABRIC (n = 2,509). Functional validation was further performed using ELF1-modulated B-cell models, including Raji and GM12878 cells, together with direct co-culture assays with MDA-MB-231 breast cancer cells. RESULTS: TWAS analysis identified 65 candidate genetically regulated genes, and their activity appeared to be preferentially enriched in B cells. hdWGCNA further linked HTS-associated modules to RNA splicing and B-cell activation pathways. Among the candidate genes, ELF1 was the only candidate feature consistently prioritized across all four machine learning algorithms. Low ELF1 expression was associated with inferior overall survival in the GSE96058 cohort, while a consistent survival trend was observed in the METABRIC cohort. ELF1 expression positively correlated with naive B-cell infiltration but showed negative correlations with plasma cells and M0/M1 macrophages. Functional experiments demonstrated that ELF1 modulation affected B-cell proliferation, activation marker expression, RNA splicing-related molecules, and altered the proliferative and invasive behaviors of breast cancer cells in direct co-culture systems. CONCLUSION: By integrating TWAS, single-cell transcriptomics, machine learning, and preliminary experimental validation, we identified ELF1 as a B-cell-associated prognostic biomarker in breast cancer. These findings suggest that ELF1 may represent a molecular link between genetically regulated expression patterns and B-cell-related immune states within the tumor microenvironment.",
+  "abstract_zh": "背景：乳腺癌的进展不仅受肿瘤内在改变的影响，还受肿瘤免疫微环境（TIME）内相互作用的影响。我们旨在识别与乳腺癌中免疫相关细胞状态相关的遗传调控易感基因。方法：我们首先使用FinnGen汇总统计数据进行转录组全关联研究（TWAS），以识别与乳腺癌易感性相关的候选遗传调控基因。随后，利用AUCell、UCell和AddModuleScore将其转录活性映射到GSE176078单细胞图谱上。由于B细胞始终显示出最高的富集度，我们进一步应用hdWGCNA来表征与高TWAS评分（HTS）状态相关的共表达模块。然后，我们整合了LASSO、随机森林、Boruta和XGBoost分析，以优先筛选候选核心基因。进一步在GSE96058（n = 3,273）和METABRIC（n = 2,509）中评估了ELF1的预后和免疫学相关性。使用ELF1调控的B细胞模型（包括Raji和GM12878细胞）以及直接与MDA-MB-231乳腺癌细胞共培养的试验进行了功能验证。结果：TWAS分析识别出65个候选遗传调控基因，其活性似乎在B细胞中优先富集。hdWGCNA进一步将HTS相关模块与RNA剪接和B细胞激活通路联系起来。在候选基因中，ELF1是唯一在所有四种机器学习算法中一致优先筛选出的候选特征。在GSE96058队列中，低ELF1表达与较差的总生存期相关，而在METABRIC队列中观察到一致的生存趋势。ELF1表达与初始B细胞浸润呈正相关，但与浆细胞和M0/M1巨噬细胞呈负相关。功能实验表明，ELF1调控影响B细胞增殖、激活标志物表达、RNA剪接相关分子，并在直接共培养系统中改变乳腺癌细胞的增殖和侵袭行为。结论：通过整合TWAS、单细胞转录组学、机器学习和初步实验验证，我们确定ELF1为乳腺癌中B细胞相关的预后生物标志物。这些发现表明，ELF1可能代表肿瘤微环境中遗传调控表达模式与B细胞相关免疫状态之间的分子联系。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43099463/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43099463/",
+  "paper_page_path": "papers/pubmed/43099463/index.html"
+}

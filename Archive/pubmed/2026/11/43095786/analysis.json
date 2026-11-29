@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43095786",
+  "title": "GTRD 2026: expanded content and resources for deep learning.",
+  "authors": "Kolmykov, Semyon; Yevshin, Ivan; Kulyashov, Mikhail; Sharipov, Ruslan; Pintus, Sergey; Panisheva, Sofia; Sokolova, Tatiana; Zhatchenko, Sergey; Kel, Alexander; Kulakovskiy, Ivan V; Kolpakov, Fedor",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 6,
+  "one_liner_zh": "该文介绍GTRD数据库扩展，提供转录因子ChIP-seq等NGS数据及单核苷酸分辨率谱，支持深度学习模型构建，虽非直接建模TF-DNA互作，但为相关AI研究提供关键数据资源。",
+  "abstract": "Gene Transcription Regulation Database (GTRD; https://gtrd.biouml.org/) contains uniformly annotated and processed NGS data related to transcription regulation: ChIP-seq, ChIP-exo, DNase-seq, MNase-seq, ATAC-seq, and RNA-seq. The latest release significantly extends the number of available experiments. All new ChIP-seq data for human transcription factors (TFs) obtained by the Codebook Consortium were processed and annotated; GTRD now covers 85% of all known human TFs. We added new types of information related to transcription regulation: enhancer regions revealed from analysis of CAGE-seq data and single-cell ATAC-seq data. To facilitate the use of GTRD for building deep learning models, we provide direct access to the MySQL database where metadata are stored and have built profiles with single-nucleotide resolution for ChIP-seq and ATAC-seq data.",
+  "abstract_zh": "基因转录调控数据库（GTRD；https://gtrd.biouml.org/）包含统一注释和处理的与转录调控相关的NGS数据：ChIP-seq、ChIP-exo、DNase-seq、MNase-seq、ATAC-seq和RNA-seq。最新版本显著增加了可用实验的数量。由Codebook Consortium获得的所有人类转录因子（TFs）的新ChIP-seq数据均已处理和注释；GTRD现在覆盖了所有已知人类TFs的85%。我们添加了与转录调控相关的新类型信息：从CAGE-seq数据和单细胞ATAC-seq数据分析中揭示的增强子区域。为便于使用GTRD构建深度学习模型，我们提供了对存储元数据的MySQL数据库的直接访问，并为ChIP-seq和ATAC-seq数据构建了具有单核苷酸分辨率的图谱。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43095786/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43095786/",
+  "paper_page_path": "papers/pubmed/43095786/index.html"
+}

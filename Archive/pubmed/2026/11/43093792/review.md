@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Full manuscript text including abstract, introduction, methods, results, discussion, and figure legends
+- **Assessment boundary** Scientific validity of the modeling approach, interpretation of AlphaFold3 predictions, and the proposed mechanistic model for J-domain regulation of p53 binding
+- **Shared manuscript claim summary** The authors use AlphaFold3 to model full-length SV40 T-antigen hexamers on fork-like DNA substrates and propose that phosphorylation of Thr124 stabilizes a conformation where the J-domain binds to the helicase domain surface, including residues of the p53 binding site, suggesting a role for the J-domain/hsc70 complex in displacing p53 during viral DNA replication
+- **Visible evidence base** AlphaFold3 structural models (Figures 1-8), electrostatic analyses (Figure 5), PDBsum interaction analysis (Figure 6), sequence alignments (Scheme 1), supplementary figures S1-S4, and prior literature
+- **Missing materials affecting confidence** No experimental validation data, no raw AlphaFold3 output metrics (e.g., pLDDT scores beyond a single supplementary figure), no confidence intervals or error estimates for predicted interactions, no negative controls for the modeling, no coordinates files provided for independent verification
+
+## Reviewer
+- **Overall assessment** The manuscript presents an interesting hypothesis regarding the regulation of p53 binding to SV40 T-antigen through phosphorylation-dependent J-domain repositioning. The use of AlphaFold3 to model full-length T-antigen hexamers on DNA substrates is a reasonable approach given the absence of high-resolution experimental structures. However, the central claims rest entirely on computational predictions without experimental validation, and several methodological details are insufficiently described to assess the robustness of the findings. The proposed model is plausible but currently not established from the provided evidence.
+- **Who would be interested in the results, and why** Researchers studying polyomavirus replication, SV40 T-antigen structure and function, viral oncoprotein interactions with p53, and the application of AlphaFold-based modeling to viral protein complexes. The work may also interest those studying J-domain/hsp70 chaperone functions in viral replication.
+- **Major strengths** The manuscript addresses a long-standing question about the function of the J-domain during SV40 DNA replication in vivo. The use of full-length T-antigen models rather than isolated domains is a notable improvement over previous structural studies. The convergence of AlphaFold3 predictions to a single conformation upon Thr124 phosphorylation is an interesting observation. The authors appropriately acknowledge the need for experimental validation.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness of the modeling approach
+  - **Claim pointer** The authors claim that AlphaFold3 predictions converge to a single unique structure upon Thr124 phosphorylation, and that this structure is independent of seed number.
+  - **Evidence pointer** Section 3.3.1, Figure 3, Supplemental Figure S1
+  - **Concern** The manuscript does not provide sufficient details on the AlphaFold3 modeling parameters, including the number of seeds tested, the criteria for convergence, or the variance across predicted models. The claim of seed independence is stated but not demonstrated with quantitative metrics. Additionally, the pLDDT values are only described qualitatively as "generally high or very high" with a single supplementary figure, and the low-confidence C-terminus is acknowledged but its potential impact on the overall model is not discussed.
+  - **Why it matters** The central conclusion that Thr124 phosphorylation stabilizes a specific J-domain conformation depends entirely on the reliability and reproducibility of the AlphaFold3 predictions. Without quantitative convergence metrics and confidence assessments, the reader cannot evaluate whether the observed conformation is a robust prediction or an artifact of the modeling procedure.
+  - **Resolution test** Provide the number of seeds used, the RMSD or similar metric across predicted models, and a quantitative summary of pLDDT values for the J-domain, helicase domain, and interface regions. Show that the J-domain position is consistent across multiple independent runs with different seeds.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance and claim support
+  - **Claim pointer** The authors propose that the J-domain/hsc70 complex displaces p53 from T-antigen during viral DNA replication, and that this is a critical function of the J-domain in vivo.
+  - **Evidence pointer** Section 4 (Discussion), Figure 9
+  - **Concern** The proposed mechanism is entirely speculative and is not supported by any direct experimental evidence presented in this manuscript. The authors infer a functional role for the J-domain/hsc70 complex in p53 displacement based solely on the predicted spatial overlap between the J-domain and the p53 binding site. No experiments are shown to test whether J-domain binding actually displaces p53, whether hsc70 is required for this process, or whether Thr124 phosphorylation affects p53 binding in vitro or in vivo.
+  - **Why it matters** The title and abstract present the p53 displacement model as a central finding, but the evidence base is limited to computational predictions. The scientific importance of the work depends on whether the proposed mechanism is biologically meaningful, which cannot be established without experimental validation.
+  - **Resolution test** Provide experimental data demonstrating that (1) Thr124 phosphorylation affects p53 binding to T-antigen, (2) the J-domain/hsc70 complex can displace p53 from T-antigen, and (3) this process is relevant for viral DNA replication in vivo. Alternatively, substantially temper the claims to reflect the speculative nature of the model.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Technical soundness of interaction analysis
+  - **Claim pointer** The authors state that J-domain residues form multiple bonds with helicase domain residues that form the p53 binding site, and that the J-domain also interacts with residues of the p68 subunit binding site.
+  - **Evidence pointer** Section 3.3.2, Figure 6, Figure 7
+  - **Concern** The PDBsum analysis identifies contacts between J-domain residues and helicase domain residues, but the significance of these contacts is not assessed. The authors do not compare the predicted interface with known protein-protein interaction interfaces, nor do they evaluate whether the identified contacts are specific or could arise from non-specific packing in the model. The claim that a subset of p68 binding site residues remain accessible is based on visual inspection of the model, but no quantitative measure of accessibility is provided.
+  - **Why it matters** The proposed competition between p53 and the polymerase alpha-primase complex depends on the specific details of the J-domain interaction with the helicase surface. If the predicted contacts are not specific or are artifacts of the modeling, the proposed regulatory mechanism loses its foundation.
+  - **Resolution test** Provide a quantitative comparison of the predicted J-domain interface with known protein-protein interaction interfaces, and use a computational method (e.g., solvent accessibility calculations) to demonstrate that p68 binding site residues are accessible when the J-domain is bound.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract assumes familiarity with T-antigen domains and their functions without sufficient context. Terms such as "J-domain," "helicase domain," and "polymerase alpha-primase complex" are used without brief explanations.
+  - **Required correction** Add brief parenthetical explanations for key domain names and protein complexes in the abstract to make the work accessible to a broader readership.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Methods section 2.1
+  - **Evidence pointer** Section 2.1
+  - **Issue** The description of AlphaFold3 modeling is minimal. The authors state that "default parameters" were used but do not specify the version of AlphaFold3, the number of recycling steps, or any custom settings for the DNA substrate or post-translational modifications.
+  - **Required correction** Provide the specific AlphaFold3 version, the full list of input parameters, and any deviations from default settings. This is essential for reproducibility.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Discussion section
+  - **Evidence pointer** Section 4
+  - **Issue** The discussion of the proposed model's applicability to other polyomaviruses is based on sequence alignment (Scheme 1) but does not consider structural conservation. The presence of homologous residues does not guarantee that the same conformational behavior will occur.
+  - **Required correction** Acknowledge the limitation that sequence conservation does not necessarily imply structural or functional conservation, and suggest that structural modeling of other polyomavirus T-antigens would be needed to support the generalization.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (lack of quantitative convergence and confidence metrics for AlphaFold3 predictions), R1-M2 (absence of experimental validation for the proposed p53 displacement mechanism)
+- **Assessment against Nature-style criteria** Originality: The work is original in its application of AlphaFold3 to full-length T-antigen complexes and in proposing a specific mechanism for J-domain function. Scientific importance: The question of J-domain function during SV40 replication is significant, but the importance of the specific model proposed here is diminished by the lack of experimental support. Interdisciplinary readership: The work may appeal to virologists, structural biologists, and those interested in computational protein modeling, but the narrow focus on SV40 limits broader appeal. Technical soundness: The modeling approach is reasonable but insufficiently documented to assess robustness. Readability for nonspecialists: The manuscript is generally well-written but assumes significant background knowledge in polyomavirus biology.
+- **Recommendation posture** Currently not established from the provided evidence. The computational modeling is a useful starting point, but the central claims require experimental validation and more rigorous documentation of the modeling methodology.
+
+## Risk / unsupported claims
+- The claim that Thr124 phosphorylation stabilizes a specific J-domain conformation is unsupported by quantitative convergence metrics.
+- The claim that the J-domain/hsc70 complex displaces p53 from T-antigen is entirely speculative and not tested experimentally.
+- The claim that the proposed model applies to other polyomaviruses is based solely on sequence conservation and is not structurally validated.
+- The claim that the J-domain binding leaves p68 binding site residues accessible is based on visual inspection without quantitative accessibility calculations.
+- The statement that the model "suggests that there is a temporal order to the interactions" is an interpretation that goes beyond the computational evidence presented.

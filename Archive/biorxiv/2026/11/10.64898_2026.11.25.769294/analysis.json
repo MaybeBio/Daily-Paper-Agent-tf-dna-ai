@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.25.769294",
+  "title": "Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer",
+  "authors": "Suleimenov A; Seachrist D; Nicolas M; Keri R; Karaayvaz M; Yildirim M",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-27",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 2,
+  "one_liner_zh": "该文用AI从H&E病理图像推断转录组并识别TNBC转移相关基因程序，但核心是表型-转录关联而非蛋白质-DNA互作建模，无TF-DNA结合机制或物理模拟，仅边缘相关。",
+  "abstract": "<h4>Background: </h4> Triple-negative breast cancer (TNBC) is a highly aggressive and biologically heterogeneous disease for which reliable biomarkers of metastatic progression remain limited. Although transcriptomic profiling can reveal clinically important molecular programs, its routine implementation is constrained by cost, tissue availability, and workflow complexity. We hypothesized that metastasis-associated transcriptional states are encoded within routine hematoxylin and eosin (H&E) histopathology and can be recovered using artificial intelligence enabled virtual transcriptomics. <h4>Methods:</h4> We applied the Path2Space foundation model to infer genome-wide gene expression from treatment-naive TNBC H&E tissue microarrays and identified virtual transcriptomic programs associated with lymph node metastasis. We systematically validated candidate genes across three independent international TNBC cohorts (TCGA-BRCA, SCAN-B, and FUSCC). Candidate genes were evaluated in three independent international TNBC cohorts using experimentally measured RNA sequencing, followed by TNBC-specific co-expression network analysis, molecular subtype characterization, and cross-cohort meta-analysis. <h4>Results:</h4> Virtual transcriptomic analysis nominated 118 candidate genes associated with nodal status at a nominal discovery threshold; these candidates were subsequently evaluated using experimentally measured transcriptomic data across three independent international TNBC cohorts. Cross-cohort validation converged on a parsimonious two-gene Virtual Metastatic Prediction Score (VMPS) composed of TMEM184A and ZNF57, the only genes that remained significantly associated with nodal metastasis across all four datasets. TMEM184A and ZNF57 represented complementary biological programs: a TMEM184A-centered epithelial remodeling network and a ZNF57-centered KRAB zinc-finger transcriptional regulatory network. These transcriptional modules were biologically coherent and demonstrated reproducible associations with established TNBC molecular subtypes. Across TCGA-BRCA, SCAN-B, and FUSCC, the TMEM184A module showed a pooled OR of 1.44 per SD (95% CI, 1.25-1.67; I2=0%), while the two-gene VMPS showed a pooled OR of 1.58 (95% CI, 1.28-1.94). Moreover, higher VMPS and TMEM184A module activity defined reproducible metastatic risk gradients and enriched for lymph node-positive disease across independent cohorts. <h4>Conclusions:</h4> AI-enabled virtual transcriptomics transforms routine H&E histopathology into a scalable platform for molecular discovery in TNBC. These findings establish virtual transcriptomics as a scalable discovery framework for recovering biologically interpretable, metastasis associated molecular programs from routine histopathology, with potential applications in precision risk stratification.",
+  "abstract_zh": "<h4>背景：</h4> 三阴性乳腺癌（TNBC）是一种高度侵袭性且生物学异质性强的疾病，目前对其转移进展的可靠生物标志物仍然有限。尽管转录组分析可以揭示临床重要的分子程序，但其常规应用受限于成本、组织可用性和工作流程复杂性。我们假设转移相关的转录状态编码于常规苏木精-伊红（H&E）组织病理学中，并可通过人工智能驱动的虚拟转录组学加以恢复。<h4>方法：</h4> 我们应用Path2Space基础模型从未经治疗的TNBC H&E组织微阵列中推断全基因组基因表达，并识别与淋巴结转移相关的虚拟转录组程序。我们在三个独立的国际TNBC队列（TCGA-BRCA、SCAN-B和FUSCC）中系统验证了候选基因。候选基因通过实验测量的RNA测序在三个独立的国际TNBC队列中评估，随后进行TNBC特异性共表达网络分析、分子亚型表征和跨队列荟萃分析。<h4>结果：</h4> 虚拟转录组分析在名义发现阈值下提名了118个与淋巴结状态相关的候选基因；这些候选基因随后使用三个独立国际TNBC队列的实验测量转录组数据进行评估。跨队列验证收敛于一个简约的双基因虚拟转移预测评分（VMPS），由TMEM184A和ZNF57组成，这是在所有四个数据集中仍与淋巴结转移显著相关的唯一基因。TMEM184A和ZNF57代表互补的生物学程序：一个以TMEM184A为中心的上皮重塑网络和一个以ZNF57为中心的KRAB锌指转录调控网络。这些转录模块在生物学上具有连贯性，并与已建立的TNBC分子亚型表现出可重复的关联。在TCGA-BRCA、SCAN-B和FUSCC中，TMEM184A模块的合并OR为每SD 1.44（95% CI，1.25-1.67；I2=0%），而双基因VMPS的合并OR为1.58（95% CI，1.28-1.94）。此外，较高的VMPS和TMEM184A模块活性定义了可重复的转移风险梯度，并在独立队列中富集了淋巴结阳性疾病。<h4>结论：</h4> 人工智能驱动的虚拟转录组学将常规H&E组织病理学转化为TNBC分子发现的可扩展平台。这些发现确立了虚拟转录组学作为一种可扩展的发现框架，用于从常规组织病理学中恢复生物学可解释的、转移相关的分子程序，并具有在精准风险分层中的潜在应用。",
+  "has_fulltext": true,
+  "fulltext_source": "europepmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769294",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769294",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.25.769294/index.html"
+}

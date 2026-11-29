@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.24.768815",
+  "title": "Transcription Factor Binding Site Prediction in Microbial Biosynthetic Gene Cluster Families",
+  "authors": "Idris Matine; Jose Garcia Guevara; Frederick Clasen; Miao Guo; Saeed Shoaie",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-28",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 5,
+  "one_liner_zh": "该文用比较基因组学方法预测微生物BGC家族中的转录因子结合位点，虽涉及TF-DNA互作但无AI/物理模拟建模，方法偏传统序列分析，对课题有间接参考价值。",
+  "abstract": "Motivation: Transcriptional regulation of biosynthetic gene clusters (BGCs) controls secondary metabolite production, yet the regulatory elements governing BGC expression remain largely uncharacterised and unmapped across BGC diversity. Results: We present a comparative-genomic pipeline that partitions genes within each BiG-FAM BGC family into clusters of orthologous genes and discovers motifs conserved in their upstream regions. Applied to 994 families (>660,000 BGCs), it recovered characterised operators, including the EctR1 operator of ectoine clusters and both Fur and IdeR iron boxes within one siderophore family, each confined to its regulator lineage. Profiling BGC-encoded proteins against curated TF families mapped pathway-specific regulators across 921 families, revealing LysR in every biosynthetic class and LytTR as RiPP-restricted. Sequence similarity networks of 20 regulator families, combined with motif clustering, resolved TF subfamilies whose motifs match characterised binding sites. The resource prioritises candidate TF binding-site pairs for experimental testing. Availability and Implementation: The BGC-TFBS web resource is freely available at https://bgc-tfbs.sites.er.kcl.ac.uk/ without registration. The Motif-Miner pipeline (https://github.com/sysbiomelab/Motif-Miner; https://doi.org/10.5281/zenodo.23067090) and the web resource code (https://github.com/sysbiomelab/BGC-TFBS; https://doi.org/10.5281/zenodo.23066946) are open source. Data are archived at https://doi.org/10.5281/zenodo.22766286.",
+  "abstract_zh": "动机：生物合成基因簇（BGCs）的转录调控控制着次级代谢产物的产生，然而，调控BGC表达的调控元件在很大程度上仍未表征，且未在BGC多样性中进行映射。结果：我们提出了一种比较基因组学流程，该流程将每个BiG-FAM BGC家族内的基因划分为直系同源基因簇，并发现其上游区域中保守的基序。应用于994个家族（>660,000个BGCs），它恢复了已表征的操纵子，包括ectoine簇的EctR1操纵子，以及一个铁载体家族中的Fur和IdeR铁盒，每个都局限于其调控因子谱系。针对精选的转录因子（TF）家族对BGC编码蛋白进行谱分析，在921个家族中映射了途径特异性调控因子，揭示了LysR存在于每个生物合成类别中，而LytTR则仅限于RiPP。结合基序聚类，对20个调控因子家族进行序列相似性网络分析，解析了其基序与已表征结合位点匹配的TF亚家族。该资源优先考虑候选TF结合位点对，以供实验测试。可用性和实现：BGC-TFBS网络资源可在https://bgc-tfbs.sites.er.kcl.ac.uk/免费获取，无需注册。Motif-Miner流程（https://github.com/sysbiomelab/Motif-Miner；https://doi.org/10.5281/zenodo.23067090）和网络资源代码（https://github.com/sysbiomelab/BGC-TFBS；https://doi.org/10.5281/zenodo.23066946）为开源。数据存档于https://doi.org/10.5281/zenodo.22766286。",
+  "has_fulltext": true,
+  "fulltext_source": "europepmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768815",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768815",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.24.768815/index.html"
+}

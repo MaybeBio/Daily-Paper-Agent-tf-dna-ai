@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no access to full manuscript, figures, tables, or supplementary data
+- **Shared manuscript claim summary** The authors report development of a pocket-conditioned autoregressive molecular generative (PAMG) model for scaffold decoration, leading to discovery of compound 11b as a selective STAT3 inhibitor. In vitro data show inhibition of STAT3 phosphorylation and colorectal cancer cell proliferation at 0.5-2 µM. In vivo, 11b achieved tumor growth inhibition of 81% (20 mg/kg, i.v.) in an HCT-116 xenograft model, outperforming TTI-101; oral dosing (150 mg/kg) yielded 86% TGI and synergy with chemotherapy.
+- **Visible evidence base** Abstract text only; no experimental methods, compound characterization data, statistical analyses, or raw results provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, compound synthesis and characterization details, assay protocols, statistical methods, pharmacokinetic data, toxicity data, and comparison data for TTI-101
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting application of generative molecular design to STAT3 inhibitor discovery. The computational approach is conceptually relevant, and the reported in vitro and in vivo activities are promising. However, the abstract alone provides insufficient detail to evaluate the rigor of the model, the selectivity claims, the statistical robustness of the efficacy data, or the translational relevance of the findings. Several claims are not verifiable from the supplied material.
+- **Who would be interested in the results, and why** Computational chemists and medicinal chemists working on generative models for drug discovery would be interested in the PAMG methodology. Cancer biologists and drug developers focused on STAT3 signaling and colorectal cancer therapeutics would be interested in compound 11b as a potential lead. The work may also appeal to researchers applying AI-driven approaches to scaffold optimization in oncology.
+- **Major strengths** The computational strategy is clearly framed as pocket-conditioned, which is a relevant advance over purely ligand-based generative approaches. The abstract reports both in vitro selectivity and in vivo efficacy, including a comparison to a known STAT3 inhibitor (TTI-101) and a combination study with chemotherapy. The dose-response and route-of-administration data (i.v. and oral) add translational relevance.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness of computational model
+  - **Claim pointer** The PAMG model leveraged protein pocket information to optimize scaffold decorations and led to discovery of 11b.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No details are provided on the model architecture, training data, validation strategy, or how pocket information was encoded and used during generation. The claim that the model "optimized scaffold decorations" is not supported by any quantitative benchmark, ablation, or comparison to alternative generative methods.
+  - **Why it matters** Without evidence that the pocket-conditioning meaningfully improves scaffold decoration over baseline methods, the central methodological contribution cannot be assessed. The discovery of 11b could be coincidental or attributable to other factors.
+  - **Resolution test** Provide model architecture, training and validation datasets, benchmark comparisons against non-pocket-conditioned baselines, and metrics demonstrating improved scaffold decoration quality or hit rates.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Selectivity and mechanism of action
+  - **Claim pointer** 11b selectively inhibited STAT3 phosphorylation and colorectal cancer cell proliferation at 0.5-2 µM.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The term "selectively" is used without specifying which other STAT family members, kinases, or signaling pathways were tested. The concentration range 0.5-2 µM is broad, and no potency values (e.g., IC50) are reported. The relationship between STAT3 phosphorylation inhibition and anti-proliferative effects is not quantified.
+  - **Why it matters** Selectivity is a critical claim for a transcription factor inhibitor, especially given the shared homology among STAT proteins. Without a defined selectivity panel and quantitative potency data, the claim is not verifiable.
+  - **Resolution test** Provide a selectivity panel (e.g., STAT1, STAT5, other kinases), IC50 values for STAT3 phosphorylation and cell proliferation, and evidence that anti-proliferative effects are on-target.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** In vivo efficacy and statistical robustness
+  - **Claim pointer** In an HCT-116 xenograft model, 11b (20 mg/kg, i.v.) achieved enhanced tumor growth inhibition (TGI = 81%) compared to TTI-101. Oral administration of 11b (150 mg/kg) also potently suppressed tumor growth (TGI = 86%) and synergized with the chemotherapy agent.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No group sizes, error bars, statistical tests, or significance values are reported. The comparison to TTI-101 lacks dosing details for the comparator. The synergy claim with chemotherapy is not supported by any quantitative interaction metric (e.g., combination index). The oral dose of 150 mg/kg is high, and no tolerability or toxicity data are mentioned.
+  - **Why it matters** Tumor growth inhibition percentages without statistical context cannot be interpreted. Synergy claims require formal combination analysis. High oral doses without tolerability data raise concerns about therapeutic window.
+  - **Resolution test** Provide group sizes, mean ± SEM, statistical significance values, TTI-101 dosing and schedule, combination index or equivalent synergy metric, and body weight or toxicity data for all dosing groups.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abbreviation "PAMG" is introduced without a clear one-sentence explanation of how it differs from other generative models. The phrase "pocket-conditioned" is not defined for readers unfamiliar with structure-based generative design.
+  - **Required correction** Add a brief definition of pocket-conditioning and state the key innovation relative to prior generative approaches.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness of reporting
+  - **Affected element** Compound characterization
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** No information is given on the chemical identity, purity, or synthetic accessibility of 11b.
+  - **Required correction** Include a statement on compound purity, characterization, and synthetic route in the full manuscript; mention in the abstract if space permits.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Experimental design
+  - **Affected element** In vitro concentration range
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The reported active concentration range of 0.5-2 µM is wide, and it is unclear whether this reflects a dose-response or a range across different assays.
+  - **Required correction** Report specific IC50 or EC50 values for each assay and clarify the range.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (computational model validation), R1-M2 (selectivity and mechanism), R1-M3 (in vivo statistical rigor and synergy analysis)
+- **Assessment against Nature-style criteria** Originality: The pocket-conditioned generative approach is a reasonable incremental advance, but the abstract does not demonstrate novelty beyond existing structure-based generative methods. Scientific importance: STAT3 is a validated oncology target, and an orally bioavailable inhibitor would be significant; however, the evidence here is preliminary. Interdisciplinary readership: The work bridges computational chemistry and cancer biology, but the abstract lacks sufficient detail for either community to fully evaluate it. Technical soundness: Not assessable from the abstract; key computational and experimental details are missing. Readability for nonspecialists: The abstract is generally clear but uses jargon without definition.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract reports promising results, but the central computational claim, selectivity assertion, and in vivo efficacy data cannot be verified without the full manuscript. Supportive if technical concerns are resolved.
+
+## Risk / unsupported claims
+- The claim that the PAMG model "optimized scaffold decorations" is unsupported without model details or benchmarks.
+- The claim that 11b "selectively" inhibited STAT3 phosphorylation is unsupported without a defined selectivity panel.
+- The claim of "enhanced" tumor growth inhibition compared to TTI-101 is unsupported without statistical analysis and comparator dosing details.
+- The claim of synergy with chemotherapy is unsupported without formal combination analysis.
+- The translational relevance of oral dosing is not assessable without pharmacokinetic and tolerability data.

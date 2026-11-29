@@ -1,0 +1,99 @@
+## Review setup
+- **Input scope** Full manuscript text
+- **Assessment boundary** Scientific content, methodological rigor, and validity of conclusions as presented in the manuscript
+- **Shared manuscript claim summary** The authors propose a putative regulatory axis linking gut microbiota (specifically Roseburia inulinivorans), the microbial metabolite butyrate, and the transcription factor JUN in lung adenocarcinoma (LUAD), based on integrative bioinformatics analysis of transcriptomic data, Mendelian randomization, and molecular simulations.
+- **Visible evidence base** Two GEO transcriptomic datasets (GSE40419, GSE32863), gutMGene v2.0 database, SEA and SwissTargetPrediction databases, GWAS summary statistics from Dutch Microbiome Project and IEU OpenGWAS, molecular docking and 100 ns molecular dynamics simulations, supplementary tables and figures referenced but not provided
+- **Missing materials affecting confidence** Supplementary Tables S1–S6 and Supplementary Figure S1 were referenced but not included in the provided material. Full methodological details for molecular dynamics simulations (software, force field, water model) are not fully specified. The specific SNPs used as instrumental variables and their effect sizes are not listed in the main text.
+
+## Reviewer
+- **Overall assessment** This manuscript presents a comprehensive bioinformatics workflow integrating transcriptomic analysis, Mendelian randomization, and molecular simulations to propose a gut microbiota–butyrate–JUN axis in LUAD. The study is methodologically ambitious and addresses an interesting question, but the evidence chain contains several weak links. The causal inference from MR is limited by the use of relaxed significance thresholds for instrumental variable selection, and the connection between butyrate and JUN is based primarily on database curation and in silico docking rather than functional validation. The molecular dynamics simulation is described with insufficient methodological detail to assess its validity. The conclusions are appropriately cautious in some places but overstate the strength of the evidence in others. The manuscript would benefit from clearer presentation of the MR sensitivity analyses and a more rigorous discussion of the limitations of the integrative approach.
+- **Who would be interested in the results, and why** Researchers studying the gut–lung axis in cancer, particularly those interested in the role of short-chain fatty acids in tumor biology. The bioinformatics workflow may also be of interest to methodologists developing integrative multi-omics approaches. Clinicians investigating microbiota-based biomarkers or therapeutic targets in lung cancer may find the MR results relevant, though the translational implications are speculative at this stage.
+- **Major strengths** The study integrates multiple independent data sources and analytical approaches, which is a strength in hypothesis generation. The use of two independent transcriptomic datasets with paired tumor-normal design is appropriate. The MR analysis includes several sensitivity analyses (MR-Egger, weighted median, weighted mode, leave-one-out, reverse MR) which strengthens the causal inference. The identification of JUN as a convergent node between microbial metabolite targets and TF activity is an interesting hypothesis-generating finding. The molecular docking and dynamics simulations add a structural dimension to the analysis.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Statistical rigor / causal inference
+  - **Claim pointer** The manuscript claims that MR analysis revealed 10 microbial taxa associated with LUAD after FDR correction, and specifically that genetically predicted higher abundance of Roseburia inulinivorans was associated with lower LUAD risk (OR = 0.843, 95% CI: 0.756–0.940).
+  - **Evidence pointer** Section 2.5, Table 1, Figure 5, Figure 6
+  - **Concern** The instrumental variable selection used relaxed significance thresholds (p < 5 × 10⁻⁶ or p < 1 × 10⁻⁵) for 4 of the 10 significant taxa, and the number of instrumental variables ranged from 2 to 7. The use of such relaxed thresholds substantially increases the risk of weak instrument bias, and the F-statistics reported (mean range 20.93–23.27) are only marginally above the conventional threshold of 10. For the key finding on R. inulinivorans, the specific threshold used and the number of SNPs are not clearly stated in the main text. Additionally, the MR analysis tests 207 microbial taxa, and while FDR correction was applied, the statistical power to detect true associations after correction for 207 tests is limited. The claim of a robust association for R. inulinivorans specifically is not fully supported given these methodological limitations.
+  - **Why it matters** The MR result for R. inulinivorans is a central pillar of the proposed axis. If the instrumental variables are weak or the association is a false positive due to multiple testing, the entire hypothesis linking this specific microbe to LUAD is undermined. The causal claim requires more rigorous instrumental variable selection and transparent reporting of the thresholds used for each taxon.
+  - **Resolution test** Provide a table listing for each of the 10 significant taxa: the significance threshold used, number of SNPs, F-statistics for each SNP, and the results of all sensitivity analyses. Conduct a sensitivity analysis using only SNPs meeting the genome-wide significance threshold (p < 5 × 10⁻⁸) to confirm the R. inulinivorans association. Report the results of the MR analysis without assigning p = 1 to traits for which no estimates were obtained, as this practice can distort the FDR correction.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence chain / biological plausibility
+  - **Claim pointer** The manuscript claims that "Database integration linked R. inulinivorans to butyrate and JUN" and that the findings "support a putative R. inulinivorans–butyrate–JUN regulatory axis."
+  - **Evidence pointer** Section 2.6, Figure 7
+  - **Concern** The connection between R. inulinivorans, butyrate, and JUN is established through a chain of database-derived associations. The gutMGene database links R. inulinivorans to butyrate production, and the SEA/SwissTargetPrediction databases link butyrate to JUN as a potential target. However, these databases are based on literature curation and computational predictions, not on direct experimental evidence in LUAD. The manuscript does not provide any functional data showing that butyrate actually regulates JUN activity or expression in lung cancer cells. The molecular docking score of −4.5 kcal/mol is relatively weak, and the manuscript does not compare this to known protein-ligand binding affinities or provide experimental validation. The claim of a "regulatory axis" implies a causal chain that is not supported by the evidence presented.
+  - **Why it matters** The central hypothesis of the paper is the existence of a functional axis from gut microbiota to JUN-mediated transcriptional regulation in LUAD. Without experimental validation of at least one step in this chain (e.g., butyrate affecting JUN activity in lung cancer cells), the claim remains speculative. The title and conclusions present this as a "potential" or "putative" link, but the Discussion section goes further in suggesting biological relevance.
+  - **Resolution test** Add experimental data showing that butyrate treatment of LUAD cell lines alters JUN expression, JUN DNA-binding activity, or JUN target gene expression. Alternatively, clearly reframe the conclusions to state that this is a hypothesis-generating study and that the proposed axis requires experimental validation. Provide a more critical assessment of the limitations of database-derived associations.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Methodological transparency / reproducibility
+  - **Claim pointer** The manuscript describes molecular dynamics simulations of the butyrate-JUN-DNA complex over 100 ns and reports metrics including RMSD, RMSF, Rg, SASA, and hydrogen bond analysis.
+  - **Evidence pointer** Section 2.7, Section 4.6, Figure 7c
+  - **Concern** The methods section for molecular dynamics simulation is insufficiently detailed. The software package, force field parameters, water model, simulation ensemble (NPT or NVT), temperature and pressure coupling methods, and equilibration protocol are not specified. The manuscript states that a "cubic simulative box was first constructed by establishing a neutralized NaCl environment, minimizing system energy and stabilizing systematic temperature, pressure, and density" but does not provide the specific parameters used. The choice of starting structure for the simulation (docked pose vs. crystal structure) is not clearly stated. The analysis of the simulation trajectory is described only in general terms.
+  - **Why it matters** Molecular dynamics simulations are highly sensitive to the choice of force field, simulation parameters, and analysis methods. Without these details, the results cannot be reproduced or independently verified. The claim of a "relatively stable interaction" is based on simulation data that cannot be evaluated for technical correctness.
+  - **Resolution test** Provide a complete description of the molecular dynamics simulation protocol, including software version, force field, water model, ion concentration, simulation time step, equilibration protocol, and analysis methods. Specify which trajectory frames were used for analysis and how convergence was assessed. If the simulation was performed using a standard protocol, cite the relevant references.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Data availability / transparency
+  - **Claim pointer** The manuscript references Supplementary Tables S1–S6 and Supplementary Figure S1 as supporting evidence for multiple claims, including DEG lists, TF activity results, MR sensitivity analyses, and reverse MR results.
+  - **Evidence pointer** Sections 2.2–2.5, 4.4
+  - **Concern** The supplementary materials were not provided for review. Key results that are central to the claims, such as the complete DEG lists, the full TF activity results, the MR sensitivity analyses for all 207 taxa, and the reverse MR results, are only available in the supplementary files. Without access to these materials, the validity of the reported findings cannot be fully assessed.
+  - **Why it matters** The main text presents only summary results and selected highlights. The supplementary materials contain the detailed data necessary to evaluate the robustness of the findings. For example, the claim of 15 robust TFs depends on the detailed results of the primary and sensitivity analyses, which are not fully presented in the main text.
+  - **Resolution test** Provide the supplementary materials for review. If the supplementary materials cannot be shared, present the key results in the main text or in tables that are included in the manuscript.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity / presentation
+  - **Affected element** Section 2.2
+  - **Evidence pointer** Figure 2
+  - **Issue** The text states that DEGs were defined by BH-adjusted p < 0.05 and |log2FC| > 1, but the number of DEGs reported for GSE40419 (1271) and GSE32863 (2519) is presented in a way that is slightly confusing. The text first states "2519 and 1271 DEGs in GSE32863 and GSE40419, respectively" and then states "1103 genes were upregulated and 1416 were downregulated in GSE32863, whereas 473 genes were upregulated and 798 were downregulated in GSE40419." The order of datasets is inconsistent between the two sentences.
+  - **Required correction** Reorder the sentences to consistently present GSE40419 first or GSE32863 first throughout the paragraph.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Clarity / presentation
+  - **Affected element** Section 2.5
+  - **Evidence pointer** Table 1
+  - **Issue** The text states that "6 adopted p < 5 × 10⁻⁶, and 4 adopted p < 1 × 10⁻⁵ as the instrumental variable selection threshold" but does not specify which taxa used which threshold. This information is presumably in Table 1, but the table is not provided in the manuscript text.
+  - **Required correction** Specify in the text which taxa used which threshold, or ensure that Table 1 clearly indicates the threshold used for each taxon.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Clarity / presentation
+  - **Affected element** Section 2.7
+  - **Evidence pointer** Table 2
+  - **Issue** The text states that "Both butyrate and propionate were docked in their deprotonated anionic forms, with a net charge of −1" but does not specify the protonation states of the target protein residues or the pH conditions assumed for docking.
+  - **Required correction** Specify the protonation state assumptions for the docking calculations, or state that default protonation states were used.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Clarity / presentation
+  - **Affected element** Section 4.1
+  - **Evidence pointer** Location not provided
+  - **Issue** The text states that "genes with a mean RPKM > 1 or a p value < 0.05 in at least 10% of the samples were retained" but does not clarify what p value is being referenced. Is this the p value from the differential expression analysis or from a separate filtering step?
+  - **Required correction** Clarify the filtering criterion. If this is a pre-filtering step before differential expression analysis, specify what statistical test was used to generate the p values.
+  - **Concern ID** R1-m5
+  - **Severity** Minor
+  - **Axis** Clarity / presentation
+  - **Affected element** Section 4.6
+  - **Evidence pointer** Location not provided
+  - **Issue** The text states that "The 1FOS structure contains two copies of the c-Fos/c-Jun–DNA complex. Chains C, D, G, and H were retained to form an intact receptor complex for docking." It is unclear why only these chains were retained and whether the other chains were removed for structural or computational reasons.
+  - **Required correction** Provide a brief justification for the chain selection, or state that the other chains were removed to reduce computational cost.
+- **Technical failings that need to be addressed before the case is established** The MR analysis uses relaxed significance thresholds for instrumental variable selection, which weakens the causal claims. The molecular dynamics simulation lacks sufficient methodological detail for reproducibility. The connection between butyrate and JUN is based on database predictions and docking without experimental validation. The supplementary materials containing key results were not available for review.
+- **Assessment against Nature-style criteria** 
+  - Originality: Moderate. The integration of multiple bioinformatics approaches to propose a gut microbiota–butyrate–JUN axis is somewhat novel, but the individual components (MR, TF activity inference, molecular docking) are well-established methods. The specific hypothesis linking R. inulinivorans to JUN via butyrate has not been previously proposed, which adds some originality.
+  - Scientific importance: Limited. The study is hypothesis-generating and does not provide functional validation. The clinical or therapeutic implications are speculative. The MR findings, if robust, could have some importance for understanding LUAD risk factors, but the effect sizes are modest and the biological mechanism is not established.
+  - Interdisciplinary readership: Moderate. The study bridges microbiology, cancer biology, and computational biology, which could appeal to researchers in multiple fields. However, the lack of experimental validation may limit interest from experimental biologists.
+  - Technical soundness: The transcriptomic analysis and TF activity inference appear methodologically sound, but the MR analysis has weaknesses in instrumental variable selection. The molecular docking and dynamics simulations are described with insufficient detail to assess technical correctness.
+  - Readability for nonspecialists: The manuscript is generally well-written and accessible, but some sections (particularly the MR analysis and molecular dynamics simulation) may be challenging for readers without specialized knowledge. The figures and tables are referenced but not provided in the text.
+- **Recommendation posture** Currently not established from the provided evidence. The manuscript presents an interesting hypothesis but the evidence chain is too weak to support the proposed regulatory axis. The MR analysis requires more rigorous instrumental variable selection and transparent reporting. The molecular dynamics simulation needs methodological detail. Most importantly, the central claim of a butyrate–JUN interaction requires experimental validation or at least a more cautious interpretation. The manuscript could become suitable for publication if the authors address these concerns and reframe the conclusions as hypothesis-generating.
+
+## Risk / unsupported claims
+- The claim of a "putative R. inulinivorans–butyrate–JUN regulatory axis" is not supported by direct experimental evidence; the chain of inference relies on database curation and computational predictions.
+- The MR association between R. inulinivorans and LUAD risk is based on instrumental variables selected at relaxed significance thresholds for some taxa, and the robustness of this finding is uncertain.
+- The molecular docking score of −4.5 kcal/mol is presented as favorable, but no comparison to known binding affinities or experimental validation is provided.
+- The claim that the molecular dynamics simulation indicates a "relatively stable interaction" cannot be evaluated due to insufficient methodological detail.
+- The statement that "Database integration linked R. inulinivorans to butyrate and JUN" overstates the strength of database-derived associations, which are based on literature curation and computational predictions rather than direct experimental evidence in LUAD.

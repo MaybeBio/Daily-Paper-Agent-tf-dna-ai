@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, tables, or supplementary data were available for evaluation
+- **Shared manuscript claim summary** The authors propose that two transcription factors, CsbHLH24 and CsMYB59, form a protein complex that co-regulates the expression of two terpene synthase genes (CsTPS01 and CsTPS15), thereby controlling volatile terpenoid biosynthesis in tea plants. The claim is supported by expression correlation, protein interaction assays, DNA affinity purification sequencing, and transient functional assays.
+- **Visible evidence base** Abstract text only; no experimental details, statistical analyses, or raw data are accessible
+- **Missing materials affecting confidence** Full methods, all figures and tables, statistical outputs, accession numbers, cultivar information, and any supplementary data
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible and potentially interesting regulatory mechanism for terpenoid biosynthesis in tea. However, the evidence as summarized is insufficient to fully establish the causal chain from transcription factor interaction to terpenoid accumulation. Several key technical details and validations are absent, and the abstract does not provide enough quantitative or statistical context to assess robustness.
+- **Who would be interested in the results, and why** Researchers in plant specialized metabolism, tea quality and aroma biology, and transcriptional regulation of secondary metabolite pathways. The work may also interest those studying MYB-bHLH complexes in other crops, as it extends the known roles of such complexes beyond anthocyanin and flavonoid regulation.
+- **Major strengths** The study integrates multiple complementary approaches, including expression correlation, protein interaction assays, genome-wide binding site identification, and transient functional validation. The identification of a MYB-bHLH complex regulating terpene synthase genes is a novel contribution to tea aroma research.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "CsbHLH24 and CsMYB59 were synchronously expressed with CsTPS01 and CsTPS15 and activated their expression"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that both transcription factors activate CsTPS01 and CsTPS15 expression, but it is unclear whether this activation is direct or indirect. DNA affinity purification sequencing identified cotarget genes, but no direct binding of either protein to the promoters of CsTPS01 or CsTPS15 is demonstrated. The transient overexpression and silencing experiments show correlation but not necessarily direct transcriptional regulation.
+  - **Why it matters** The central claim of the paper is that this MYB-bHLH complex regulates terpenoid biosynthesis through direct control of CsTPS genes. Without evidence of direct promoter binding or a clear mechanistic link, the conclusion may overstate the nature of the regulation.
+  - **Resolution test** Provide electrophoretic mobility shift assays or chromatin immunoprecipitation data showing direct binding of CsbHLH24 and CsMYB59 to the CsTPS01 and CsTPS15 promoters. Alternatively, show that mutation of putative binding sites abolishes transactivation in a reporter assay.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Transient silencing and overexpression of CsbHLH24 and CsMYB59 demonstrated their transcriptional regulatory functions on CsTPS01-CsTPS15 genes and floral terpenoids"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not specify the magnitude of changes in gene expression or terpenoid levels, nor does it report the number of biological replicates or statistical significance. Without these details, it is impossible to assess whether the observed effects are robust or within the range of biological variability.
+  - **Why it matters** Transient assays in plants are often variable, and the strength of the conclusion depends on the effect size and reproducibility. The abstract as written does not allow the reader to judge the reliability of the functional data.
+  - **Resolution test** Report fold changes, standard errors, and p-values for gene expression and terpenoid measurements. Include the number of independent experiments and confirm that the effects are consistent across replicates.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scientific importance
+  - **Claim pointer** "These results suggest that the MYB-bHLH complex plays a role in the regulation of CsTPSs, thereby providing a theoretical basis for the terpenoid metabolism regulation and modification"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not clarify whether the regulatory mechanism is specific to the ZFYS cultivar or generalizable across tea varieties. The expression correlation was established in one variety, and it is unclear whether the same regulatory module operates in other cultivars with different terpenoid profiles.
+  - **Why it matters** The broader significance of the work depends on whether this regulatory module is a general feature of tea terpenoid biosynthesis or a cultivar-specific phenomenon. The current framing implies broader relevance without supporting evidence.
+  - **Resolution test** Include expression and functional data from at least one additional tea cultivar with contrasting terpenoid content, or discuss the conservation of the regulatory module across available transcriptomic datasets.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract structure
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract moves rapidly from protein interaction to functional assays without explaining the logic of the experimental sequence. A reader unfamiliar with the specific techniques may struggle to follow the evidence chain.
+  - **Required correction** Add one sentence linking the protein interaction data to the rationale for the DNA affinity purification sequencing and the subsequent functional validation.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "cotarget genes" is used without definition. It is unclear whether this refers to genes bound by both proteins, genes regulated by both, or genes identified in a combined analysis.
+  - **Required correction** Define "cotarget genes" explicitly, for example as genes whose promoter regions are bound by both CsbHLH24 and CsMYB59 as determined by DNA affinity purification sequencing.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Contextual framing
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not mention whether the identified regulatory module is conserved in other plant species or whether it represents a tea-specific innovation. This limits the reader's ability to place the finding in a broader evolutionary context.
+  - **Required correction** Add a brief statement on the phylogenetic conservation of CsbHLH24 and CsMYB59 orthologs and whether similar regulatory modules have been reported in other species.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking. Direct promoter binding evidence and quantitative functional data with statistical support are required before the regulatory model can be considered established.
+- **Assessment against Nature-style criteria** Originality: the identification of a MYB-bHLH complex regulating terpene synthases in tea is novel and extends the known functions of this transcription factor family. Scientific importance: moderate to high for the plant specialized metabolism community, but the broader significance beyond tea remains unclear without comparative data. Interdisciplinary readership: the work will appeal primarily to plant biologists and biochemists; the abstract is not framed to attract a wider audience. Technical soundness: the experimental design is appropriate in principle, but the abstract lacks the quantitative and mechanistic detail needed to assess rigor. Readability for nonspecialists: the abstract is dense and assumes familiarity with multiple molecular techniques; it could be improved with clearer logical flow and definitions.
+- **Recommendation posture** Supportive if technical concerns are resolved. The core hypothesis is interesting and the experimental strategy is sound, but the current abstract does not provide sufficient evidence to fully establish the direct regulatory mechanism or the robustness of the functional effects.
+
+## Risk / unsupported claims
+- The claim that CsbHLH24 and CsMYB59 directly activate CsTPS01 and CsTPS15 is unsupported without direct binding evidence.
+- The claim that the MYB-bHLH complex regulates floral terpenoids is not quantitatively supported in the abstract.
+- The generalizability of the regulatory mechanism beyond the ZFYS cultivar is not assessable from the provided material.
+- The functional significance of the protein interaction in vivo is inferred from heterologous or transient assays and cannot be fully evaluated without stable genetic evidence.

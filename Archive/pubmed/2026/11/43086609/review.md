@@ -1,0 +1,77 @@
+## Review setup
+- **Input scope** Full manuscript text, including abstract, introduction, methods, results, discussion, and figure/table legends. Supplementary materials were referenced but not provided.
+- **Assessment boundary** The scientific claims, experimental design, data analysis, and interpretation as presented in the manuscript. No assessment of editorial fit or journal policy.
+- **Shared manuscript claim summary** The authors propose that a polyglycine repeat (polyG) acquired in mammalian Hoxc13 enhances its genome-wide DNA-binding capacity, alters its interaction with protein partners such as Cdx1, and thereby contributed to the evolution of mammalian hair.
+- **Visible evidence base** DAP-seq data from in vitro expressed Hoxc13-W and Hoxc13-S proteins, peak calling and differential binding analyses, KEGG pathway enrichment, motif discovery, and computational protein structure prediction and docking.
+- **Missing materials affecting confidence** Supplementary tables (S1–S5), supplementary data files (Data S1, S2), and supplementary figures were not provided. Raw sequencing data and analysis scripts were not available. No experimental validation of binding or interaction predictions was included.
+
+## Reviewer
+- **Overall assessment** The manuscript addresses an interesting evolutionary question regarding the role of a polyglycine repeat in Hoxc13 function. The DAP-seq approach is appropriate for a first-pass comparison of DNA-binding profiles. However, the central claim that the polyG repeat contributes to mammalian integument evolution is not directly supported by the data presented. The study is descriptive and correlative, and the evolutionary inference rests on a single-species comparison without functional validation. The computational docking results are preliminary and would require experimental confirmation. The manuscript would benefit from a more cautious interpretation and additional experiments to establish causality.
+- **Who would be interested in the results, and why** Researchers studying Hox gene evolution, transcription factor binding specificity, and the molecular basis of skin appendage development. The work may also be of interest to those investigating the role of low-complexity domains in protein function and evolution.
+- **Major strengths** The study addresses a novel and evolutionarily relevant question. The use of DAP-seq to compare binding profiles of two protein variants is a reasonable approach. The authors provide a clear description of their computational pipeline and quality control steps. The observation that the polyG deletion reduces the number of binding peaks and alters pathway enrichment is potentially interesting.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim-evidence alignment
+  - **Claim pointer** The authors conclude that the polyG fragment "enhances the Hoxc13-mediated gene regulatory network during the evolutionary transition from non-mammalian to mammalian vertebrates and may have contributed to the evolution of mammalian hair-related phenotypic traits."
+  - **Evidence pointer** Results sections "PolyG fragment deletion alters the genome-wide DNA-binding capacity of Hoxc13" and "Genome-wide identification of Hoxc13-W and Hoxc13-S binding sites"; Discussion section
+  - **Concern** The evolutionary claim is not supported by the experimental design. The study compares a mammalian Hoxc13 with a deletion mutant in a single species (cashmere goat). This does not constitute an evolutionary comparison. To support the claim that the polyG repeat contributed to mammalian evolution, the authors would need to compare the binding profiles of Hoxc13 orthologs from multiple species with and without the polyG repeat, or demonstrate that the polyG repeat is necessary and sufficient for a mammalian-specific function. The current data only show that deleting the repeat in one species alters binding, which is a biochemical observation, not an evolutionary one.
+  - **Why it matters** The central conclusion of the paper is an evolutionary claim. Without comparative data across species or functional validation linking the binding differences to hair phenotypes, the claim is overstated and not established by the evidence.
+  - **Resolution test** The authors should either (a) provide comparative DAP-seq data from non-mammalian and mammalian Hoxc13 orthologs, (b) perform functional assays (e.g., reporter assays in relevant cell types) demonstrating that the polyG-dependent target genes affect hair follicle pathways, or (c) substantially temper the evolutionary interpretation and reframe the study as a biochemical characterization of a deletion mutant.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors state that "Hoxc13-W and Hoxc13-S exhibited markedly different genome-wide DNA-binding capacities" and that the polyG fragment "substantially influenced cis-regulatory motifs beyond the core Hoxc13-binding motif."
+  - **Evidence pointer** Results sections "PolyG fragment deletion alters the genome-wide DNA-binding capacity of Hoxc13" and "DNA-binding motif analysis of Hoxc13-W and Hoxc13-S"; Table 1; Table 2
+  - **Concern** The DAP-seq experiment uses in vitro expressed proteins and naked genomic DNA. This system lacks chromatin context, post-translational modifications, and cooperative binding with other factors. The authors acknowledge this limitation in the Discussion, but the interpretation throughout the Results and Discussion sections treats the in vitro binding differences as if they reflect in vivo regulatory function. Additionally, the peak numbers reported in Table 1 (58,599 and 62,100 for W; 35,259 and 43,509 for S) are extremely high for a transcription factor and suggest that the analysis may not be sufficiently stringent. The authors do not report a comparison with a negative control (e.g., a non-DNA-binding protein) to establish the background level of non-specific binding. The motif analysis is also difficult to evaluate without the supplementary data files.
+  - **Why it matters** The validity of the entire study rests on the quality and interpretation of the DAP-seq data. If the peak calling is not stringent or the in vitro system does not reflect in vivo binding, the conclusions about differential binding and pathway enrichment are not reliable.
+  - **Resolution test** The authors should (1) include a negative control in the DAP-seq analysis, (2) report the number of peaks identified in the input samples, (3) provide a rationale for the high peak counts, and (4) validate at least a subset of the binding differences using an independent method (e.g., electrophoretic mobility shift assay or reporter assay).
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors state that "deletion of the polyG fragment may alter the interaction interface between Hoxc13 and its binding partners, such as Cdx1, thereby affecting downstream signaling."
+  - **Evidence pointer** Results section "Deletion of the polyG fragment alters Hoxc13 conformation and protein-protein interaction capacity"; Figure 6
+  - **Concern** The molecular docking analysis is purely computational and is presented as evidence for altered protein-protein interactions. The predicted structures are not experimentally validated, and the docking scores (36.311 vs. 31.784) are presented without statistical significance or a clear threshold for what constitutes a meaningful difference. The claim that the polyG fragment "contributes to the predicted interaction interface" is based on a single computational prediction pipeline. No experimental data (e.g., co-immunoprecipitation, pull-down, or mutagenesis) are provided to support the interaction with Cdx1 or the functional consequences of the altered interface.
+  - **Why it matters** The interaction with Cdx1 is used to support the mechanistic model of how the polyG repeat alters Hoxc13 function. Without experimental validation, this part of the model is speculative and does not strengthen the evolutionary claim.
+  - **Resolution test** The authors should either provide experimental evidence for the Hoxc13-Cdx1 interaction and the effect of the polyG deletion on this interaction, or clearly label this section as a hypothesis-generating computational prediction and remove it from the main evidence chain.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity and reproducibility
+  - **Affected element** Methods section "Expression and purification of recombinant Hoxc13 proteins"
+  - **Evidence pointer** Methods section; Figure 1
+  - **Issue** The description of the Hoxc13-S construct is brief. The authors state that "nucleotides 79–156 of the first exon" were deleted, but it is not clear whether this deletion maintains the reading frame or whether it removes the entire polyG repeat. A schematic is provided in Figure 1, but the exact amino acid sequence of the deleted region is not given.
+  - **Required correction** Provide the amino acid sequence of the deleted region and clarify whether the deletion is in-frame. State the length of the polyG repeat in the wild-type protein and confirm that the deletion removes the entire repeat.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Statistical rigor
+  - **Affected element** Results section "Genome-wide identification of Hoxc13-W and Hoxc13-S binding sites"; Figure 2
+  - **Evidence pointer** Results section; Figure 2A
+  - **Issue** The authors report that 12,679 peaks were identified for Hoxc13-W and 3,634 for Hoxc13-S, with 243 shared. However, no statistical test is reported to assess whether the difference in peak numbers is significant given the variability between replicates. The criteria for merging peaks across replicates are described, but the variability between the two replicates is not shown.
+  - **Required correction** Report the number of peaks identified in each replicate separately and provide a measure of inter-replicate variability. If a statistical test was used to compare peak counts, describe it.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Results section "DNA-binding motif analysis of Hoxc13-W and Hoxc13-S"; Table 2
+  - **Evidence pointer** Results section; Table 2
+  - **Issue** The motif analysis is presented as showing that the polyG fragment influences cis-regulatory motifs. However, the table lists motifs with associated transcription factor families, but the significance of the differences between the W and S groups is not quantified. The statement that "the transcription factor families associated with the MEME-identified motifs differ considerably between the two groups" is qualitative.
+  - **Required correction** Provide a quantitative comparison of motif enrichment between the W and S groups, including enrichment scores and statistical significance for each motif.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Presentation
+  - **Affected element** Figure 6
+  - **Evidence pointer** Figure 6
+  - **Issue** The figure labels are not fully legible in the provided version. The yellow dashed box and yellow solid box are mentioned in the legend, but it is difficult to discern these features in the figure as presented.
+  - **Required correction** Ensure that all labels and boxes in Figure 6 are clearly visible and legible. Consider providing a higher-resolution version or enlarging the relevant regions.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (evolutionary claim not supported by single-species comparison), R1-M2 (DAP-seq quality and lack of negative control), R1-M3 (unvalidated computational docking).
+- **Assessment against Nature-style criteria** Originality: The question of whether a polyglycine repeat in Hoxc13 contributes to mammalian evolution is original and interesting. However, the approach does not fully address the evolutionary question. Scientific importance: The topic is of potential interest to evolutionary and developmental biologists, but the current evidence is too preliminary to establish a significant advance. Interdisciplinary readership: The work sits at the interface of genomics, evolution, and developmental biology, but the lack of functional validation limits its broader appeal. Technical soundness: The DAP-seq protocol is described, but the lack of a negative control and the very high peak counts raise concerns about stringency. The computational docking is not experimentally validated. Readability for nonspecialists: The manuscript is generally well written and accessible, but the evolutionary claims are overstated relative to the evidence.
+- **Recommendation posture** Currently not established from the provided evidence. The manuscript presents a descriptive comparison of two Hoxc13 variants but does not provide the comparative or functional data needed to support the evolutionary claim. Major revisions, including additional experiments or a substantial reframing of the conclusions, would be required before the case is made.
+
+## Risk / unsupported claims
+- The claim that the polyG repeat "contributes to mammalian integument evolution" is unsupported by the single-species comparison presented.
+- The claim that the polyG fragment "alters the interaction interface" with Cdx1 is based solely on unvalidated computational docking and is not supported by experimental evidence.
+- The claim that the polyG fragment "enhances the Hoxc13-mediated gene regulatory network" is inferred from in vitro DAP-seq data without in vivo validation.
+- The functional significance of the differentially bound genes in hair follicle pathways is inferred from pathway enrichment alone, without experimental confirmation of regulatory effects.

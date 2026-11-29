@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.26.769524",
+  "title": "FunDLM: A Foundation DNA Language Model for Fungi",
+  "authors": "Nikesh Gyawali; Azam Moradi; Ravi Bika; Lidia Calderon; Hui Liu; Jose C. Huguet-Tapia; Carson Andorf; HyeSeon Kim; David E. Cook; Frank White; Doina Caragea; Sanzhen Liu",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-27",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 4,
+  "one_liner_zh": "该文构建真菌DNA语言模型FunDLM，用于变异功能影响和基因组注释，但未涉及蛋白质-DNA互作或TF-DNA结合建模，仅属可迁移的序列大模型方法，与课题关联较弱。",
+  "abstract": "Background: Fungi are important pathogens and biotechnology resources, but lack a broadly applicable fungal DNA language model. Models trained on diverse fungal genomes can support functional interpretation of genomic variants and a broad range of genomic tasks. Results: We introduce FunDLM, a family of four DNA language models pre-trained on 426 fungal reference assemblies spanning 217 genera and 14.3 Gb of sequence. Without task-specific training, FunDLM-Medium-1024bp distinguished phenotype-associated missense variants of Saccharomyces cerevisiae from synonymous controls with an area under the receiver operating characteristic curve (AUROC) of 0.875. It performed comparably to Evo 2, a generalist model with about 15 times more parameters, and better than Nucleotide Transformer v3. The model also recognized mutations that disrupt start codons or introduce premature stop codons in S. cerevisiae and the blast fungus Pyricularia oryzae. Its scores for missense variants, computed from DNA alone, correlated with those of protein language models in S. cerevisiae and two Fusarium species (Pearson correlation 0.57-0.75). After fine-tuning, FunDLM-Small-1024bp identified supernumerary chromosome sequences in four Pyricularia isolates not used for training (average precision 0.884), and FunDLM-Medium-1024bp recognized centromeres on a chromosome withheld from training (AUROC 0.908). Fine-tuned models also predicted three histone modifications in an isolate and on chromosomes not used for training (AUROC 0.910-0.996). Conclusions: FunDLM provides reusable sequence representations for assessing functional impacts of fungal variants as well as annotation of genomic and epigenomic features. The released models, data, code, and benchmarks support applications across fungal species.",
+  "abstract_zh": "背景：真菌是重要的病原体和生物技术资源，但缺乏广泛适用的真菌DNA语言模型。在多样化真菌基因组上训练的模型可以支持基因组变体的功能解读及广泛的基因组任务。结果：我们引入了FunDLM，这是一个由四个DNA语言模型组成的家族，预训练于跨越217个属、总计14.3 Gb序列的426个真菌参考组装体上。无需任务特定训练，FunDLM-Medium-1024bp区分了酿酒酵母（Saccharomyces cerevisiae）中与表型相关的错义变体与同义对照，其受试者工作特征曲线下面积（AUROC）为0.875。其性能与Evo 2（一个参数数量约为其15倍的通用模型）相当，并优于Nucleotide Transformer v3。该模型还识别了破坏起始密码子或引入提前终止密码子的突变，在酿酒酵母和稻瘟病菌（Pyricularia oryzae）中均有效。其仅基于DNA计算的错义变体评分，与酿酒酵母和两种镰刀菌（Fusarium）物种中蛋白质语言模型的评分相关（Pearson相关系数0.57-0.75）。经过微调后，FunDLM-Small-1024bp在四个未用于训练的稻瘟病菌分离株中识别了超数染色体序列（平均精度0.884），FunDLM-Medium-1024bp在未用于训练的染色体上识别了着丝粒（AUROC 0.908）。微调模型还预测了未用于训练的分离株和染色体上的三种组蛋白修饰（AUROC 0.910-0.996）。结论：FunDLM提供了可重用的序列表示，用于评估真菌变体的功能影响以及基因组和表观基因组特征的注释。发布的模型、数据、代码和基准支持跨真菌物种的应用。",
+  "has_fulltext": true,
+  "fulltext_source": "europepmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769524",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769524",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.26.769524/index.html"
+}

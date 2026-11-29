@@ -1,0 +1,75 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no full text, figures, tables, or supplementary materials provided
+- **Shared manuscript claim summary** The authors present TFdisc, an in silico transcription factor perturbation simulator that uses wild-type single-cell RNA sequencing data to emulate post-TF perturbation states. They claim validation of TFdisc across multiple perturbation datasets for gene regulatory network reconstruction, differential expression identification, and prediction of cell identity and lineage differentiation changes. They further claim that applying TFdisc to brain disorder risk factors reveals distinct molecular and cellular mechanisms, and that simulating simultaneous TF perturbations uncovers a "jigsaw mechanism" for schizophrenia and a "monolithic mechanism" for autism spectrum disorder.
+- **Visible evidence base** Abstract text only; no methodological details, validation metrics, dataset descriptions, or quantitative results are provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, supplementary methods, validation dataset details, statistical analyses, and code availability information
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially useful computational tool for simulating TF perturbations from wild-type single-cell data, with an application to brain disorder genetics. However, the current evidence base is insufficient to evaluate the technical validity of TFdisc, the robustness of its validation, or the biological significance of the proposed mechanisms. The claims are broad and the abstract lacks quantitative support. The "jigsaw" and "monolithic" mechanisms are introduced without definition or supporting data, making their assessment impossible from the supplied material.
+- **Who would be interested in the results, and why** Computational biologists and bioinformaticians working on gene regulatory network inference and perturbation prediction would be interested in the methodological aspects. Researchers in psychiatric genetics and neurodevelopmental disorder biology would be interested in the potential mechanistic insights into schizophrenia and autism spectrum disorder. However, interest would be contingent on demonstrated technical rigor and biological validation.
+- **Major strengths** The concept of using wild-type single-cell data to simulate TF perturbations is innovative and could address a significant gap in experimental perturbation studies, which are costly and technically challenging. The application to brain disorders with complex genetic architectures is timely and clinically relevant. The proposed distinction between different genetic architectures for schizophrenia and autism spectrum disorder is conceptually interesting.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "TFdisc's accuracy in reconstructing gene regulatory networks, identifying differentially expressed genes, and predicting alterations in cell identity and lineage differentiation post-TF perturbations was validated across multiple perturbation datasets."
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract claims validation across multiple perturbation datasets but provides no quantitative metrics, no description of the validation approach, no specification of which datasets were used, and no comparison against existing methods. Without these details, the accuracy and generalizability of TFdisc cannot be assessed.
+  - **Why it matters** The core value of TFdisc depends on its ability to accurately emulate perturbation outcomes. If validation is weak or limited to specific conditions, the tool's utility for brain disorder applications is undermined. The absence of any numerical evidence makes the claim of "accuracy" unverifiable.
+  - **Resolution test** Provide validation metrics such as area under the receiver operating characteristic curve or precision-recall for network reconstruction, effect size or false discovery rate control for differential expression, and quantitative concordance measures for cell identity and lineage predictions. Specify the number and types of perturbation datasets used and include comparisons to existing perturbation prediction methods.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance and interpretability
+  - **Claim pointer** "Further simulation of multiple TF simultaneous perturbations uncovered a 'jigsaw mechanism' for schizophrenia and a 'monolithic mechanism' for autism spectrum disorder."
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The terms "jigsaw mechanism" and "monolithic mechanism" are introduced without definition, supporting data, or biological interpretation. It is unclear what these mechanisms represent, how they were derived from the simulations, and what evidence distinguishes them. The claim is presented as a major finding but is entirely opaque.
+  - **Why it matters** These mechanisms are presented as the key biological insight of the study. Without clear definitions and evidence, the claim cannot be evaluated for biological plausibility or significance. The abstract does not explain how these mechanisms relate to known schizophrenia or autism spectrum disorder biology, which limits the potential impact.
+  - **Resolution test** Define each mechanism explicitly in terms of the simulated TF perturbation patterns and downstream molecular or cellular outcomes. Provide statistical evidence that these mechanisms are distinct between the two disorders and are not artifacts of the simulation approach. Relate the mechanisms to existing biological knowledge or experimental validation.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility and transparency
+  - **Claim pointer** "We developed TFdisc, an in silico transcription factor perturbation simulator that uses wild-type single-cell RNA sequencing data to emulate corresponding post-TF perturbations."
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No methodological details are provided for how TFdisc works, including the underlying model, input requirements, parameter choices, or computational complexity. The abstract does not state whether the tool is publicly available, whether code is deposited, or whether the single-cell datasets used are accessible.
+  - **Why it matters** Reproducibility is a fundamental requirement for computational tools. Without methodological transparency and code availability, other researchers cannot apply TFdisc or verify its performance. This limits the tool's utility and the study's credibility.
+  - **Resolution test** Provide a detailed methods section describing the algorithm, including mathematical formulation and implementation. Deposit code in a public repository with documentation and example data. Specify the single-cell datasets used for validation and application, with accession numbers.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract terminology
+  - **Evidence pointer** Abstract text
+  - **Issue** The abstract uses terms such as "jigsaw mechanism" and "monolithic mechanism" without explanation, which may confuse readers unfamiliar with the study's specific context.
+  - **Required correction** Provide brief definitions or descriptive phrases when first introducing these terms, or replace them with more standard biological terminology.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness of reporting
+  - **Affected element** Validation scope
+  - **Evidence pointer** Abstract text
+  - **Issue** The abstract states validation "across multiple perturbation datasets" but does not indicate the number of datasets, the species or cell types involved, or the types of perturbations covered.
+  - **Required correction** Specify the number and nature of validation datasets in the abstract or indicate that full details are in the main text.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Clarity of application
+  - **Affected element** Brain disorder application
+  - **Evidence pointer** Abstract text
+  - **Issue** The abstract states that applying TFdisc to brain disorder risk factors "revealed distinct molecular and cellular mechanisms" but does not specify which risk factors, which cell types, or what the mechanisms are.
+  - **Required correction** Provide a brief summary of the key findings for brain disorders, including the specific risk factors and the nature of the revealed mechanisms.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The validation evidence is absent, the proposed mechanisms are undefined, and the methodological transparency is insufficient. These are fundamental issues that prevent assessment of the study's core claims.
+- **Assessment against Nature-style criteria** 
+  - Originality: The concept of simulating TF perturbations from wild-type single-cell data is novel and potentially original. However, the abstract does not demonstrate how this differs from existing perturbation prediction methods or in silico knockout tools.
+  - Scientific importance: The application to brain disorders is important, but the significance of the proposed mechanisms cannot be evaluated without definitions and evidence. The potential for clinical or biological impact is unclear.
+  - Interdisciplinary readership: The topic bridges computational biology and psychiatric genetics, which could attract a broad readership. However, the abstract's lack of detail may limit appeal to nonspecialists.
+  - Technical soundness: Not assessable from the abstract. No methodological or validation details are provided.
+  - Readability for nonspecialists: The abstract is generally readable but introduces undefined terms that hinder comprehension.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an interesting concept but lacks the technical detail, validation metrics, and biological interpretation necessary to support the claims. A full manuscript with rigorous methods and results would be required to assess whether the case can be established.
+
+## Risk / unsupported claims
+- The claim of TFdisc's accuracy in multiple validation tasks is unsupported due to the absence of any quantitative results or dataset descriptions.
+- The "jigsaw mechanism" for schizophrenia and "monolithic mechanism" for autism spectrum disorder are unsupported and undefined, making them unassessable.
+- The claim that applying TFdisc to brain disorder risk factors reveals distinct molecular and cellular mechanisms is unsupported without specification of the risk factors, cell types, or mechanisms.
+- The generalizability of TFdisc to diverse brain disorders is unassessable from the abstract alone.

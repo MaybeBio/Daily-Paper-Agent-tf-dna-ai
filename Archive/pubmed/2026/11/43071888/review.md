@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract, without access to full methods, figures, or supplementary data
+- **Shared manuscript claim summary** The authors benchmark AlphaFold3 on 115 nucleosome-containing structures deposited in the Protein Data Bank after the training cutoff, reporting strong performance on histone octamer and posttranslational modification interactions, weak performance on nucleosomal DNA-binding factors such as transcription factors and chromatin remodelers, and faithful recapitulation of known PTM recognition specificity profiles.
+- **Visible evidence base** Abstract text only; no methods, figures, tables, or supplementary materials provided
+- **Missing materials affecting confidence** Full methods, benchmark dataset details, definition of training cutoff, performance metrics, statistical analyses, comparison baselines, and all figures and tables
+
+## Reviewer
+- **Overall assessment** The abstract presents a timely and potentially valuable benchmarking study of AlphaFold3 applied to chromatin complexes. The claims are clear and the scope is well defined, but the absence of methodological detail and quantitative results prevents verification of the central conclusions. The distinction between core and PTM interactions versus DNA-mediated interactions is biologically meaningful and could guide future tool development, but the evidence base is insufficient to assess robustness.
+- **Who would be interested in the results, and why** Structural biologists, computational biologists, and chromatin researchers who use or develop structure prediction tools. The findings would inform practical decisions about when AlphaFold3 predictions can be trusted for chromatin-related questions, particularly for studies of histone modifications and nucleosome-binding factors.
+- **Major strengths** The study addresses a relevant and under-explored application domain for AlphaFold3. The benchmark design using post-training-cutoff structures is appropriate for assessing generalization. The distinction between protein-core and DNA-mediated interaction modes provides a useful conceptual framework for interpreting prediction performance.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that AlphaFold3 "excels at predicting interactions with the histone octamer core and with PTMs" and "struggles to predict structures of chromatin factors that primarily engage nucleosomal DNA"
+  - **Evidence pointer** Abstract only; no quantitative metrics or figures provided
+  - **Concern** The abstract states performance outcomes without reporting any numerical measures, such as accuracy scores, confidence metrics, or comparison thresholds. No definition of "excels" or "struggles" is provided, and no statistical significance is indicated.
+  - **Why it matters** Without quantitative criteria, the central performance claims cannot be evaluated or reproduced. The reader cannot determine whether the observed differences are meaningful or within expected variation.
+  - **Resolution test** Provide performance metrics for each structural category, including confidence scores, RMSD or TM-score values, and statistical comparisons with appropriate baselines.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that AlphaFold3 "can faithfully recapitulate known PTM recognition patterns, matching experimentally determined specificity profiles"
+  - **Evidence pointer** Abstract only; no specificity data or comparison method described
+  - **Concern** The abstract asserts faithful recapitulation of PTM recognition patterns but does not describe how specificity profiles were defined, how predictions were compared to experimental data, or what constitutes a match.
+  - **Why it matters** PTM recognition specificity is a nuanced property that depends on the structural context and the definition of specificity. Without a clear comparison framework, the claim is not testable.
+  - **Resolution test** Describe the experimental specificity datasets used, the comparison metric, and show quantitative agreement for representative PTM readers.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility
+  - **Claim pointer** The benchmark on 115 structures with coordinates released after the training set cutoff date
+  - **Evidence pointer** Abstract only; dataset composition and cutoff definition not provided
+  - **Concern** The abstract does not specify how the training cutoff was determined, how the 115 structures were selected, whether redundancy was removed, or how the dataset was split by complex type.
+  - **Why it matters** Dataset construction directly affects benchmark validity. Selection bias or cutoff misclassification could undermine the generalization claims.
+  - **Resolution test** Provide the full list of PDB entries, the cutoff date and source, inclusion and exclusion criteria, and a breakdown by complex category.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology "chromatin factors"
+  - **Evidence pointer** Abstract
+  - **Issue** The term "chromatin factors" is broad and could include diverse protein classes beyond transcription factors and remodelers.
+  - **Required correction** Define the scope of "chromatin factors" or use more specific categories throughout.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Benchmark scope
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract does not mention whether RNA-containing complexes or other nucleic acid interactions were considered, which is relevant given AlphaFold3's expanded capabilities.
+  - **Required correction** State explicitly whether RNA or other nucleic acid complexes were included or excluded and why.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Roadmap claim
+  - **Evidence pointer** Abstract
+  - **Issue** The claim of providing "a roadmap" is not substantiated by specific guidance in the abstract.
+  - **Required correction** Either provide concrete recommendations in the abstract or soften the claim to reflect the descriptive nature of the findings.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative metrics, comparison methodology, and dataset details means the central claims cannot be verified from the provided material.
+- **Assessment against Nature-style criteria** Originality is moderate; benchmarking AlphaFold3 on chromatin is useful but not conceptually novel. Scientific importance is potentially high for the chromatin field, but the evidence is insufficient to establish significance. Interdisciplinary readership is plausible given the intersection of structural biology, computation, and chromatin biology. Technical soundness cannot be assessed without methods and data. Readability for nonspecialists is adequate at the abstract level, though some terms require definition.
+- **Recommendation posture** Currently not established from the provided evidence. The study addresses a relevant question and the conceptual framing is sound, but the abstract alone does not provide sufficient quantitative or methodological support for the claims. A full manuscript with detailed methods and results would be required to assess whether the conclusions hold.
+
+## Risk / unsupported claims
+- The claim that AlphaFold3 "excels" at core and PTM interactions is unsupported without quantitative metrics.
+- The claim that AlphaFold3 "struggles" with DNA-engaging factors is unsupported without quantitative metrics.
+- The claim of "faithfully recapitulating" PTM specificity is unsupported without a described comparison method.
+- The generalizability of the benchmark to all chromatin complexes is not established given the unspecified dataset selection criteria.

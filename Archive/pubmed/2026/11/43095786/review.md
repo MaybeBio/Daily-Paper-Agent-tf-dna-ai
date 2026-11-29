@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and resource descriptions presented in the abstract; no access to the database, web interface, or supplementary documentation
+- **Shared manuscript claim summary** The authors describe the 2026 update of the Gene Transcription Regulation Database (GTRD), reporting expanded ChIP-seq coverage for human transcription factors, inclusion of enhancer regions from CAGE-seq and single-cell ATAC-seq data, and new features supporting deep learning applications, including direct MySQL access and single-nucleotide resolution profiles.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials provided
+- **Missing materials affecting confidence** Full manuscript, database schema, processing pipelines, validation statistics, comparison with previous releases, and any performance benchmarks for the deep learning features
+
+## Reviewer
+- **Overall assessment** The abstract presents a useful and timely update to a well-established resource in transcription regulation. The expansion of ChIP-seq coverage and the addition of new data types are relevant to the community. However, the abstract lacks quantitative details and validation evidence, and several claims cannot be assessed without the full manuscript and database documentation. The deep learning oriented features are promising but their implementation and usability require further scrutiny.
+- **Who would be interested in the results, and why** Researchers in transcriptional regulation, computational genomics, and deep learning applied to genomics. The expanded TF coverage and single-nucleotide resolution profiles would benefit those building predictive models of TF binding and chromatin accessibility. The inclusion of enhancer and single-cell data broadens the utility for epigenomics and cell type specific analyses.
+- **Major strengths** The database addresses a clear community need for uniformly processed NGS data. The reported expansion to 85% of known human TFs is a substantial improvement. The explicit focus on deep learning usability, including direct database access and high resolution profiles, is forward looking and practical.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract states that GTRD now covers 85% of all known human TFs.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim of 85% coverage is presented without any definition of what constitutes a known human TF, the source of this list, or the criteria for coverage. No supporting statistics or comparison with previous coverage are given.
+  - **Why it matters** This is a headline quantitative claim that readers will use to judge the resource's completeness. Without a clear denominator and validation, the claim is not independently verifiable.
+  - **Resolution test** Provide the reference TF list, the exact number of TFs covered, the percentage calculation, and a comparison with the previous release in the full manuscript.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract states that profiles with single-nucleotide resolution for ChIP-seq and ATAC-seq data have been built.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No details are provided on how these profiles are generated, what normalization or peak calling methods are used, or how they differ from existing resources. The term single-nucleotide resolution is ambiguous without a precise definition of the underlying signal representation.
+  - **Why it matters** The deep learning use case depends critically on the quality and consistency of these profiles. If the methodology is not clearly described and benchmarked, users cannot trust the data for model training.
+  - **Resolution test** Describe the profile generation pipeline, including alignment, signal processing, and any smoothing or correction steps. Provide validation against existing datasets or known binding events.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract states that enhancer regions were revealed from analysis of CAGE-seq data and single-cell ATAC-seq data.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The methods for enhancer identification from these data types are not described. It is unclear whether these are novel analyses or reanalyses of public data, and what criteria define an enhancer region.
+  - **Why it matters** Enhancer annotation is a major addition to the database. Without methodological transparency, the biological validity of these regions cannot be assessed.
+  - **Resolution test** Specify the computational approach, the input datasets, the enhancer definition, and any validation against experimental enhancer annotations.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase uniformly annotated and processed is used without specifying the version of the processing pipeline or the reference genome assembly.
+  - **Required correction** State the pipeline version and genome build in the abstract or refer to a methods section.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Data types
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract lists several NGS data types but does not indicate the number of experiments or samples for each, making it difficult to gauge the scale of the update.
+  - **Required correction** Provide summary statistics for each data type in the abstract or a table.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Usability
+  - **Affected element** Deep learning features
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The claim of direct access to the MySQL database is mentioned but no details on access protocols, licensing, or data download formats are given.
+  - **Required correction** Include a brief description of access methods and any usage restrictions.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The core quantitative and methodological claims are not supported by the abstract alone. The full manuscript must provide definitions, methods, and validation to establish the resource's reliability.
+- **Assessment against Nature-style criteria** Originality: moderate. The database is an update of an existing resource, and the new features are incremental rather than conceptually novel. Scientific importance: high for the transcription regulation community, given the expanded TF coverage and new data types. Interdisciplinary readership: relevant to genomics, bioinformatics, and machine learning researchers, but the abstract does not clearly articulate the broader impact beyond these fields. Technical soundness: not assessable from the abstract; the methods for profile generation and enhancer identification are not described. Readability for nonspecialists: the abstract is concise but assumes familiarity with NGS and deep learning terminology; a brief explanation of the database's utility would improve accessibility.
+- **Recommendation posture** Supportive if technical concerns are resolved. The resource is likely valuable, but the abstract does not provide sufficient evidence to establish the validity of the key claims. The authors should address the methodological and quantitative gaps in the full manuscript.
+
+## Risk / unsupported claims
+- The 85% TF coverage claim is unsupported without a defined TF list and calculation method.
+- The single-nucleotide resolution profiles are not described in sufficient detail to assess their quality or novelty.
+- The enhancer regions from CAGE-seq and single-cell ATAC-seq are claimed without any methodological description or validation.
+- The statement that the database facilitates deep learning model building is plausible but not demonstrated with examples or benchmarks.
