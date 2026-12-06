@@ -1,0 +1,290 @@
+{
+  "identity": {
+    "pmid": "43122584",
+    "doi": "10.1096/fj.202602758RR",
+    "title": "Single-Cell Dissection Reveals ZEB2 as a Key Driver of Cardiomyocyte Pathological Transition and Intercellular Crosstalk in Circadian Disruption-Aggravated Myocardial Infarction."
+  },
+  "content": {
+    "abstract": "Circadian rhythm disruption (CRD) is linked to myocardial infarction (MI), but molecular insights remain unclear. This study integrated bulk and single-nucleus RNA sequencing with experimental validation to dissect the molecular and cellular mechanisms underlying CRD-exacerbated MI progression. First, CRD exacerbated MI-induced cardiac dysfunction and inflammation. Through RNA sequencing of myocardial tissue from Sham controls, normal-rhythm MI (Con-MI), and CRD-MI mice, we identified gene signatures that were progressively up- or down-regulated across these three groups, accompanied by a gradual suppression of mitochondrial bioenergetic pathways and an upregulation of ribosome biogenesis. Moreover, we identified a cardiomyocyte subpopulation (CM2) significantly expanded post-MI. Through SCENIC and pseudo-temporal trajectories, we revealed a regulatory network centered on transcription factors Arntl, Klf6, and ZEB2. ZEB2 is dynamically upregulated and associated with the inferred shift of cardiomyocytes toward the CM2-like pathological subpopulation. Furthermore, we constructed and validated an 8-gene machine learning model (FBLIM1, ZEB2, etc.) that efficiently predicts MI. Experimental validation, together with in silico knockout and cell communication analyses, suggested that ZEB2 may modulate myocardial contraction, cytoskeletal dynamics, and intercellular crosstalk, suggesting its potential role in disease progression. Collectively, this study identifies candidate molecular mechanisms potentially involved in CRD-aggravated MI, unveiling potential new targets and molecular markers for MI diagnosis and therapy that warrant further validation.",
+    "keywords": [
+      "ZEB2",
+      "circadian disruption",
+      "machine learning",
+      "myocardial infarction",
+      "single-nucleus transcriptomics"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Myocytes, Cardiac/metabolism/pathology",
+      "*Myocardial Infarction/metabolism/pathology/genetics",
+      "Mice",
+      "*Zinc Finger E-box Binding Homeobox 2/metabolism/genetics",
+      "*Circadian Rhythm/physiology",
+      "Mice, Inbred C57BL",
+      "Single-Cell Analysis/methods",
+      "Male",
+      "Cell Communication"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Lili",
+        "Fang, Yuan",
+        "Yu, Yin",
+        "Wang, Hanshi",
+        "Jiang, Xiyue",
+        "Zhang, Xue",
+        "Yang, Yanping",
+        "Huang, Dong"
+      ],
+      "short_names": [
+        "Zhang L",
+        "Fang Y",
+        "Yu Y",
+        "Wang H",
+        "Jiang X",
+        "Zhang X",
+        "Yang Y",
+        "Huang D"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-7204-9271"
+      ],
+      "affiliations": [
+        "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Lili",
+        "short_name": "Zhang L",
+        "identifiers": [
+          "0000-0002-7204-9271"
+        ],
+        "affiliations": [
+          "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Fang, Yuan",
+        "short_name": "Fang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Yin",
+        "short_name": "Yu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Hanshi",
+        "short_name": "Wang H",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Xiyue",
+        "short_name": "Jiang X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xue",
+        "short_name": "Zhang X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Yanping",
+        "short_name": "Yang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Dong",
+        "short_name": "Huang D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Cardiology, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "FASEB journal : official publication of the Federation of American Societies for Experimental Biology"
+    ],
+    "journal_abbrev": [
+      "FASEB J"
+    ],
+    "pub_date": "2026 Dec 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 11:33",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43122584",
+      "42576811",
+      "33398012",
+      "40460294",
+      "39308239",
+      "42136960",
+      "40583767",
+      "41608775",
+      "40750734",
+      "38834627",
+      "41852026",
+      "42251941",
+      "41548430",
+      "42737842",
+      "43110326",
+      "30307485",
+      "38654053",
+      "42496207",
+      "40543740",
+      "41264320",
+      "40619072",
+      "42097242",
+      "42877976",
+      "40595870",
+      "41685444",
+      "42708181",
+      "36747104",
+      "42006146",
+      "39197598",
+      "29982352",
+      "41459671",
+      "40705823",
+      "33146578",
+      "39652418",
+      "42135635",
+      "39098896",
+      "41222888",
+      "32781064",
+      "42622732",
+      "40287728",
+      "39731709",
+      "41325020",
+      "29668847",
+      "41774801",
+      "30947518",
+      "41733047",
+      "42648449",
+      "40099370",
+      "40684963",
+      "40665155",
+      "38641076",
+      "39533214",
+      "42568060",
+      "41619820",
+      "34763521",
+      "42349707",
+      "42319523",
+      "41492949",
+      "30586715",
+      "40784311",
+      "38750989",
+      "26136458",
+      "39932164",
+      "41781460",
+      "42897636",
+      "41798912",
+      "40628969",
+      "42983889",
+      "40892098",
+      "40467768",
+      "41120549",
+      "25765712",
+      "39834616",
+      "34646377",
+      "42081055",
+      "42118401",
+      "40462173",
+      "39900557",
+      "41984330",
+      "29030345",
+      "40637799",
+      "40694483",
+      "39186525",
+      "40523981",
+      "38714309",
+      "40445733",
+      "29800789",
+      "26438688",
+      "42790942",
+      "42176383",
+      "40974637",
+      "43004184",
+      "42392289",
+      "41954062",
+      "39363266",
+      "42068898",
+      "42639656",
+      "42107693",
+      "30832495",
+      "40220403"
+    ],
+    "review": [
+      "43122584",
+      "40467768"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/heartattack.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Heart Attack"
+      },
+      {
+        "url": "https://doi.org/10.1096/fj.202602758RR",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-ZEB2-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

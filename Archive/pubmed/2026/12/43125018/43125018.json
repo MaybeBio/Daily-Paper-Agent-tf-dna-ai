@@ -1,0 +1,342 @@
+{
+  "identity": {
+    "pmid": "43125018",
+    "doi": "10.1021/acssynbio.6c00261",
+    "title": "Engineering Transcription Factor-Based Biosensors across Prokaryotic and Eukaryotic Systems for Functional Genetic Circuitry."
+  },
+  "content": {
+    "abstract": "Transcription factor (TF)-based biosensors are foundational tools in synthetic biology, enabling cells to sense molecular cues, process information, and execute programmable responses. Yet, their engineering behavior is not determined by ligand recognition alone; it emerges from the interplay between TF architecture, regulatory mechanism, evolutionary origin, host context, and circuit design. Prokaryotic TFs typically employ compact regulatory architectures that directly couple ligand sensing to transcriptional control, facilitating modular and streamlined biosensor construction. In contrast, eukaryotic TFs function within chromatin-, cofactor-, and signaling-dependent regulatory environments that support richer signal integration but introduce greater context dependence and engineering complexity. In this review, we present a comparative framework for understanding TF-based biosensors across prokaryotic and eukaryotic systems. We examine how differences in regulatory architecture shape signal processing, portability, orthogonality, and host compatibility and highlight emerging cross-domain strategies that combine regulatory components from distinct biological systems. We further discuss how TF engineering, adaptive regulatory circuits, cybergenetics, and artificial intelligence-assisted design are expanding biosensor functionality and design space. By linking evolutionary origin and regulatory architecture to engineering performance, this review establishes a framework for rational TF selection and circuit design and outlines opportunities for developing more predictable, portable, and programmable biosensing systems.",
+    "keywords": [
+      "artificial intelligence-assisted design",
+      "cross-domain engineering",
+      "evolutionary origin",
+      "programmable regulation",
+      "regulatory architecture",
+      "transcription factor-based biosensors"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Rong, Lanxin",
+        "Huang, Qingeng",
+        "Wang, Yuyang",
+        "Li, Xiaojie",
+        "Zhang, Cui-Ying",
+        "Foo, Jee Loon",
+        "Wong, Adison",
+        "Yu, Aiqun"
+      ],
+      "short_names": [
+        "Rong L",
+        "Huang Q",
+        "Wang Y",
+        "Li X",
+        "Zhang CY",
+        "Foo JL",
+        "Wong A",
+        "Yu A"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4926-4202",
+        "ORCID: 0000-0002-9900-0224",
+        "ORCID: 0000-0002-5803-0857",
+        "ORCID: 0000-0002-2488-8636"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China.",
+        "Qingyuan One Alive Institute of Biological Research Co., Ltd., Qingyuan511500, PR China.",
+        "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China.",
+        "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China.",
+        "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China.",
+        "Synthetic Biology Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore119228, Singapore.",
+        "NUS Synthetic Biology for Clinical and Technological Innovation (SynCTI), National University of Singapore, Singapore117456, Singapore.",
+        "Department of Biochemistry, Yong Loo Lin School of Medicine, National University of Singapore, Singapore117597, Singapore.",
+        "National Centre for Engineering Biology (NCEB), Singapore119276, Singapore.",
+        "Food, Chemical and Biotechnology Cluster, Singapore Institute of Technology, Singapore828608, Singapore.",
+        "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Rong, Lanxin",
+        "short_name": "Rong L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China."
+        ]
+      },
+      {
+        "full_name": "Huang, Qingeng",
+        "short_name": "Huang Q",
+        "identifiers": [],
+        "affiliations": [
+          "Qingyuan One Alive Institute of Biological Research Co., Ltd., Qingyuan511500, PR China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yuyang",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China."
+        ]
+      },
+      {
+        "full_name": "Li, Xiaojie",
+        "short_name": "Li X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Cui-Ying",
+        "short_name": "Zhang CY",
+        "identifiers": [
+          "0000-0003-4926-4202"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China."
+        ]
+      },
+      {
+        "full_name": "Foo, Jee Loon",
+        "short_name": "Foo JL",
+        "identifiers": [
+          "0000-0002-9900-0224"
+        ],
+        "affiliations": [
+          "Synthetic Biology Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore119228, Singapore.",
+          "NUS Synthetic Biology for Clinical and Technological Innovation (SynCTI), National University of Singapore, Singapore117456, Singapore.",
+          "Department of Biochemistry, Yong Loo Lin School of Medicine, National University of Singapore, Singapore117597, Singapore.",
+          "National Centre for Engineering Biology (NCEB), Singapore119276, Singapore."
+        ]
+      },
+      {
+        "full_name": "Wong, Adison",
+        "short_name": "Wong A",
+        "identifiers": [
+          "0000-0002-5803-0857"
+        ],
+        "affiliations": [
+          "Food, Chemical and Biotechnology Cluster, Singapore Institute of Technology, Singapore828608, Singapore."
+        ]
+      },
+      {
+        "full_name": "Yu, Aiqun",
+        "short_name": "Yu A",
+        "identifiers": [
+          "0000-0002-2488-8636"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Food Nutrition and Safety, Key Laboratory of Industrial Fermentation Microbiology of the Ministry of Education, Tianjin Key Laboratory of Industrial Microbiology, College of Biotechnology, Tianjin University of Science and Technology, Tianjin300457, PR China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "ACS synthetic biology"
+    ],
+    "journal_abbrev": [
+      "ACS Synth Biol"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 20:22",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43125018",
+      "42475469",
+      "42392239",
+      "40170310",
+      "41655251",
+      "41512477",
+      "43082496",
+      "42140530",
+      "35872379",
+      "40277535",
+      "42035967",
+      "43098556",
+      "41283681",
+      "40977514",
+      "42904563",
+      "41768065",
+      "42478686",
+      "42262033",
+      "26521244",
+      "42881146",
+      "41745292",
+      "42469591",
+      "37918525",
+      "40903364",
+      "38696354",
+      "41713401",
+      "38712145",
+      "41027168",
+      "39374798",
+      "35853551",
+      "41182995",
+      "40481524",
+      "39392681",
+      "26463592",
+      "42272755",
+      "39166875",
+      "23912807",
+      "42893711",
+      "38817964",
+      "41274426",
+      "27744683",
+      "35271945",
+      "43117376",
+      "35700119",
+      "38875315",
+      "43015170",
+      "32964920",
+      "43109083",
+      "42251359",
+      "42199149",
+      "42985999",
+      "36814719",
+      "37185503",
+      "38508427",
+      "37656433",
+      "24611683",
+      "31421969",
+      "39075726",
+      "40999683",
+      "29178828",
+      "42216525",
+      "30584699",
+      "42643124",
+      "22863014",
+      "41881285",
+      "26042329",
+      "27837353",
+      "23850535",
+      "41921585",
+      "27825385",
+      "41581985",
+      "22144365",
+      "19318210",
+      "35061908",
+      "40460061",
+      "42645592",
+      "30563319",
+      "42616280",
+      "43117117",
+      "26550828",
+      "41440301",
+      "31585026",
+      "33864457",
+      "37379794",
+      "41280279",
+      "42729385",
+      "17706247",
+      "41801512",
+      "42905931",
+      "42378111",
+      "20618867",
+      "38598861",
+      "42708417",
+      "42982153",
+      "32690010",
+      "42685871",
+      "31186335",
+      "42916584",
+      "23705868",
+      "35922625"
+    ],
+    "review": [
+      "43125018",
+      "42392239",
+      "40170310",
+      "41655251",
+      "42140530",
+      "35872379",
+      "40277535",
+      "42035967",
+      "43098556",
+      "42904563",
+      "41768065",
+      "42262033",
+      "26521244",
+      "41745292",
+      "42469591",
+      "37918525",
+      "40903364",
+      "41713401",
+      "41027168",
+      "39374798",
+      "35853551",
+      "39392681",
+      "26463592",
+      "42272755",
+      "42893711",
+      "41274426",
+      "35271945",
+      "43015170",
+      "32964920",
+      "42985999",
+      "36814719",
+      "37185503",
+      "38508427",
+      "37656433",
+      "31421969",
+      "40999683",
+      "42643124",
+      "41881285",
+      "26042329",
+      "27837353",
+      "23850535",
+      "41921585",
+      "41581985",
+      "19318210",
+      "42645592",
+      "42616280",
+      "31585026",
+      "37379794",
+      "41280279",
+      "42905931",
+      "42378111",
+      "20618867",
+      "38598861",
+      "42708417",
+      "42982153",
+      "42685871"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pubs.acs.org/asbcd6/article-lookup/doi/10.1021/acssynbio.6c00261",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43107553",
+  "title": "Graph neural network-driven discovery of novel BRD4 inhibitors.",
+  "authors": "Park, Juwon; Choi, Jiwon",
+  "journal": "Molecular diversity",
+  "published_date": "2026-11-29",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 2,
+  "one_liner_zh": "该文用图神经网络和分子动力学发现BRD4小分子抑制剂，对象为蛋白-小分子而非蛋白-DNA互作，方法虽可迁移但与本课题TF-DNA结合机制无直接关联。",
+  "abstract": "Bromodomain-containing protein 4 (BRD4) is a key epigenetic regulator that controls transcriptional elongation and enhancer activity by recognizing acetylated lysine residues. Given its critical role, BRD4 is a promising therapeutic target in inflammatory diseases and various cancers. However, conventional screening strategies have limitations in systematically identifying structurally diverse inhibitors. To address this, we developed a computational workflow integrating graph-based machine learning, molecular docking, molecular dynamics simulations, and cross-target virtual screening. Nine machine learning models were evaluated using a ChEMBL-derived BRD activity dataset, and GIN-EdgePred demonstrated the most balanced performance across Accuracy, Matthews correlation coefficient, and RMSE. Applying this model to a protein-protein interaction-centered chemical space of 16,181 compounds yielded 69 candidates meeting the probability criteria, from which 15 compounds were prioritized based on predictive reliability and target diversity. Structure-based analysis showed that the top three compounds stably occupied the BRD4 acetyl-lysine pocket, with Compound A achieving a docking score of - 9.6 kcal.mol(-)(1). In the 200-ns molecular dynamics simulation, Compound A exhibited the most favorable MM-PBSA binding free energy (- 27.38 kcal.mol(-)(1)), which was lower than that of the reference BRD4 inhibitor JQ1. These results highlight that combining graph-based predictive models with atomistic simulations is an effective strategy for discovering chemically diverse BRD4 candidate compounds.",
+  "abstract_zh": "含溴结构域蛋白4（BRD4）是一种关键的表观遗传调控因子，通过识别乙酰化赖氨酸残基来控制转录延伸和增强子活性。鉴于其关键作用，BRD4在炎症性疾病和多种癌症中是一个有前景的治疗靶点。然而，传统筛选策略在系统识别结构多样的抑制剂方面存在局限性。为解决这一问题，我们开发了一种计算工作流程，整合了基于图的机器学习、分子对接、分子动力学模拟和跨靶点虚拟筛选。使用源自ChEMBL的BRD活性数据集评估了九种机器学习模型，其中GIN-EdgePred在准确率、马修斯相关系数和均方根误差方面表现出最均衡的性能。将该模型应用于以蛋白质-蛋白质相互作用为中心的16,181种化合物的化学空间，得到69种满足概率标准的候选化合物，其中根据预测可靠性和靶点多样性优先选择了15种化合物。基于结构的分析表明，排名前三的化合物稳定占据BRD4乙酰赖氨酸口袋，其中化合物A的对接评分为-9.6 kcal·mol⁻¹。在200纳秒的分子动力学模拟中，化合物A表现出最优的MM-PBSA结合自由能（-27.38 kcal·mol⁻¹），低于参考BRD4抑制剂JQ1。这些结果强调，将基于图的预测模型与原子级模拟相结合是发现化学多样性BRD4候选化合物的有效策略。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107553/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107553/",
+  "paper_page_path": "papers/pubmed/43107553/index.html"
+}

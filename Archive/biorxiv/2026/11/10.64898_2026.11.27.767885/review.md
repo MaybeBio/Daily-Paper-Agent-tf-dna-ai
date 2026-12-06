@@ -1,0 +1,75 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no methods, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors train and evaluate multiple machine learning models on model species data to predict functional non-coding regions, benchmark cross-species performance, address class imbalance, and apply the approach to cheetah populations to identify putatively deleterious non-coding variants, including those near fertility-related genes.
+- **Visible evidence base** Abstract text only; no quantitative results, model details, dataset descriptions, or validation metrics are provided
+- **Missing materials affecting confidence** Full manuscript, methods section, all figures and tables, model architecture details, training and test data specifications, species list, performance metrics, variant annotation pipeline, and any statistical analyses
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially valuable application of transfer learning for non-coding genome annotation in non-model species, with a clear motivation and a relevant case study in cheetahs. However, the abstract lacks quantitative results, methodological specificity, and validation details, making it impossible to assess the technical soundness or the strength of the claims. The core claims of comparable cross-species performance and the identification of putatively deleterious variants are not supported by any visible evidence in the supplied material.
+- **Who would be interested in the results, and why** Conservation geneticists and evolutionary biologists working on non-model species would be interested in the practical application to cheetah populations. Computational biologists developing machine learning methods for genome annotation would be interested in the transfer learning approach and the treatment of class imbalance. Researchers studying regulatory genomics in wild populations would value the potential to prioritize non-coding variants without species-specific experimental data.
+- **Major strengths** The motivation is clear and addresses a genuine gap in non-model species genomics. The focus on class imbalance is an important and often underappreciated issue in genomic prediction. The application to a real conservation case study in cheetahs, with a link to fertility-related genes, provides practical relevance. The use of publicly available model species data for training is a pragmatic and potentially scalable approach.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim "comparable precision–recall for cross-species predictions of functional non-coding regions."
+  - **Evidence pointer** Abstract, Results section; location not provided
+  - **Concern** No quantitative precision-recall values, baseline comparisons, or statistical significance tests are reported. The term "comparable" is undefined, and it is unclear whether this refers to within-species performance, a specific baseline model, or a threshold of acceptability.
+  - **Why it matters** Without quantitative metrics and a defined comparison, the central claim of the paper cannot be evaluated. The reader cannot determine whether the cross-species performance is practically useful or merely above chance.
+  - **Resolution test** Provide precision-recall values (e.g., area under the precision-recall curve) for within-species and cross-species predictions, with confidence intervals and comparisons to at least one baseline method. Define "comparable" operationally.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim to "identify putatively deleterious non-coding variants across wild and ex situ cheetah populations, including variants potentially associated with fertility-related genes."
+  - **Evidence pointer** Abstract, Results section; location not provided
+  - **Concern** No details are provided on how "putatively deleterious" is defined, what variant effect prediction framework was used, how the machine learning predictions were integrated with variant calling, or what statistical or functional evidence supports the link to fertility-related genes. The claim of association is not substantiated.
+  - **Why it matters** The cheetah application is a key translational outcome of the paper. Without a clear variant prioritization pipeline and evidence of functional relevance, the claim of identifying deleterious variants is unsupported and could mislead conservation applications.
+  - **Resolution test** Describe the variant annotation and prioritization pipeline, including thresholds for calling a variant deleterious, and provide evidence (e.g., enrichment tests, known variant associations, or functional validation) supporting the link to fertility-related genes.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility
+  - **Claim pointer** The authors state they "use publicly available data from model species to train, evaluate, and benchmark multiple models."
+  - **Evidence pointer** Abstract, Results section; location not provided
+  - **Concern** The abstract does not specify which model species, which data types (e.g., ChIP-seq, ATAC-seq, conservation tracks), which machine learning architectures, or how models were benchmarked. This information is essential for reproducibility and for assessing the generalizability of the approach.
+  - **Why it matters** Without specification of data sources and model architectures, the work cannot be reproduced or compared to existing methods. The claim of benchmarking is unverifiable.
+  - **Resolution test** List all training and test datasets with accession numbers, describe model architectures and hyperparameters, and detail the benchmarking protocol including evaluation metrics and cross-validation schemes.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Background section
+  - **Evidence pointer** Abstract, Background; location not provided
+  - **Issue** The phrase "comparative genomics approaches rely strictly on sequence conservation" is an oversimplification, as many comparative methods incorporate other features such as regulatory motifs or epigenetic marks.
+  - **Required correction** Qualify the statement to acknowledge that some comparative methods use additional features, or specify that the authors refer to conservation-based approaches specifically.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Conclusions section
+  - **Evidence pointer** Abstract, Conclusions; location not provided
+  - **Issue** The conclusion states "the potential of transfer learning to annotate non-coding genomes" but does not mention limitations or failure cases, which are important for a balanced assessment.
+  - **Required correction** Add a sentence acknowledging limitations, such as dependence on training data quality or potential biases in cross-species transfer.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Precision
+  - **Affected element** Results section
+  - **Evidence pointer** Abstract, Results; location not provided
+  - **Issue** The phrase "sequence conservation and transcription factor binding motifs can prioritise true positive results" is vague; it is unclear whether these features were used as model inputs, post-hoc filters, or both.
+  - **Required correction** Clarify the role of these features in the prediction pipeline.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative performance metrics, a defined variant prioritization pipeline, and dataset/model specifications means the core claims are not currently supported by the provided evidence.
+- **Assessment against Nature-style criteria**  
+  - Originality: The application of transfer learning to non-model species non-coding annotation is not entirely novel, but the focus on class imbalance and the cheetah case study add some originality. However, the abstract does not demonstrate a clear advance over existing methods.  
+  - Scientific importance: The problem is important for conservation genomics and regulatory annotation in non-model species. The potential to identify deleterious non-coding variants in a threatened species is of high relevance.  
+  - Interdisciplinary readership: The work bridges machine learning, genomics, and conservation biology, which could attract a broad readership if the results are robust.  
+  - Technical soundness: Not assessable from the abstract alone. The lack of quantitative results and methodological detail is a major barrier.  
+  - Readability for nonspecialists: The abstract is generally clear and accessible, though some terms (e.g., "class imbalance") could be briefly explained for a broader audience.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a promising direction, but the absence of quantitative results, methodological detail, and validation means the claims cannot be evaluated. A revised submission with full methods and results would be required to assess whether the case is made.
+
+## Risk / unsupported claims
+- The claim of "comparable precision–recall for cross-species predictions" is unsupported due to missing quantitative metrics.
+- The claim of identifying "putatively deleterious non-coding variants" in cheetahs is unsupported due to lack of pipeline details and functional evidence.
+- The claim that "sequence conservation and transcription factor binding motifs can prioritise true positive results" is unverifiable without details on how these features were used.
+- The generalizability of the approach to other non-model species is implied but not demonstrated.

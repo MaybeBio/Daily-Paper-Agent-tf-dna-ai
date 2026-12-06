@@ -1,0 +1,80 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract; no methods, figures, or supplementary material were provided
+- **Shared manuscript claim summary** The authors report cryo-EM structures of an ERα DNA-binding domain dimer bound to a 57-bp duplex containing a consensus ERE and native flanks. They observe three DNA conformations (curved, S-shaped, nearly linear) at 3.16–3.20 Å, with a merged reconstruction at 2.99 Å showing unchanged protein–DNA contacts. They argue that sequence-specific recognition and flanking-DNA geometry are mechanically decoupled, that the conformations lie on a continuous bending landscape, and that this landscape arises from thermal bending at hinges where the protein grip ends, with flexibility set by position and bend magnitude by flank length and persistence length.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary data
+- **Missing materials affecting confidence** Full methods, cryo-EM data processing details, validation statistics, 3D variability analysis parameters, sequence-dependent calculation details, molecular dynamics simulation protocols, and all figures and tables
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting observation about DNA conformational heterogeneity at a transcription factor binding site, with a claim of mechanical decoupling between recognition and flanking geometry. However, the evidence base is limited to the abstract, and several key claims cannot be evaluated without the underlying data. The central conceptual advance, that a protein clamp fixes only the recognized site while flanks bend thermally, is plausible but requires quantitative support that is not visible here. The work may appeal to structural biologists and biophysicists, but the current abstract alone does not establish the case.
+- **Who would be interested in the results, and why** Structural biologists studying protein–DNA complexes, biophysicists interested in DNA mechanics and conformational ensembles, and researchers in transcription regulation who need to understand how DNA deformation propagates beyond the recognition site. The claim of a continuous bending landscape with sequence-independent flexibility could inform models of nucleosome positioning and transcription factor cooperativity.
+- **Major strengths** The use of a 57-bp duplex with native flanks addresses a real limitation of short oligonucleotide crystallography. The observation of multiple conformations from a single sample at sub-3.2 Å resolution is technically demanding. The claim that the recognition interface is unchanged across conformations, supported by a merged reconstruction at 2.99 Å, is a clear and testable statement.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim three DNA conformations are resolved at 3.16–3.20 Å from a 55-kDa complex.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not describe how the three conformations were classified, what the particle counts were per class, or how the resolution estimates were obtained. For a 55-kDa complex, achieving 3.16–3.20 Å reconstructions for three separate classes is unusual and requires rigorous validation, including Fourier shell correlation curves, directional resolution checks, and confirmation that the classes are not artifacts of alignment or over-classification.
+  - **Why it matters** If the three conformations are not genuinely distinct but arise from processing artifacts, the central observation collapses. The claim of a continuous bending landscape depends on the reliability of the discrete classes.
+  - **Resolution test** Provide per-class particle numbers, gold-standard FSC curves, and a comparison of 3D variability analysis results against a control where particles are randomly split into three groups. Show that the three conformations are reproducible with independent half-set refinement.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that the recognition interface does not change across conformations, with base readout by Arg211 identical in all three.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that merging all particles sharpens the protein–DNA contacts to 2.99 Å, but it does not specify how the comparison of Arg211 readout was performed across the three conformations. If the three classes are at 3.16–3.20 Å, side-chain conformations and hydrogen-bonding patterns may not be reliably assignable at that resolution. The claim of identity requires either higher-resolution local refinement or explicit density comparison.
+  - **Why it matters** The decoupling claim rests on the invariance of the recognition interface. If the interface actually varies subtly, the conclusion changes.
+  - **Resolution test** Show local refinement of the protein–DNA interface in each class, or provide density maps for Arg211 and the recognized bases in all three conformations with a quantitative measure of similarity (e.g., map correlation or real-space refinement Z-scores).
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** The authors claim that the bending landscape arises generically, with flexibility set by position and bend magnitude by flank length and persistence length alone, independent of sequence.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that sequence-dependent calculations and molecular dynamics simulations support this claim, but no details are given. The claim that flexibility is sequence-independent is strong and counter to much of the DNA mechanics literature, which shows sequence-dependent flexibility (e.g., pyrimidine-purine steps). The abstract does not specify what sequences were tested, what force field was used, or how the calculations were validated against the cryo-EM data.
+  - **Why it matters** If the sequence-independence claim is wrong, the generalizability of the model fails, and the conclusion that the landscape is a baseline for neighboring protein constraints is weakened.
+  - **Resolution test** Provide simulation details, a table of tested sequences, and a direct comparison of predicted bend angle distributions against the cryo-EM observed conformations. Show that sequence variation does not alter the predicted distributions beyond statistical noise.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Interdisciplinary readership
+  - **Claim pointer** The authors claim that the ends of the duplex diverge by up to 38 Å.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not define how the 38 Å divergence is measured (e.g., between which atoms, at which ends, in which conformation). Without a clear metric, this number is difficult to interpret.
+  - **Why it matters** This number is used to convey the magnitude of the effect, but if the measurement is ambiguous, readers cannot assess its significance.
+  - **Resolution test** Define the measurement precisely, for example, the distance between terminal base pair centers in the most curved conformation relative to the linear one, and provide a figure showing the three conformations aligned.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "three DNA conformations from one protein clamp" is used as a title and repeated in the abstract, but the term "clamp" is not defined. It may be unclear whether this refers to the dimeric protein grip or a specific structural motif.
+  - **Required correction** Define "clamp" on first use, for example, "the ERα DBD dimer acts as a clamp around the DNA duplex."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Resolution reporting
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract reports resolutions of 3.16–3.20 Å for the three conformations and 2.99 Å for the merged map, but does not state the resolution determination method (e.g., gold-standard FSC at 0.143).
+  - **Required correction** State the FSC criterion used and whether the reported resolutions are global or local.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Contextualization
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not compare the observed bending magnitudes to known values for free DNA or other protein–DNA complexes, so the reader cannot judge whether 38 Å divergence is large or expected.
+  - **Required correction** Add a sentence comparing the observed bend angles to published values for DNA in solution or in other complexes.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (classification reliability), R1-M2 (interface invariance evidence), R1-M3 (sequence-independence support)
+- **Assessment against Nature-style criteria** Originality: the claim of mechanical decoupling between recognition and flanking geometry is potentially novel, but similar ideas exist in the DNA bending literature, so the novelty depends on the strength of the evidence. Scientific importance: if established, the work could inform models of transcription factor cooperativity and DNA deformation, which is of broad interest. Interdisciplinary readership: the topic bridges structural biology, biophysics, and gene regulation, which fits a broad audience, but the abstract is written in a specialized style. Technical soundness: cannot be assessed from the abstract alone; the resolution claims and classification require scrutiny. Readability for nonspecialists: the abstract is dense and uses field-specific terms without definition, which limits accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an interesting hypothesis, but the key claims of conformational separation, interface invariance, and sequence-independent flexibility require the full data to be verified. I would be supportive if the technical concerns are resolved with rigorous validation.
+
+## Risk / unsupported claims
+- The claim that the three conformations lie on a continuous bending landscape is unsupported without details of the 3D variability analysis and its validation.
+- The claim that flexibility is set by position and not sequence is unsupported without simulation details and sequence variation tests.
+- The claim that the recognition interface is identical across conformations is unsupported without per-class density comparisons.
+- The claim that the duplex is intrinsically straight is unsupported without control experiments or simulations of the free duplex.
+- The claim that the landscape is a baseline for neighboring protein constraints is speculative and not directly tested.

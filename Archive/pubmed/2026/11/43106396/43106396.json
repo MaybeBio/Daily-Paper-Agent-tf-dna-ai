@@ -1,0 +1,283 @@
+{
+  "identity": {
+    "pmid": "43106396",
+    "doi": "10.1007/s13577-026-01475-0",
+    "title": "Integrated analysis and validation of PPARGC1A in regulating hypoxia-induced lipid accumulation during metabolic dysfunction-associated steatotic liver disease."
+  },
+  "content": {
+    "abstract": "Emerging evidence suggests that hypoxic stress contributes to metabolic dysfunction-associated steatotic liver disease (MASLD), but the hypoxia-annotated genes involved in this process remain incompletely characterized. In this study, we integrated bulk liver transcriptomics, co-expression analysis, machine-learning algorithms, human and mouse single-nucleus transcriptomics, and experimental validation to identify candidate genes associated with MASLD. We first identified 140 hypoxia-related differentially expressed genes and retained 59 genes with concordant expression patterns across two independent bulk liver datasets. LASSO regression, random forest, support vector machine-recursive feature elimination, and SHAP analysis subsequently prioritized eight candidate genes. We then evaluated their expression patterns in human and mouse liver single-nucleus datasets and found that PPARGC1A consistently showed a decreased expression in hepatocytes under MASLD-related conditions. In vitro experiments demonstrated that hypoxia exacerbated palmitic acid-induced lipid accumulation in hepatocytes, whereas PPARGC1A overexpression rescued this phenotype. These findings identify PPARGC1A as a computationally prioritized and experimentally supported candidate involved in hypoxia-associated hepatocyte lipid accumulation during MASLD.",
+    "keywords": [
+      "Hypoxia",
+      "Machine learning",
+      "Metabolic dysfunction-associated steatotic liver disease",
+      "Peroxisome proliferator-activated receptor gamma coactivator 1-alpha"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Humans",
+      "Hepatocytes/metabolism",
+      "*Lipid Metabolism/genetics",
+      "*Peroxisome Proliferator-Activated Receptor Gamma Coactivator 1-alpha/physiology/genetics/metabolism",
+      "*Fatty Liver/metabolism/genetics/etiology",
+      "*Hypoxia/genetics/metabolism",
+      "Mice",
+      "Gene Expression/genetics",
+      "Liver/metabolism",
+      "Machine Learning"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Dai, Weiming",
+        "Zhao, Zhijing",
+        "Chen, Guangwen",
+        "Shen, Bo",
+        "Lu, Lungen",
+        "Shen, Zhenyang",
+        "Guo, Yuecheng"
+      ],
+      "short_names": [
+        "Dai W",
+        "Zhao Z",
+        "Chen G",
+        "Shen B",
+        "Lu L",
+        "Shen Z",
+        "Guo Y"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Gastroenterology, Peking University People's Hospital, Beijing, China.",
+        "Clinical Center of Immune-Mediated Digestive Diseases, Peking University People's Hospital, Beijing, China.",
+        "Department of Laboratory Medicine, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+        "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China. lungen.lu@shgh.cn.",
+        "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China. lungen.lu@shgh.cn.",
+        "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China. szycheerup@163.com.",
+        "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China. szycheerup@163.com.",
+        "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China. guoyuecheng2012@163.com.",
+        "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China. guoyuecheng2012@163.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Dai, Weiming",
+        "short_name": "Dai W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+          "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+          "Department of Gastroenterology, Peking University People's Hospital, Beijing, China.",
+          "Clinical Center of Immune-Mediated Digestive Diseases, Peking University People's Hospital, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Zhijing",
+        "short_name": "Zhao Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Laboratory Medicine, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Guangwen",
+        "short_name": "Chen G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+          "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Shen, Bo",
+        "short_name": "Shen B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+          "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+        ]
+      },
+      {
+        "full_name": "Lu, Lungen",
+        "short_name": "Lu L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China. lungen.lu@shgh.cn.",
+          "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China. lungen.lu@shgh.cn."
+        ]
+      },
+      {
+        "full_name": "Shen, Zhenyang",
+        "short_name": "Shen Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China. szycheerup@163.com.",
+          "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China. szycheerup@163.com."
+        ]
+      },
+      {
+        "full_name": "Guo, Yuecheng",
+        "short_name": "Guo Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China. guoyuecheng2012@163.com.",
+          "Shanghai Key Laboratory of Pancreatic Diseases, Shanghai Jiao Tong University School of Medicine, Shanghai, China. guoyuecheng2012@163.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Human cell"
+    ],
+    "journal_abbrev": [
+      "Hum Cell"
+    ],
+    "pub_date": "2026 Nov 28",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 08:18",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43106396",
+      "42609119",
+      "41962267",
+      "42118212",
+      "42701175",
+      "27658772",
+      "42505350",
+      "40287434",
+      "43042022",
+      "42741181",
+      "42814394",
+      "24503013",
+      "42887782",
+      "42217414",
+      "41935542",
+      "37539727",
+      "41564380",
+      "41134388",
+      "41205434",
+      "42811992",
+      "42650820",
+      "39259911",
+      "31430204",
+      "39341301",
+      "42119808",
+      "42589269",
+      "42390906",
+      "39667599",
+      "42269031",
+      "41468066",
+      "42340400",
+      "41465464",
+      "41945278",
+      "42837640",
+      "40505414",
+      "40360670",
+      "42976600",
+      "40522193",
+      "41185013",
+      "42353169",
+      "41522335",
+      "40754200",
+      "42326009",
+      "41277000",
+      "41860570",
+      "41690460",
+      "42119921",
+      "41665239",
+      "40147697",
+      "37865226",
+      "41962411",
+      "41780810",
+      "41346200",
+      "42763061",
+      "41843424",
+      "41866564",
+      "42088521",
+      "40062565",
+      "43089455",
+      "42834698",
+      "39136056",
+      "41699012",
+      "42580455",
+      "41592598",
+      "42962886",
+      "40414852",
+      "39443113",
+      "38331323",
+      "40930346",
+      "41077131",
+      "40266007",
+      "42472598",
+      "41288708",
+      "41419042",
+      "40292441",
+      "40083711",
+      "42271571",
+      "41683641",
+      "41808872",
+      "41033444",
+      "39877717",
+      "43041520",
+      "42545206",
+      "41656838",
+      "39414652",
+      "40138287",
+      "41507908",
+      "34436591",
+      "42763838",
+      "41061809",
+      "40228656",
+      "42715255",
+      "43107025",
+      "42624369",
+      "42947436",
+      "42399771",
+      "41845094",
+      "39793853",
+      "40877393",
+      "38963329"
+    ],
+    "review": [
+      "43106396"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/steatoticliverdisease.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Steatotic Liver Disease"
+      },
+      {
+        "url": "https://doi.org/10.1007/s13577-026-01475-0",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

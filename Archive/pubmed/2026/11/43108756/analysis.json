@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43108756",
+  "title": "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings.",
+  "authors": "Nguyen, My; Tang, Shaojun; McClay, Joseph L; Harrell, J Chuck; Dozmorov, Mikhail G",
+  "journal": "Bioinformatics (Oxford, England)",
+  "published_date": "2026-11-30",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 5,
+  "one_liner_zh": "该文用Transformer基于表观基因组信号预测TAD边界，虽涉及转录因子基序与3D基因组，但核心是TAD边界检测而非TF-DNA结合互作建模，方法可迁移但对象和互作轴匹配度中等。",
+  "abstract": "MOTIVATION: The human genome is partitioned into topologically associating domains (TADs), whose boundary disruption is associated with cancer, neurological, and developmental disorders. Current methods for TAD boundary detection from Hi-C contact maps are limited to 1 kb-10 kb resolution, whereas epigenomic profiling technologies such as ChIP-seq capture functional DNA loci at 100-200 bp. We hypothesize that the patterns of epigenomic signals associated with regions in proximity to TAD boundaries can serve as embeddings for these genomic regions, defining their similarity. These embeddings, along with their positional relationships, can be effectively modeled using deep learning to achieve more precise boundary prediction. RESULTS: We present EpiTADformer, a Transformer-based model that takes as input the transcriptional and histone modification signals of neighboring regions centered around TAD boundaries. We demonstrate that EpiTADformer outperforms feed-forward neural network, convolutional neural network (CNN), bidirectional long short-term memory (BiLSTM) network architectures, and established TAD calling methods. We prioritized transcription factors most attentive to TAD boundaries and determined Zinc Finger (Zf), the E26 transformation-specific (ETS), and the Basic Leucine Zipper (bZIP) motifs as defining boundary features. We uncovered previously unrecognized roles for ZZZ3 and UBTF in establishing TAD boundaries. These findings highlight epigenomic region embeddings and their positional relationships as a powerful framework for refining the epigenomic language of TAD domains and 3D genome organization. AVAILABILITY AND IMPLEMENTATION: Code and data are available at https://github.com/dozmorovlab/EpiTADformer and Zenodo https://doi.org/10.5281/zenodo.20439670. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+  "abstract_zh": "动机：人类基因组被划分为拓扑关联结构域（topologically associating domains, TADs），其边界破坏与癌症、神经和发育障碍相关。当前从Hi-C接触图中检测TAD边界的方法仅限于1 kb-10 kb分辨率，而诸如ChIP-seq等表观基因组分析技术可在100-200 bp范围内捕获功能性DNA位点。我们假设，与TAD边界邻近区域相关的表观基因组信号模式可作为这些基因组区域的嵌入表示，定义其相似性。这些嵌入及其位置关系可通过深度学习有效建模，以实现更精确的边界预测。结果：我们提出了EpiTADformer，一种基于Transformer的模型，其输入为围绕TAD边界邻近区域的转录和组蛋白修饰信号。我们证明，EpiTADformer优于前馈神经网络、卷积神经网络（convolutional neural network, CNN）、双向长短期记忆（bidirectional long short-term memory, BiLSTM）网络架构以及已建立的TAD调用方法。我们优先考虑了最关注TAD边界的转录因子，并确定锌指（Zinc Finger, Zf）、E26转化特异性（E26 transformation-specific, ETS）和碱性亮氨酸拉链（Basic Leucine Zipper, bZIP）基序为定义边界特征。我们发现了ZZZ3和UBTF在建立TAD边界中的先前未识别作用。这些发现突显了表观基因组区域嵌入及其位置关系作为细化TAD结构域和3D基因组组织的表观基因组语言的强大框架。可用性和实现：代码和数据可在https://github.com/dozmorovlab/EpiTADformer和Zenodo https://doi.org/10.5281/zenodo.20439670获取。补充信息：补充数据可在Bioinformatics在线获取。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43108756/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108756/",
+  "paper_page_path": "papers/pubmed/43108756/index.html"
+}

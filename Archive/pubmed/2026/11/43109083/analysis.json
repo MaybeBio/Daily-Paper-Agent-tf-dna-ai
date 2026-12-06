@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43109083",
+  "title": "Generative AI-based design of transcriptional activator proteins with hybrid DNA-binding specificity.",
+  "authors": "Okuda, Sota L; Minami, Atsushi; Aiko, Michio; Uetsuka, Kohei; Miyazaki, Kazuteru; Ohtake, Kazumasa; Kiga, Daisuke",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-11-30",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 9,
+  "one_liner_zh": "该文用VAE生成式AI设计LuxR家族转录激活因子，实现杂合DNA结合特异性并激活双启动子，核心聚焦TF-DNA结合识别与设计，方法为AI生成模型，高度匹配本课题。",
+  "abstract": "Transcriptional control arises from the specific recognition of promoter DNA by transcription factors (TFs), forming the basis of cellular information processing and gene regulation. In synthetic biology, TF-promoter interactions are assembled into genetic circuits to program cellular behaviors. To ensure expected circuit performance, most synthetic genetic circuits rely on combinations of well-characterized and orthogonal transcriptional regulations. This reliance minimizes cross talk but constrains circuit complexity and information integration. Engineering transcriptional regulators with programmable or hybrid promoter-recognition properties, so that a single regulatory element can address multiple promoters, could therefore expand the design space of synthetic regulatory systems. However, it remains unclear whether hybrid functions can be created by mixing amino-acid sequences. Here, we show that a variational autoencoder (VAE) trained on LuxR-family DNA-binding domains can generate transcriptional activators with hybrid and partially novel promoter-recognition properties. By sampling intermediate regions of the VAE-learned latent space, we designed hybrid DNA-binding proteins that activate both the lux and las promoters. Sort-seq assays together with individual in vivo assays revealed that a subset of functional variants exhibited dual promoter activation while maintaining sequence-selective DNA recognition. Together, these results provide a data-driven strategy for exploring functional intermediate sequences between closely related proteins.",
+  "abstract_zh": "转录控制源于转录因子（TFs）对启动子DNA的特异性识别，构成细胞信息处理和基因调控的基础。在合成生物学中，TF-启动子相互作用被组装成遗传电路以编程细胞行为。为确保预期的电路性能，大多数合成遗传电路依赖于特征明确且正交的转录调控组合。这种依赖最小化了串扰，但限制了电路复杂性和信息整合。通过工程化具有可编程或杂合启动子识别特性的转录调控因子，使单一调控元件能够作用于多个启动子，从而可能扩展合成调控系统的设计空间。然而，混合氨基酸序列是否能产生杂合功能仍不清楚。在此，我们展示了一种在LuxR家族DNA结合域上训练的变分自编码器（VAE）能够生成具有杂合及部分新颖启动子识别特性的转录激活因子。通过采样VAE学习到的潜空间中间区域，我们设计了能同时激活lux和las启动子的杂合DNA结合蛋白。Sort-seq分析结合个体体内实验表明，一部分功能变体表现出双重启动子激活，同时保持序列选择性DNA识别。综合来看，这些结果为探索密切相关蛋白之间的功能性中间序列提供了一种数据驱动策略。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109083/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43109083/",
+  "paper_page_path": "papers/pubmed/43109083/index.html"
+}

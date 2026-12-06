@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43127915",
+  "title": "DeepTAN: A graph-based deep learning architecture for trait-aware gene network inference and functional gene prioritization.",
+  "authors": "Wang, Ying; Meng, Zeming; Hu, Xiaona; Wu, Chenhua; Feng, Jiabao; Li, Zenglin; Miao, Zhenyan",
+  "journal": "Molecular plant",
+  "published_date": "2026-12-03",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 2,
+  "one_liner_zh": "该文用图深度学习推断基因调控网络并优先功能基因，虽涉及转录因子结合数据验证，但核心是基因网络推断而非蛋白质-DNA互作建模，方法亦非针对TF-DNA结合机制。",
+  "abstract": "Inferring biologically informative gene networks from high-dimensional omics data remains challenging because of data sparsity, biological heterogeneity, and the difficulty of linking learned representations to complex traits. Here, we developed DeepTAN, a graph-based deep learning framework that integrates guidance-graph initialization, adaptive multi-scale representation learning, multi-task optimization, and context-specific gene network inference. Systematic evaluation across Arabidopsis, rice, and maize datasets showed that DeepTAN learned informative representations for cell-population prediction, sample clustering, and feature reconstruction, with generally stable performance under data perturbation and variation in key model parameters. Tissue-specific fine-tuning revealed distinct network organization across tissue contexts, while cell-population-resolved analysis further showed that tissue-associated network variation was more strongly associated with network variation within shared populations than with differences in population composition. We further extended DeepTAN through trait-guided fine-tuning to construct a trait-aware gene network for flowering time. The resulting network recovered modules associated with flowering related processes and prioritized PRK1 and ECT5 for biological evaluation. The inferred network was further supported by independent transcription factor binding data, while genetic and molecular experiments supported a functional connection between PRK1 and ECT5 involving protein phosphorylation and m(6)A-associated RNA regulation. Together, DeepTAN provides a flexible framework for linking learned representations to gene network organization across biological contexts and for extending network analysis toward trait-aware candidate prioritization in plants.",
+  "abstract_zh": "从高维组学数据推断具有生物学信息的基因网络仍然具有挑战性，原因在于数据稀疏性、生物异质性，以及将学习到的表示与复杂性状关联的困难。在此，我们开发了DeepTAN，一种基于图的深度学习框架，整合了引导图初始化、自适应多尺度表示学习、多任务优化和上下文特异性基因网络推断。在拟南芥、水稻和玉米数据集上的系统评估表明，DeepTAN学习了用于细胞群体预测、样本聚类和特征重建的信息性表示，并且在数据扰动和关键模型参数变化下总体性能稳定。组织特异性微调揭示了不同组织背景下网络组织的差异，而细胞群体分辨分析进一步表明，组织相关网络变异与共享群体内的网络变异关联更强，而非与群体组成差异相关。我们进一步通过性状引导微调扩展了DeepTAN，构建了用于开花时间的性状感知基因网络。所得网络恢复了与开花相关过程关联的模块，并优先选择PRK1和ECT5进行生物学评估。推断的网络进一步得到独立转录因子结合数据的支持，而遗传和分子实验支持PRK1和ECT5之间涉及蛋白质磷酸化和m(6)A相关RNA调控的功能连接。总之，DeepTAN提供了一个灵活框架，用于将学习到的表示与跨生物背景的基因网络组织关联，并将网络分析扩展到植物中性状感知的候选基因优先排序。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43127915/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43127915/",
+  "paper_page_path": "papers/pubmed/43127915/index.html"
+}

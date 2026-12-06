@@ -1,0 +1,457 @@
+{
+  "identity": {
+    "pmid": "43114432",
+    "doi": "10.1186/s13073-026-01686-y",
+    "title": "Machine learning-based definition of cellular senescence reveals pro-senescence potential implications in lung adenocarcinoma."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Despite growing evidence implicating cellular senescence in tumor progression, methodological challenges in objectively quantifying senescent cell burden across cancer types continue to limit mechanistic studies and clinical translation. METHODS: To establish a robust quantification framework, we curated a comprehensive compendium of 888 transcriptomic profiles spanning diverse cell types and senescence-inducing conditions. Following rigorous normalization and batch-effect correction, the Boruta algorithm was employed to derive a stable consensus cellular senescence-related gene signature (CSGS). By benchmarking ten machine learning algorithms within a rigorous cross-validation framework, we developed the Predictive Cellular Senescence Model (PreCSenM), which integrates the CSGS to compute a continuous cellular senescence (CS) score as a standardized metric for senescence level. RESULTS: Benchmarking analyses demonstrated that PreCSenM achieves robust and consistent performance, providing more reliable prediction of senescent states than existing methods across both normal and cancer transcriptomic datasets. In lung adenocarcinoma (LUAD), PreCSenM identified the CS score as a robust predictor of clinical outcomes. Multi-omics analyses further revealed that higher CS levels correlate with greater genomic stability and enhanced immune-related features, aligning with clinical observations. Notably, drug discovery using PreCSenM identified histone deacetylase inhibitors (HDACis) as potent inducers of CS in LUAD. Transcriptional and epigenetic profiling of HDACi-treated cells pinpointed FOSB as a core transcription factor driving CS, and FOSB knockdown reduced HDACi-induced senescence. CONCLUSIONS: Our study establishes PreCSenM as a multidimensional senescence quantification tool, bridging computational prediction with clinical relevance and mechanistic validation to enable senescence-directed therapies in precision oncology. A user-accessible web portal for PreCSenM is available at http://precsenm.bmicc.org/ .",
+    "keywords": [
+      "AP-1 (FOSB)",
+      "Cellular senescence",
+      "Lung adenocarcinoma",
+      "Machine learning",
+      "Multi-omics data",
+      "Precision oncology"
+    ],
+    "mesh_terms": [
+      "*Cellular Senescence/genetics",
+      "Humans",
+      "*Machine Learning",
+      "*Adenocarcinoma of Lung/genetics/pathology",
+      "*Lung Neoplasms/genetics/pathology",
+      "Gene Expression Regulation, Neoplastic",
+      "Gene Expression Profiling",
+      "Transcriptome"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ma, Lifei",
+        "Li, Huiyang",
+        "Li, Yiling",
+        "Lin, Zhi-Ai",
+        "Li, Jia-Qi",
+        "Zhang, Yu-Zi",
+        "Zhang, Peng",
+        "Yao, Zehao",
+        "Li, Jialing",
+        "Xiong, Min",
+        "Cao, Yinghao",
+        "Li, Ruidong",
+        "Yang, Chen",
+        "Tang, Xiaoqiang",
+        "Chen, Minjiang",
+        "Wang, He-Ping",
+        "Zheng, Wenjie",
+        "Yang, Jing",
+        "Wang, Xiaoyue",
+        "Wei, Gong-Hong",
+        "Wang, Xiaoman",
+        "Chen, Hou-Zao"
+      ],
+      "short_names": [
+        "Ma L",
+        "Li H",
+        "Li Y",
+        "Lin ZA",
+        "Li JQ",
+        "Zhang YZ",
+        "Zhang P",
+        "Yao Z",
+        "Li J",
+        "Xiong M",
+        "Cao Y",
+        "Li R",
+        "Yang C",
+        "Tang X",
+        "Chen M",
+        "Wang HP",
+        "Zheng W",
+        "Yang J",
+        "Wang X",
+        "Wei GH",
+        "Wang X",
+        "Chen HZ"
+      ],
+      "auids": [],
+      "affiliations": [
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "Institute of Aging and Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "State Key Laboratory of Advanced Medical Materials and Devices, Engineering Research Center of Pulmonary and Critical Care Medicine Technology and Device (Ministry of Education), Tianjin Key Laboratory of Biomaterial Research, Institute of Biomedical Engineering, Tianjin Institutes of Health Science, Chinese Academy of Medical Sciences & Peking Union Medical College, Tianjin, 300192, China.",
+        "State Key Laboratory of Molecular Oncology, Department of Clinical Laboratory, National Cancer Center, National Clinical Research Center for Cancer, Cancer Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100021, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "Graduate Program in Genetics, Genomics, and Bioinformatics, University of California, Riverside, CA, 92521, USA.",
+        "State Key Laboratory of Oncogenes and Related Genes, Shanghai Cancer Institute, Renji Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, 200240, China.",
+        "Key Laboratory of Birth Defects and Related Diseases of Women and Children of MOE, State Key Laboratory of Biotherapy, West China Second University Hospital, Sichuan University, Chengdu, 610041, China.",
+        "Department of Respiratory and Critical Care Medicine, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "Department of Rheumatology and Clinical Immunology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China.",
+        "State Key Laboratory of Advanced Medical Materials and Devices, Engineering Research Center of Pulmonary and Critical Care Medicine Technology and Device (Ministry of Education), Tianjin Key Laboratory of Biomaterial Research, Institute of Biomedical Engineering, Tianjin Institutes of Health Science, Chinese Academy of Medical Sciences & Peking Union Medical College, Tianjin, 300192, China.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+        "Institute of Aging and Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. gonghong_wei@fudan.edu.cn.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Suzhou Institute of Systems Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Suzhou, 215123, Jiangsu, China. gonghong_wei@fudan.edu.cn.",
+        "MOE Key Laboratory of Metabolism and Molecular Medicine and Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, and Fudan University Shanghai Cancer Center, Shanghai Medical College of Fudan University, Shanghai, 200032, China. gonghong_wei@fudan.edu.cn.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. wangxm815@ibms.pumc.edu.cn.",
+        "Institute of Aging and Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. wangxm815@ibms.pumc.edu.cn.",
+        "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. chenhouzao@ibms.cams.cn.",
+        "Institute of Aging and Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. chenhouzao@ibms.cams.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ma, Lifei",
+        "short_name": "Ma L",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China.",
+          "Institute of Aging and Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Li, Huiyang",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Advanced Medical Materials and Devices, Engineering Research Center of Pulmonary and Critical Care Medicine Technology and Device (Ministry of Education), Tianjin Key Laboratory of Biomaterial Research, Institute of Biomedical Engineering, Tianjin Institutes of Health Science, Chinese Academy of Medical Sciences & Peking Union Medical College, Tianjin, 300192, China."
+        ]
+      },
+      {
+        "full_name": "Li, Yiling",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Molecular Oncology, Department of Clinical Laboratory, National Cancer Center, National Clinical Research Center for Cancer, Cancer Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100021, China."
+        ]
+      },
+      {
+        "full_name": "Lin, Zhi-Ai",
+        "short_name": "Lin ZA",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jia-Qi",
+        "short_name": "Li JQ",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yu-Zi",
+        "short_name": "Zhang YZ",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Peng",
+        "short_name": "Zhang P",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Yao, Zehao",
+        "short_name": "Yao Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Li, Jialing",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Xiong, Min",
+        "short_name": "Xiong M",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Cao, Yinghao",
+        "short_name": "Cao Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Li, Ruidong",
+        "short_name": "Li R",
+        "identifiers": [],
+        "affiliations": [
+          "Graduate Program in Genetics, Genomics, and Bioinformatics, University of California, Riverside, CA, 92521, USA."
+        ]
+      },
+      {
+        "full_name": "Yang, Chen",
+        "short_name": "Yang C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Oncogenes and Related Genes, Shanghai Cancer Institute, Renji Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, 200240, China."
+        ]
+      },
+      {
+        "full_name": "Tang, Xiaoqiang",
+        "short_name": "Tang X",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Birth Defects and Related Diseases of Women and Children of MOE, State Key Laboratory of Biotherapy, West China Second University Hospital, Sichuan University, Chengdu, 610041, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Minjiang",
+        "short_name": "Chen M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Respiratory and Critical Care Medicine, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China."
+        ]
+      },
+      {
+        "full_name": "Wang, He-Ping",
+        "short_name": "Wang HP",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Wenjie",
+        "short_name": "Zheng W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Rheumatology and Clinical Immunology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Jing",
+        "short_name": "Yang J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Advanced Medical Materials and Devices, Engineering Research Center of Pulmonary and Critical Care Medicine Technology and Device (Ministry of Education), Tianjin Key Laboratory of Biomaterial Research, Institute of Biomedical Engineering, Tianjin Institutes of Health Science, Chinese Academy of Medical Sciences & Peking Union Medical College, Tianjin, 300192, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xiaoyue",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Gong-Hong",
+        "short_name": "Wei GH",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Aging and Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. gonghong_wei@fudan.edu.cn.",
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Suzhou Institute of Systems Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Suzhou, 215123, Jiangsu, China. gonghong_wei@fudan.edu.cn.",
+          "MOE Key Laboratory of Metabolism and Molecular Medicine and Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, and Fudan University Shanghai Cancer Center, Shanghai Medical College of Fudan University, Shanghai, 200032, China. gonghong_wei@fudan.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Wang, Xiaoman",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. wangxm815@ibms.pumc.edu.cn.",
+          "Institute of Aging and Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. wangxm815@ibms.pumc.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Chen, Hou-Zao",
+        "short_name": "Chen HZ",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Common Mechanism Research for Major Diseases, Department of Biochemistry and Molecular Biology, Institute of Basic Medical Sciences & School of Basic Medicine, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. chenhouzao@ibms.cams.cn.",
+          "Institute of Aging and Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100005, China. chenhouzao@ibms.cams.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genome medicine"
+    ],
+    "journal_abbrev": [
+      "Genome Med"
+    ],
+    "pub_date": "2026 Sep 8",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 05:32",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43114432",
+      "39267750",
+      "42674820",
+      "40976828",
+      "42927379",
+      "42792990",
+      "42253970",
+      "39516442",
+      "41663460",
+      "42983362",
+      "41164195",
+      "41716413",
+      "41523912",
+      "39434164",
+      "38958523",
+      "43115410",
+      "42495647",
+      "42475469",
+      "39703515",
+      "40552290",
+      "39267056",
+      "40221448",
+      "42774450",
+      "41164190",
+      "40474806",
+      "41862916",
+      "42877251",
+      "41776080",
+      "38994352",
+      "40084259",
+      "42819422",
+      "39669580",
+      "41341805",
+      "41622242",
+      "41039595",
+      "41583466",
+      "40308576",
+      "40787454",
+      "41656832",
+      "41662930",
+      "42443661",
+      "42420840",
+      "39612355",
+      "39553728",
+      "40766320",
+      "35757722",
+      "41099090",
+      "39346927",
+      "42079738",
+      "42910514",
+      "39794414",
+      "42401850",
+      "41494662",
+      "41285333",
+      "42358820",
+      "42722723",
+      "41217578",
+      "38616208",
+      "39828988",
+      "41836411",
+      "41249682",
+      "41663976",
+      "39789322",
+      "41409294",
+      "39539551",
+      "39018587",
+      "38519636",
+      "40313958",
+      "42220487",
+      "41423668",
+      "42240917",
+      "42122127",
+      "37516981",
+      "40860289",
+      "42070266",
+      "42459691",
+      "40649778",
+      "38935217",
+      "39735553",
+      "40429829",
+      "42327787",
+      "40486872",
+      "40474570",
+      "41014483",
+      "42464299",
+      "40352269",
+      "42958928",
+      "39046884",
+      "41407876",
+      "40469299",
+      "42181964",
+      "41777062",
+      "41089696",
+      "42774276",
+      "40657391",
+      "42238598",
+      "42888438",
+      "41225066",
+      "39823156",
+      "39488588"
+    ],
+    "review": [
+      "43114432"
+    ],
+    "pmc": [
+      "13822012"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-026-01686-y",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/lungcancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Lung Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43114432/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1760",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "identity": {
+    "pmid": "43136704",
+    "doi": "10.1002/alz71965_009311",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Microglia undergo pronounced state transitions in Alzheimer's disease (AD), shifting from homeostatic programs toward disease-associated phenotypes that contribute to neuroinflammation, lipid dysregulation, and neuronal injury. Pivotal work by Sun et al. (Cell 2023) defined transcriptionally and epigenetically distinct human microglial states associated with AD pathology. However, how transcription factors coordinate these state transitions across regulatory layers remains incompletely understood. Integrative multi-omic analyses are therefore needed to systematically link regulatory programs to disease-relevant microglial dysfunction in AD. METHODS: We analyzed two independent human postmortem brain datasets, GSE174367 (referred to as old) and GSE214979 (referred to as new), the latter containing paired snRNA-seq and snATAC-seq profiles. Microglial states were annotated by label transfer from the Sun et al. atlas using Seurat's FindTransferAnchors. Pseudobulk differential expression was performed within donors to reduce single-cell noise, followed by regulon-based transcription factor activity inference using msVIPER and DoRothEA. Chromatin accessibility analyses were conducted on snATAC-seq data and cross-validated with transcriptional signatures from snRNA-seq. RESULTS: The MG0-12 labels were transferred from the reference snRNA atlas onto our two snRNA datasets with a stacked barplot showing microglial state composition by donor (Figure 1). TF activity heatmaps showed pronounced context dependence, with rows representing enriched TFs in at least one contrast and columns representing eight microglial state and disease contrasts; activation patterns varied by state, AD status, and dataset (Figure 2). Using cross-contrast and cross-dataset reproducibility, TFs were consolidated into three panels capturing consistent state-associated, dataset-reproducible, and convergent RNA-chromatin regulatory programs (Figure 3). We found both TFs proven to be involved in AD by previous work such as NFAT, FOXP1, and MEF2 as well as TFs that may be novel in the AD context, including E2F6, ZNF217, BATF, KLF3, and ZBTB7A. CONCLUSION: This study defines reproducible, multi-omic transcriptional regulatory programs underlying microglial state transitions in Alzheimer's disease. By integrating TF activity inference with chromatin accessibility, we identify context-specific regulators that are consistent across disease, state, and regulatory layers. These TF panels may be useful for extensions to proteomic and blood-based measurements and for developing blood-based, AD diagnosis machine learning models, paving the way for clinically actionable applications.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zheng, Charles",
+        "Zhai, Tianhua",
+        "Kan, Mengyuan",
+        "Shen, Li"
+      ],
+      "short_names": [
+        "Zheng C",
+        "Zhai T",
+        "Kan M",
+        "Shen L"
+      ],
+      "auids": [],
+      "affiliations": [
+        "University of Pennsylvania, Philadephia, PA, USA.",
+        "University of Pennsylvania, Philadephia, PA, USA.",
+        "University of Pennsylvania, Philadephia, PA, USA.",
+        "University of Pennsylvania, Philadephia, PA, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zheng, Charles",
+        "short_name": "Zheng C",
+        "identifiers": [],
+        "affiliations": [
+          "University of Pennsylvania, Philadephia, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Zhai, Tianhua",
+        "short_name": "Zhai T",
+        "identifiers": [],
+        "affiliations": [
+          "University of Pennsylvania, Philadephia, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Kan, Mengyuan",
+        "short_name": "Kan M",
+        "identifiers": [],
+        "affiliations": [
+          "University of Pennsylvania, Philadephia, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Shen, Li",
+        "short_name": "Shen L",
+        "identifiers": [],
+        "affiliations": [
+          "University of Pennsylvania, Philadephia, PA, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Alzheimer's & dementia : the journal of the Alzheimer's Association"
+    ],
+    "journal_abbrev": [
+      "Alzheimers Dement"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43136704",
+      "43136809",
+      "42475469",
+      "43136391",
+      "43137123",
+      "38699303",
+      "43136382",
+      "43137091",
+      "43136392",
+      "43136409",
+      "37774678",
+      "42173233",
+      "43136767",
+      "38056211",
+      "43088268",
+      "41729360",
+      "43136369",
+      "41733741",
+      "43136295",
+      "43136814",
+      "43137097",
+      "41456076",
+      "43136446",
+      "43136685",
+      "43136377",
+      "41993387",
+      "43137105",
+      "40740481",
+      "29784049",
+      "43113943",
+      "43137370",
+      "42858065",
+      "37789374",
+      "42396292",
+      "40166175",
+      "43136867",
+      "43137358",
+      "42909924",
+      "43136856",
+      "43075057",
+      "43136497",
+      "43137099",
+      "43136498",
+      "43024710",
+      "43137398",
+      "43137168",
+      "39326643",
+      "43137328",
+      "41676571",
+      "38971545",
+      "43136885",
+      "42351167",
+      "43137457",
+      "29482603",
+      "43121472",
+      "43136936",
+      "41962595",
+      "40971318",
+      "42814674",
+      "40790613",
+      "39605544",
+      "41473285",
+      "37333458",
+      "41390089",
+      "42436415",
+      "42551772",
+      "43137126",
+      "43137071",
+      "40831503",
+      "43136485",
+      "43136989",
+      "43137087",
+      "43136414",
+      "42699651",
+      "43137214",
+      "41439990",
+      "43136308",
+      "43136788",
+      "43136804",
+      "42227173",
+      "29954413",
+      "40826098",
+      "43136326",
+      "35849618",
+      "43136905",
+      "43136318",
+      "43021963",
+      "40166228",
+      "39592224",
+      "43137176",
+      "41473305",
+      "36824752",
+      "43136346",
+      "43136287",
+      "42273366",
+      "43137025",
+      "43137286",
+      "43137372",
+      "43136642",
+      "43137089"
+    ],
+    "review": [
+      "43136704",
+      "42173233"
+    ],
+    "pmc": [
+      "13836938"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "identity": {
+    "pmid": "43136377",
+    "doi": "10.1002/alz71965_005033",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Alzheimer's disease (AD) pathology is complex and multifaceted, involving not just neuronal loss but significant contributions from non-neuronal cells. Glial cells, particularly oligodendrocytes (Oli) and oligodendrocyte precursor cells (OPC), have recently emerged as key players in neurodegeneration, yet the precise molecular mechanisms driving their dysfunction remain elusive. While single-cell transcriptomics has provided a census of cell states, integrating these changes with cellular abundance and gene regulatory networks (GRNs) to identify causal drivers is a major challenge. We developed a comprehensive computational framework to map the cellular and molecular landscape in AD, identifying cellular burden to mechanistic drivers. METHODS: Using snRNA-seq and ATAC-seq data from a large-scale ROSMAP cohort encompassing diverse stages of AD pathology across multiple brain regions, our analytical pipeline consisted of: (1) differential abundance analysis with Milo to identify neighborhoods of cells showing significant depletion or enrichment in AD without relying on rigid clustering. (2) differential expression: pseudo-bulk analysis to characterize transcriptional signatures associated with perturbed cellular states. (3) deep learning inference: with scDoRI, a novel deep learning-based model designed to infer cell-type-specific GRNs and prioritize transcription factors acting as upstream drivers of the observed states. RESULTS: Milo analysis revealed that oligodendrocytes and OPCs exhibit the highest cellular burden among all cell types, with specific cell subtypes acting as indicators of disease progression. These populations displayed distinct transcriptional profiles, characterized by the dysregulation of key homeostatic and metabolic genes. By integrating these abundance and expression shifts with our scDoRI model, we successfully identified new regulatory networks governing these states. We identified specific transcription factors that are predicted to drive the transition from healthy to disease-associated oligodendroglial states in AD CONCLUSION: Our study pinpoints specific oligodendrocyte and OPC subtypes as vulnerable nodes in AD. By leveraging deep learning to bridge the gap between descriptive transcriptomics and regulatory biology, we provide new mechanistic insights and potential therapeutic targets aimed at restoring glial homeostasis in AD.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chagas, Paulo",
+        "Kazu, Rodrigo Siqueira",
+        "Mota, Bruno",
+        "Lourenco, Mychael V"
+      ],
+      "short_names": [
+        "Chagas P",
+        "Kazu RS",
+        "Mota B",
+        "Lourenco MV"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Institute of Medical Biochemistry Leopoldo Meis, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil.",
+        "Sheffield Institute for Translational Neuroscience, The University of Sheffield, Sheffield, United Kingdom.",
+        "Institute of Physics, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil.",
+        "Institute of Medical Biochemistry, Federal University of Rio de Janeiro: Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chagas, Paulo",
+        "short_name": "Chagas P",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Medical Biochemistry Leopoldo Meis, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Kazu, Rodrigo Siqueira",
+        "short_name": "Kazu RS",
+        "identifiers": [],
+        "affiliations": [
+          "Sheffield Institute for Translational Neuroscience, The University of Sheffield, Sheffield, United Kingdom."
+        ]
+      },
+      {
+        "full_name": "Mota, Bruno",
+        "short_name": "Mota B",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Physics, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil."
+        ]
+      },
+      {
+        "full_name": "Lourenco, Mychael V",
+        "short_name": "Lourenco MV",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Medical Biochemistry, Federal University of Rio de Janeiro: Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Alzheimer's & dementia : the journal of the Alzheimer's Association"
+    ],
+    "journal_abbrev": [
+      "Alzheimers Dement"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43136377",
+      "42475469",
+      "43136685",
+      "43136295",
+      "42699651",
+      "43137328",
+      "40740481",
+      "43136409",
+      "43113943",
+      "41390089",
+      "40653482",
+      "43137097",
+      "43137123",
+      "43137541",
+      "39830273",
+      "43088268",
+      "43137294",
+      "41677026",
+      "43136392",
+      "41962595",
+      "43136308",
+      "42891116",
+      "38699303",
+      "43136498",
+      "43136326",
+      "43136867",
+      "43136885",
+      "43136704",
+      "27799057",
+      "40670382",
+      "39507054",
+      "39868232",
+      "38913039",
+      "43137492",
+      "41716413",
+      "41720010",
+      "43137091",
+      "41993387",
+      "38453894",
+      "39543008",
+      "42135783",
+      "43136446",
+      "39606364",
+      "42140356",
+      "35980567",
+      "41035073",
+      "43136414",
+      "43136788",
+      "43136402",
+      "41591671",
+      "38559218",
+      "43137385",
+      "39737748",
+      "43136809",
+      "43136913",
+      "43136915",
+      "39650656",
+      "39841296",
+      "42324031",
+      "43136886",
+      "42969854",
+      "41863516",
+      "43137176",
+      "42779635",
+      "43137260",
+      "37340466",
+      "41699549",
+      "43137108",
+      "43136332",
+      "41473305",
+      "40470298",
+      "35236372",
+      "43137131",
+      "43137457",
+      "40336141",
+      "43136309",
+      "42395345",
+      "43136518",
+      "42233387",
+      "36254161",
+      "43137168",
+      "41601671",
+      "41879435",
+      "40166228",
+      "43136496",
+      "32029221",
+      "43136661",
+      "42210302",
+      "43136485",
+      "41733741",
+      "41113932",
+      "43137360",
+      "37712202",
+      "42224827",
+      "43137004",
+      "35849618",
+      "40297423",
+      "43137598",
+      "43137126",
+      "41279545"
+    ],
+    "review": [
+      "43136377",
+      "42324031"
+    ],
+    "pmc": [
+      "13836251"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

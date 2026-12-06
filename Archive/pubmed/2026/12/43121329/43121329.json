@@ -1,0 +1,264 @@
+{
+  "identity": {
+    "pmid": "43121329",
+    "doi": "10.3389/fimmu.2026.1973156",
+    "title": "Integrative transcriptomic, genetic, single-cell, and experimental analyses prioritize HILPDA in preeclampsia."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Preeclampsia (PE) is a major cause of maternal and perinatal morbidity and mortality. Its molecular drivers remain incompletely understood, which limits the development of targeted therapies. This study aimed to prioritize PE-associated candidate genes and characterize their cell type-specific relevance in the placenta. METHODS: Eight placental transcriptomic datasets were integrated for differential expression analysis and weighted gene co-expression network analysis. Three gradient-boosting algorithms were used to construct PE prediction models. Five additional machine-learning methods were applied for biomarker selection. Mendelian randomization was performed using two independent PE genome-wide association studies. Single-cell RNA sequencing was used to examine cell type-specific expression, transcription factor activity, intercellular communication, trophoblast co-expression networks, virtual gene perturbation, and trophoblast subtypes. The function of the prioritized gene was evaluated in lipopolysaccharide-treated HTR-8/SVneo cells. Connectivity Map screening, molecular docking, and molecular dynamics simulations were used to identify candidate compounds. RESULTS: Twenty-two differentially expressed and disease-associated genes were identified. The prediction models showed good performance in the mixed validation dataset, with area under the curve values of 0.841, 0.789, and 0.825 for XGBoost, LightGBM, and GBM, respectively. HILPDA was selected by all five feature-selection methods. Mendelian randomization provided genetic evidence supporting an association between HILPDA expression and PE. Single-cell analysis showed that HILPDA was predominantly expressed in trophoblasts. HILPDA expression was associated with altered trophoblast communication, inflammatory signaling, mitochondrial and translational programs, cell adhesion, and subtype-specific regulatory networks. In LPS-stimulated HTR-8/SVneo cells, HILPDA knockdown partially restored cell migration and VEGF and PlGF expression and reduced inflammatory cytokine expression, NF-kappaB activation, and apoptosis-related changes. Four compounds, NVP-BEZ235, vanoxerine, NVP-TAE226, and cycloserine, showed favorable predicted interactions with HILPDA. CONCLUSIONS: HILPDA was identified as a PE-associated candidate by transcriptomic, machine-learning, and genetic analyses and was mainly expressed in trophoblasts at the single-cell level. In LPS-stimulated HTR-8/SVneo cells, HILPDA knockdown attenuated inflammatory and pro-apoptotic responses and partially restored cell migration and angiogenic-factor expression. These findings support further investigation of HILPDA in PE-related trophoblast dysfunction, although its underlying mechanisms and therapeutic relevance require additional validation.",
+    "keywords": [
+      "HILPDA",
+      "machine learning",
+      "mendelian randomization",
+      "preeclampsia",
+      "single-cell transcriptomics",
+      "trophoblast"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "Female",
+      "*Pre-Eclampsia/genetics/metabolism",
+      "Pregnancy",
+      "*Transcriptome",
+      "Trophoblasts/metabolism",
+      "Single-Cell Analysis",
+      "Genome-Wide Association Study",
+      "Gene Expression Profiling",
+      "Single-Cell Gene Expression Analysis",
+      "Placenta/metabolism",
+      "Gene Regulatory Networks"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Guan, Zongyu",
+        "Zhang, Boyu",
+        "Xu, Lin",
+        "Ge, Jia",
+        "Xu, Yunzhao",
+        "Sang, Mengmeng"
+      ],
+      "short_names": [
+        "Guan Z",
+        "Zhang B",
+        "Xu L",
+        "Ge J",
+        "Xu Y",
+        "Sang M"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Obstetrics and Gynecology, Affiliated Hospital of Nantong University, Medicine School of Nantong University, Nantong, China.",
+        "Thoracic Surgery Laboratory, Xuzhou Medical University, Xuzhou, China.",
+        "Department of Thoracic Surgery, Affiliated Hospital of Xuzhou Medical University, Xuzhou, China.",
+        "Department of Immunology, School of Medicine, Nantong University, Nantong, China.",
+        "Department of Immunology, School of Medicine, Nantong University, Nantong, China.",
+        "Department of Obstetrics and Gynecology, Affiliated Hospital of Nantong University, Medicine School of Nantong University, Nantong, China.",
+        "Department of Immunology, School of Medicine, Nantong University, Nantong, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Guan, Zongyu",
+        "short_name": "Guan Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Obstetrics and Gynecology, Affiliated Hospital of Nantong University, Medicine School of Nantong University, Nantong, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Boyu",
+        "short_name": "Zhang B",
+        "identifiers": [],
+        "affiliations": [
+          "Thoracic Surgery Laboratory, Xuzhou Medical University, Xuzhou, China.",
+          "Department of Thoracic Surgery, Affiliated Hospital of Xuzhou Medical University, Xuzhou, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Lin",
+        "short_name": "Xu L",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Immunology, School of Medicine, Nantong University, Nantong, China."
+        ]
+      },
+      {
+        "full_name": "Ge, Jia",
+        "short_name": "Ge J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Immunology, School of Medicine, Nantong University, Nantong, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Yunzhao",
+        "short_name": "Xu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Obstetrics and Gynecology, Affiliated Hospital of Nantong University, Medicine School of Nantong University, Nantong, China."
+        ]
+      },
+      {
+        "full_name": "Sang, Mengmeng",
+        "short_name": "Sang M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Immunology, School of Medicine, Nantong University, Nantong, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in immunology"
+    ],
+    "journal_abbrev": [
+      "Front Immunol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 05:33",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43121329",
+      "40861438",
+      "41407310",
+      "42210128",
+      "42473750",
+      "42265520",
+      "42858236",
+      "42564306",
+      "42289736",
+      "39707003",
+      "28904069",
+      "41444673",
+      "41044520",
+      "42526532",
+      "42675787",
+      "40629475",
+      "42775259",
+      "41403942",
+      "31467616",
+      "40552285",
+      "42024670",
+      "40374866",
+      "42510881",
+      "37364631",
+      "42615468",
+      "42846532",
+      "42861844",
+      "37357602",
+      "43122566",
+      "42435052",
+      "41664057",
+      "40517485",
+      "42929463",
+      "30891826",
+      "42827902",
+      "43089423",
+      "40319799",
+      "42735428",
+      "43129204",
+      "41953137",
+      "41325315",
+      "41422655",
+      "42608581",
+      "35784173",
+      "40016711",
+      "42840999",
+      "29303055",
+      "34493304",
+      "41645566",
+      "38593930",
+      "35289305",
+      "36882022",
+      "42233387",
+      "41858783",
+      "42292364",
+      "29145147",
+      "41226568",
+      "42623724",
+      "42343381",
+      "42642681",
+      "40151199",
+      "38716674",
+      "42903126",
+      "41320654",
+      "40048749",
+      "41582793",
+      "41826889",
+      "42981373",
+      "37001424",
+      "42295051",
+      "42488003",
+      "43043088",
+      "40967465",
+      "39379467",
+      "42123445",
+      "36327673",
+      "38519450",
+      "42074335",
+      "37525915",
+      "42995588",
+      "31627090",
+      "39602835",
+      "40253080",
+      "41388523",
+      "41819222",
+      "33516697",
+      "42088521",
+      "42905941",
+      "42178008",
+      "42836580",
+      "38678187",
+      "43076296",
+      "42997265",
+      "42059276",
+      "35018584",
+      "42442143",
+      "42694321",
+      "32866518",
+      "43115410",
+      "31174622"
+    ],
+    "review": [
+      "43121329",
+      "38519450"
+    ],
+    "pmc": [
+      "13820011"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43121329/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fimmu.2026.1973156",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

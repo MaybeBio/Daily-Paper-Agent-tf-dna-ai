@@ -1,0 +1,443 @@
+{
+  "identity": {
+    "pmid": "43127049",
+    "doi": "10.1038/s41586-026-11356-z",
+    "title": "Expanding the lexicon of composite elements in the gene regulatory code."
+  },
+  "content": {
+    "abstract": "Cis-regulatory sequences in metazoan genomes contain elaborate combinations of transcription factor (TF) motifs, and DNA binding by sequence-specific TFs initiates the decoding of regulatory information to enable control of gene expression(1-5). Simple TF motifs have been extensively catalogued(3,6), yet promoters and enhancers contain context-dependent motif combinations whose regulatory syntax remains challenging to decipher(2,5). Stereospecific arrangements of simple motifs constitute composite elements (CEs) that enhance DNA-protein interaction specificity and enable combinatorial regulatory logic(7-12), but their prevalence and functional diversity remain underexplored(12,13). Here, by integrating genome-scale computational discovery (CEseek) with customized massively parallel reporter assays(14), we show that CEs comprise an extensive, cell-type-specific higher-order lexicon of the gene regulatory code, including activating, repressing and configuration-dependent elements corroborated by coincident and/or cooperative TF binding in vivo and in vitro. A deep learning model, genome regulatory analysis of simple and composite transcriptional elements (GRACE), trained on massively parallel reporter assay data at single-nucleotide resolution, learns the CE lexicon and predicts activities of variants and alternative stereospecific CE configurations that were not included in the experimental design. Comparative analysis with other sequence-to-function models trained on orthogonal modalities(15,16) demonstrates convergence within the CE lexicon while resolving how individual motifs contribute to transcription versus chromatin accessibility. The expanded lexicon enables CE-aware predictions and mechanistic interpretation of disease-associated non-coding variants, moving regulatory annotation beyond isolated motifs towards a higher-order grammar of gene regulation.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Fan, Jingyu",
+        "Chaudhri, Virendra K",
+        "Bisht, Deepa",
+        "Pease, Nicholas A",
+        "Keshari, Swapnil",
+        "Gerges, Peter",
+        "Hall, David Reed",
+        "Yi, Vivian Fang",
+        "Kales, Susan",
+        "Ho, Ching-Huang",
+        "Das, Jishnu",
+        "Ray, John P",
+        "Tewhey, Ryan",
+        "Meyer, Clifford A",
+        "Sahni, Nidhi",
+        "Singh, Harinder"
+      ],
+      "short_names": [
+        "Fan J",
+        "Chaudhri VK",
+        "Bisht D",
+        "Pease NA",
+        "Keshari S",
+        "Gerges P",
+        "Hall DR",
+        "Yi VF",
+        "Kales S",
+        "Ho CH",
+        "Das J",
+        "Ray JP",
+        "Tewhey R",
+        "Meyer CA",
+        "Sahni N",
+        "Singh H"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2440-2015",
+        "ORCID: 0000-0002-2049-1850",
+        "ORCID: 0000-0001-6451-9432",
+        "ORCID: 0000-0002-6570-9390",
+        "ORCID: 0009-0009-0248-3177",
+        "ORCID: 0000-0002-9903-7027",
+        "ORCID: 0000-0002-5747-064X",
+        "ORCID: 0000-0001-7294-4260",
+        "ORCID: 0000-0002-4607-8001",
+        "ORCID: 0000-0002-8321-2839",
+        "ORCID: 0000-0002-9155-5882",
+        "ORCID: 0000-0002-6330-8526"
+      ],
+      "affiliations": [
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Eli Lilly and Company, Boston, MA, USA.",
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Epigenetics and Molecular Carcinogenesis, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA.",
+        "Department of Genitourinary Medical Oncology, Division of Cancer Medicine, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA.",
+        "Department of Bioinformatics and Computational Biology, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA.",
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "The Jackson Laboratory, Bar Harbor, ME, USA.",
+        "Center for Systems Immunology, Benaroya Research Institute, Seattle, WA, USA.",
+        "Department of Immunology, University of Washington, Seattle, WA, USA.",
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+        "Center for Systems Immunology, Benaroya Research Institute, Seattle, WA, USA.",
+        "Department of Immunology, University of Washington, Seattle, WA, USA.",
+        "The Jackson Laboratory, Bar Harbor, ME, USA.",
+        "Department of Data Sciences, Dana-Farber Cancer Institute, Boston, MA, USA. cliff_meyer@ds.dfci.harvard.edu.",
+        "Harvard T. H. Chan School of Public Health, Boston, MA, USA. cliff_meyer@ds.dfci.harvard.edu.",
+        "Department of Epigenetics and Molecular Carcinogenesis, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA. nidhi.sahni.2025@gmail.com.",
+        "Department of Bioinformatics and Computational Biology, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA. nidhi.sahni.2025@gmail.com.",
+        "Department of Neurosurgery, Baylor Research Institute and Baylor College of Medicine, Temple, TX, USA. nidhi.sahni.2025@gmail.com.",
+        "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA. harinder@pitt.edu.",
+        "Department of Data Sciences, Dana-Farber Cancer Institute, Boston, MA, USA. harinder@pitt.edu.",
+        "Harvard T. H. Chan School of Public Health, Boston, MA, USA. harinder@pitt.edu."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Fan, Jingyu",
+        "short_name": "Fan J",
+        "identifiers": [
+          "0000-0003-2440-2015"
+        ],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Eli Lilly and Company, Boston, MA, USA."
+        ]
+      },
+      {
+        "full_name": "Chaudhri, Virendra K",
+        "short_name": "Chaudhri VK",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Bisht, Deepa",
+        "short_name": "Bisht D",
+        "identifiers": [
+          "0000-0002-2049-1850"
+        ],
+        "affiliations": [
+          "Department of Epigenetics and Molecular Carcinogenesis, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA.",
+          "Department of Genitourinary Medical Oncology, Division of Cancer Medicine, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA.",
+          "Department of Bioinformatics and Computational Biology, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA."
+        ]
+      },
+      {
+        "full_name": "Pease, Nicholas A",
+        "short_name": "Pease NA",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Keshari, Swapnil",
+        "short_name": "Keshari S",
+        "identifiers": [
+          "0000-0001-6451-9432"
+        ],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Gerges, Peter",
+        "short_name": "Gerges P",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Hall, David Reed",
+        "short_name": "Hall DR",
+        "identifiers": [
+          "0000-0002-6570-9390"
+        ],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Yi, Vivian Fang",
+        "short_name": "Yi VF",
+        "identifiers": [
+          "0009-0009-0248-3177"
+        ],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Kales, Susan",
+        "short_name": "Kales S",
+        "identifiers": [
+          "0000-0002-9903-7027"
+        ],
+        "affiliations": [
+          "The Jackson Laboratory, Bar Harbor, ME, USA."
+        ]
+      },
+      {
+        "full_name": "Ho, Ching-Huang",
+        "short_name": "Ho CH",
+        "identifiers": [],
+        "affiliations": [
+          "Center for Systems Immunology, Benaroya Research Institute, Seattle, WA, USA.",
+          "Department of Immunology, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Das, Jishnu",
+        "short_name": "Das J",
+        "identifiers": [
+          "0000-0002-5747-064X"
+        ],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Immunology, University of Pittsburgh, Pittsburgh, PA, USA.",
+          "Department of Computational and Systems Biology, University of Pittsburgh, Pittsburgh, PA, USA."
+        ]
+      },
+      {
+        "full_name": "Ray, John P",
+        "short_name": "Ray JP",
+        "identifiers": [
+          "0000-0001-7294-4260"
+        ],
+        "affiliations": [
+          "Center for Systems Immunology, Benaroya Research Institute, Seattle, WA, USA.",
+          "Department of Immunology, University of Washington, Seattle, WA, USA."
+        ]
+      },
+      {
+        "full_name": "Tewhey, Ryan",
+        "short_name": "Tewhey R",
+        "identifiers": [
+          "0000-0002-4607-8001"
+        ],
+        "affiliations": [
+          "The Jackson Laboratory, Bar Harbor, ME, USA."
+        ]
+      },
+      {
+        "full_name": "Meyer, Clifford A",
+        "short_name": "Meyer CA",
+        "identifiers": [
+          "0000-0002-8321-2839"
+        ],
+        "affiliations": [
+          "Department of Data Sciences, Dana-Farber Cancer Institute, Boston, MA, USA. cliff_meyer@ds.dfci.harvard.edu.",
+          "Harvard T. H. Chan School of Public Health, Boston, MA, USA. cliff_meyer@ds.dfci.harvard.edu."
+        ]
+      },
+      {
+        "full_name": "Sahni, Nidhi",
+        "short_name": "Sahni N",
+        "identifiers": [
+          "0000-0002-9155-5882"
+        ],
+        "affiliations": [
+          "Department of Epigenetics and Molecular Carcinogenesis, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA. nidhi.sahni.2025@gmail.com.",
+          "Department of Bioinformatics and Computational Biology, The University of Texas, MD Anderson Cancer Center, Houston, TX, USA. nidhi.sahni.2025@gmail.com.",
+          "Department of Neurosurgery, Baylor Research Institute and Baylor College of Medicine, Temple, TX, USA. nidhi.sahni.2025@gmail.com."
+        ]
+      },
+      {
+        "full_name": "Singh, Harinder",
+        "short_name": "Singh H",
+        "identifiers": [
+          "0000-0002-6330-8526"
+        ],
+        "affiliations": [
+          "Center for Systems Immunology, University of Pittsburgh, Pittsburgh, PA, USA. harinder@pitt.edu.",
+          "Department of Data Sciences, Dana-Farber Cancer Institute, Boston, MA, USA. harinder@pitt.edu.",
+          "Harvard T. H. Chan School of Public Health, Boston, MA, USA. harinder@pitt.edu."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature"
+    ],
+    "journal_abbrev": [
+      "Nature"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/03 05:36",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43127049",
+      "40791531",
+      "34486522",
+      "41951735",
+      "36742369",
+      "32043966",
+      "34650237",
+      "39829783",
+      "31053165",
+      "39020164",
+      "38853896",
+      "29363433",
+      "28204611",
+      "35435921",
+      "40060626",
+      "23512712",
+      "42990375",
+      "37805453",
+      "38940155",
+      "31206543",
+      "37214836",
+      "28137873",
+      "36043696",
+      "22534400",
+      "35190730",
+      "42140663",
+      "30423062",
+      "30709337",
+      "35082832",
+      "40205063",
+      "24218641",
+      "41381741",
+      "38538340",
+      "42234579",
+      "19956545",
+      "40672290",
+      "41639451",
+      "32054475",
+      "37889080",
+      "22456606",
+      "39975126",
+      "39814889",
+      "26377945",
+      "42114111",
+      "22189060",
+      "40881170",
+      "19958507",
+      "41768065",
+      "25442502",
+      "42026468",
+      "27567672",
+      "42449439",
+      "41920894",
+      "35858748",
+      "30524473",
+      "35045977",
+      "17953763",
+      "16643658",
+      "23272209",
+      "29074739",
+      "32973041",
+      "25791631",
+      "22955984",
+      "39367524",
+      "35551305",
+      "37595278",
+      "31362726",
+      "24603674",
+      "18257930",
+      "23184988",
+      "41285795",
+      "20019798",
+      "41096905",
+      "24244184",
+      "42475469",
+      "39644900",
+      "32819422",
+      "22955983",
+      "41022589",
+      "39695228",
+      "40667078",
+      "41617689",
+      "12115037",
+      "42641603",
+      "29807547",
+      "18005433",
+      "26550823",
+      "41952336",
+      "30598689",
+      "40131776",
+      "28957321",
+      "42708417",
+      "36945371",
+      "39413205",
+      "24477691",
+      "41738738",
+      "42236716",
+      "29579165",
+      "23209563",
+      "26180553"
+    ],
+    "review": [
+      "43127049",
+      "38538340",
+      "40881170",
+      "41768065",
+      "16643658",
+      "42708417"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41586-026-11356-z",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

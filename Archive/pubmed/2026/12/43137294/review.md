@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented within the supplied abstract text
+- **Shared manuscript claim summary** The authors propose a multi-stage pipeline to identify cell-type- and disease-state-specific regulatory region-gene pairs in Alzheimer's disease (AD) using single-nucleus ATAC-seq and RNA-seq data from ROSMAP samples, associate these pairs with clinical outcomes, map non-coding variants to prioritized regions, predict allele-specific regulatory effects using deep learning models, and validate top variants via prime editing in APP-mutant hNPC-derived 3D cultures. Preliminary results for the CASP7 gene are reported.
+- **Visible evidence base** Abstract text only. No figures, tables, or supplementary materials were provided.
+- **Missing materials affecting confidence** Full methods, detailed results, statistical outputs, dataset descriptions, model specifications, validation data, and any figures or tables. The abstract reports preliminary findings without quantitative detail.
+
+## Reviewer
+- **Overall assessment** The abstract describes a well-structured and ambitious pipeline that addresses a significant gap in AD genomics, namely the functional interpretation of non-coding risk variants. The preliminary CASP7 results are intriguing but presented with insufficient quantitative detail to evaluate their robustness. The proposed validation strategy using prime editing in 3D cultures is a notable strength. However, the current evidence base is too limited to assess whether the pipeline performs as claimed, and several methodological details are missing.
+- **Who would be interested in the results, and why** Researchers in AD genetics, regulatory genomics, and functional genomics would find this work relevant. Those studying non-coding variant interpretation, cell-type-specific gene regulation, and the application of deep learning to chromatin data would also be interested. The proposed validation approach may appeal to groups working on CRISPR-based editing in disease-relevant models.
+- **Major strengths** The abstract addresses a well-recognized limitation in AD GWAS interpretation. The integration of multiple data types and methods, from single-cell epigenomics to deep learning prediction to functional validation, is comprehensive. The focus on cell-type- and disease-state-specific regulatory effects is appropriate given the biology of AD. The preliminary CASP7 finding, with regulatory regions enriched in astrocytes and TF binding disruption in AD-implicated families, is biologically plausible and potentially meaningful.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract claims that "6 significantly altered chromatin accessibility and all 22 disrupted TF binding" for CASP7 variants.
+  - **Evidence pointer** Results section, location not provided
+  - **Concern** The abstract reports these findings without any quantitative metrics, such as effect sizes, p-values, or confidence intervals. It is unclear what statistical threshold defined "significantly altered" and how TF binding disruption was measured or predicted.
+  - **Why it matters** Without quantitative support, the reader cannot assess the reliability or biological relevance of these preliminary results. The claim as stated is not verifiable from the provided material.
+  - **Resolution test** Provide effect sizes, statistical significance values, and a clear description of the analysis used to determine significance for chromatin accessibility and TF binding disruption.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** The methods describe a pipeline using single-nucleus ATAC-seq and RNA-seq from ROSMAP, multivariate regression for clinical associations, Basenji for variant effect prediction, and prime editing for validation.
+  - **Evidence pointer** Methods section, location not provided
+  - **Concern** The abstract does not specify the number of samples, cell types analyzed, quality control measures, or how regulatory region-gene pairs were defined. The multivariate regression model is not described in terms of covariates or multiple testing correction. The deep learning model application is mentioned but not detailed.
+  - **Why it matters** These details are essential to evaluate the validity and generalizability of the pipeline. Without them, the methods cannot be reproduced or assessed for potential biases.
+  - **Resolution test** Include sample sizes, cell type annotations, definition of regulatory region-gene pairs, regression model specifications, and model training or application parameters.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scope of conclusions
+  - **Claim pointer** The conclusion states that "These results will provide key insights into the role non-coding regulatory elements play in AD progression."
+  - **Evidence pointer** Conclusion section, location not provided
+  - **Concern** The conclusion is forward-looking and based on preliminary data from a single gene. The abstract does not demonstrate that the full pipeline has been executed or that insights into AD progression have been generated.
+  - **Why it matters** The claim overstates what has been achieved based on the evidence presented. The reader may misinterpret preliminary findings as established results.
+  - **Resolution test** Reframe the conclusion to reflect the preliminary nature of the findings and clearly distinguish planned work from completed work.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Background section
+  - **Evidence pointer** Background, location not provided
+  - **Issue** The phrase "GWAS alone are underpowered to detect rare or context-specific regulatory effects" is somewhat imprecise, as GWAS power depends on sample size and effect size, not solely on variant frequency.
+  - **Required correction** Rephrase to clarify that GWAS are typically underpowered for rare variants and that context-specific effects are difficult to detect without functional data.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** Methods section
+  - **Evidence pointer** Methods, location not provided
+  - **Issue** The term "sequence-to-chromatin deep learning models such as Basenji" is used without specifying whether Basenji was actually applied or only proposed.
+  - **Required correction** Clarify whether Basenji was used in the preliminary analysis or is planned for future work.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Results section
+  - **Evidence pointer** Results, location not provided
+  - **Issue** The abstract does not report whether the 12 regulatory regions for CASP7 were associated with clinical outcomes, which is a stated step in the pipeline.
+  - **Required correction** State whether clinical association analysis was performed for CASP7 and, if so, report the outcome.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking. The lack of quantitative results and methodological detail prevents assessment of the pipeline's validity. The preliminary CASP7 findings cannot be evaluated without statistical support.
+- **Assessment against Nature-style criteria** Originality: The integration of single-cell multiomics, deep learning prediction, and prime editing validation is a novel combination, though individual components are established. Scientific importance: The question of non-coding variant function in AD is of high importance. Interdisciplinary readership: The work bridges genomics, computational biology, and neurobiology, which could appeal to a broad audience. Technical soundness: Cannot be assessed from the abstract due to missing methodological detail and quantitative results. Readability for nonspecialists: The abstract is generally clear but uses specialized terminology without sufficient context for a general audience.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a promising pipeline and preliminary findings, but the lack of quantitative results and methodological transparency prevents a supportive recommendation. The authors should provide detailed results and methods before the case can be evaluated.
+
+## Risk / unsupported claims
+- The claim that "6 significantly altered chromatin accessibility and all 22 disrupted TF binding" is unsupported without quantitative metrics.
+- The conclusion that results "will provide key insights into the role non-coding regulatory elements play in AD progression" is not supported by the evidence presented, as it is forward-looking.
+- The statement that the pipeline has been "executed" for CASP7 is only partially supported, as clinical association and validation steps are not reported.
+- The relevance of the CASP7 findings to AD progression is asserted but not demonstrated.

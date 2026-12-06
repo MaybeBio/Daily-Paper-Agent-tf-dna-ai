@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43136377",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+  "authors": "Chagas, Paulo; Kazu, Rodrigo Siqueira; Mota, Bruno; Lourenco, Mychael V",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "published_date": "2026-12-04",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 4,
+  "one_liner_zh": "该文用深度学习推断细胞类型特异性基因调控网络，识别阿尔茨海默病中少突胶质细胞状态转变的转录因子驱动因子，但核心是细胞状态与GRN推断，非TF-DNA结合位点或互作机制建模，仅间接涉及转录因子调控。",
+  "abstract": "BACKGROUND: Alzheimer's disease (AD) pathology is complex and multifaceted, involving not just neuronal loss but significant contributions from non-neuronal cells. Glial cells, particularly oligodendrocytes (Oli) and oligodendrocyte precursor cells (OPC), have recently emerged as key players in neurodegeneration, yet the precise molecular mechanisms driving their dysfunction remain elusive. While single-cell transcriptomics has provided a census of cell states, integrating these changes with cellular abundance and gene regulatory networks (GRNs) to identify causal drivers is a major challenge. We developed a comprehensive computational framework to map the cellular and molecular landscape in AD, identifying cellular burden to mechanistic drivers. METHODS: Using snRNA-seq and ATAC-seq data from a large-scale ROSMAP cohort encompassing diverse stages of AD pathology across multiple brain regions, our analytical pipeline consisted of: (1) differential abundance analysis with Milo to identify neighborhoods of cells showing significant depletion or enrichment in AD without relying on rigid clustering. (2) differential expression: pseudo-bulk analysis to characterize transcriptional signatures associated with perturbed cellular states. (3) deep learning inference: with scDoRI, a novel deep learning-based model designed to infer cell-type-specific GRNs and prioritize transcription factors acting as upstream drivers of the observed states. RESULTS: Milo analysis revealed that oligodendrocytes and OPCs exhibit the highest cellular burden among all cell types, with specific cell subtypes acting as indicators of disease progression. These populations displayed distinct transcriptional profiles, characterized by the dysregulation of key homeostatic and metabolic genes. By integrating these abundance and expression shifts with our scDoRI model, we successfully identified new regulatory networks governing these states. We identified specific transcription factors that are predicted to drive the transition from healthy to disease-associated oligodendroglial states in AD CONCLUSION: Our study pinpoints specific oligodendrocyte and OPC subtypes as vulnerable nodes in AD. By leveraging deep learning to bridge the gap between descriptive transcriptomics and regulatory biology, we provide new mechanistic insights and potential therapeutic targets aimed at restoring glial homeostasis in AD.",
+  "abstract_zh": "背景：阿尔茨海默病（Alzheimer's disease, AD）的病理机制复杂且多面，不仅涉及神经元损失，还包括非神经元细胞的显著贡献。胶质细胞，尤其是少突胶质细胞（oligodendrocytes, Oli）和少突胶质前体细胞（oligodendrocyte precursor cells, OPC），近期被发现在神经退行性变中扮演关键角色，但驱动其功能障碍的精确分子机制仍不明确。尽管单细胞转录组学已提供了细胞状态的普查，但将这些变化与细胞丰度和基因调控网络（gene regulatory networks, GRNs）整合以识别因果驱动因素仍是一项重大挑战。我们开发了一个全面的计算框架，以绘制AD中的细胞和分子景观，从细胞负担到机制驱动因素进行识别。方法：利用来自大规模ROSMAP队列的snRNA-seq和ATAC-seq数据，涵盖多个脑区AD病理的不同阶段，我们的分析流程包括：（1）使用Milo进行差异丰度分析，识别在AD中显示显著耗竭或富集的细胞邻域，而不依赖刚性聚类。（2）差异表达：通过伪批量分析表征与扰动细胞状态相关的转录特征。（3）深度学习推断：使用scDoRI，一种新型基于深度学习的模型，用于推断细胞类型特异性GRNs，并优先排序作为观察状态上游驱动因素的转录因子。结果：Milo分析显示，在所有细胞类型中，少突胶质细胞和OPCs表现出最高的细胞负担，特定细胞亚型作为疾病进展的指标。这些群体显示出独特的转录谱，以关键稳态和代谢基因的失调为特征。通过将这些丰度和表达变化与我们的scDoRI模型整合，我们成功识别了调控这些状态的新调控网络。我们确定了特定转录因子，预测其驱动AD中从健康到疾病相关少突胶质状态的转变。结论：我们的研究将特定少突胶质细胞和OPC亚型定位为AD中的脆弱节点。通过利用深度学习弥合描述性转录组学与调控生物学之间的差距，我们提供了新的机制见解和潜在治疗靶点，旨在恢复AD中的胶质稳态。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43136377/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43136377/",
+  "paper_page_path": "papers/pubmed/43136377/index.html"
+}

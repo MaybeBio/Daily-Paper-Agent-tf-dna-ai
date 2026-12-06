@@ -1,0 +1,372 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.29.769972",
+  "title": "CreatiPhage-1.5: An improved DNA language model for bacteriophages",
+  "doi": "10.64898/2026.11.29.769972",
+  "abstract": "We present CreatiPhage-1.5, a 140.27M-parameter autoregressive DNA language model for bacteriophages pretrained on 787,316 viral records spanning 33.06 billion bases. Combining reduced and delayed feed-forward weight decay, a narrower final feed-forward layer and an auxiliary three-base readout eliminated near-zero optimizer momentum in the feed-forward layers and lowered validation loss at matched training steps on the same corpus. On 7,500 held-out genomes, CreatiPhage-1.5 reduced test perplexity to 2.9753, compared with 3.3550 for CreatiPhage-1 and 3.5491 for megaDNA. Frozen representations from CreatiPhage-1.5 achieved the highest five-fold Spearman correlations on infA mutational fitness and four bacterial translation-efficiency assays, whereas CreatiPhage-1 scored highest on phage λ gene essentiality. Across 1,024 sequences generated per model under a shared sampling protocol, CreatiPhage-1.5 raised median marker-protein structure confidence (ESMFold pLDDT) from 26.05 to 36.06; CheckV assigned 65 generated sequences to its high-quality tier and 220 to medium-quality, with 558 undetermined. Seventy-three CreatiPhage-1.5 sequences recovered a co-directional terminase–portal–major head packaging module, compared with one from CreatiPhage-1, and the highest-confidence generated capsid marker (mean pLDDT 92.21) shared a structural core with the experimentally resolved HK97 gp5 capsid protein.",
+  "authors": [
+    "Hao Ding",
+    "Nannan Wu",
+    "Tianyi Qiu"
+  ],
+  "published_date": "2026-12-01",
+  "updated_date": "2026-12-01T15:50:16Z",
+  "journal": "bioRxiv",
+  "category": "Bioinformatics",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769972",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769972.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Bioinformatics",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T17:03:17Z",
+        "timestamp": 1796403797718,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "group-title": "Bioinformatics",
+      "reference-count": 27,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2026-12-01T00:00:00Z",
+            "timestamp": 1796083200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "award": [
+            "26XF3200200, 26XF3200600"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "26XF3200200, 26XF3200600"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/03kt66j61",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                <jats:p>\n                  We present CreatiPhage-1.5, a 140.27M-parameter autoregressive DNA language model for bacteriophages pretrained on 787,316 viral records spanning 33.06 billion bases. Combining reduced and delayed feed-forward weight decay, a narrower final feed-forward layer and an auxiliary three-base readout eliminated near-zero optimizer momentum in the feed-forward layers and lowered validation loss at matched training steps on the same corpus. On 7,500 held-out genomes, CreatiPhage-1.5 reduced test perplexity to 2.9753, compared with 3.3550 for CreatiPhage-1 and 3.5491 for megaDNA. Frozen representations from CreatiPhage-1.5 achieved the highest five-fold Spearman correlations on\n                  <jats:italic>infA</jats:italic>\n                  mutational fitness and four bacterial translation-efficiency assays, whereas CreatiPhage-1 scored highest on phage\n                  <jats:italic>λ</jats:italic>\n                  gene essentiality. Across 1,024 sequences generated per model under a shared sampling protocol, CreatiPhage-1.5 raised median marker-protein structure confidence (ESMFold pLDDT) from 26.05 to 36.06; CheckV assigned 65 generated sequences to its high-quality tier and 220 to medium-quality, with 558 undetermined. Seventy-three CreatiPhage-1.5 sequences recovered a co-directional terminase–portal–major head packaging module, compared with one from CreatiPhage-1, and the highest-confidence generated capsid marker (mean pLDDT 92.21) shared a structural core with the experimentally resolved HK97 gp5 capsid protein.\n                </jats:p>",
+      "DOI": "10.64898/2026.11.29.769972",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2026-12-01T15:50:16Z",
+        "timestamp": 1796140216000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "CreatiPhage-1.5: An improved DNA language model for bacteriophages"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0001-1866-7183",
+          "authenticated-orcid": false,
+          "given": "Hao",
+          "family": "Ding",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "CreatiPhage Biotechnology Co., Ltd"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1244-0030",
+          "authenticated-orcid": false,
+          "given": "Nannan",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CreatiPhage Biotechnology Co., Ltd"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tianyi",
+          "family": "Qiu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Institute of Clinical Science, Zhongshan Hospital, Fudan University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "reference": [
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-53759-4"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.2",
+          "unstructured": "CreatiPhage Biotechnology Co., Ltd. CreatiPhage-145M [pretrained model]. Hugging Face, 2026. URL https://huggingface.co/dinghhhhhhhhhhhhhhh/CreatiPhage-145M."
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.64898/2026.11.07.765118"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1006/jmbi.1997.0997"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmb.2003.09.035"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gks1195"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41564-021-00928-6"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cell.2021.01.029"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkaf1283"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkad979"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.11",
+          "year": "2026",
+          "journal-title": "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.12",
+          "year": "2026",
+          "journal-title": "Attention Residuals"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.13",
+          "unstructured": "Jordan, K. Muon: An optimizer for hidden layers in neural networks, 2024. URL https://kellerjordan.github.io/posts/muon/."
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.14",
+          "year": "2020",
+          "journal-title": "GLU Variants Improve Transformer"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cels.2016.11.004"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkw1141"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-18630-2"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41564-019-0631-2"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pbio.3002416"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-023-01953-y"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41587-020-00774-7"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/bioinformatics/btac776"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nargab/lqab067"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gkaf1448"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.ade2574"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.26",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/nar/gki524"
+        },
+        {
+          "key": "2026120408051477000_2026.11.29.769972v1.27",
+          "first-page": "19274",
+          "volume-title": "In Proceedings of the 40th International Conference on Machine Learning",
+          "volume": "202",
+          "year": "2023"
+        }
+      ],
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.11.29.769972",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ],
+        "date-time": "2026-12-04T16:05:26Z",
+        "timestamp": 1796400326000
+      },
+      "score": 84.66475,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.11.29.769972"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "references-count": 27,
+      "URL": "https://doi.org/10.64898/2026.11.29.769972",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            1
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

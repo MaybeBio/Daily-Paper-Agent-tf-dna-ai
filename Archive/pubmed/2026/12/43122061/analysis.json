@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43122061",
+  "title": "Predicting Proteomics Data From Transcriptomics Data With MintOmics.",
+  "authors": "Hegde, Akshata; Wang, Yanli; Boadu, Frimpong; Finnerty, Ryan M; Winuthayanon, Wipawee; Cheng, Jianlin",
+  "journal": "Bio-protocol",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 4,
+  "one_liner_zh": "该文用Transformer从转录组预测蛋白质组丰度，虽涉及转录因子特征解释，但核心是跨组学丰度预测而非蛋白质-DNA互作建模，方法可迁移性有限。",
+  "abstract": "Paired transcriptomic and proteomic profiling is a central approach in systems biology for understanding how gene-expression programs relate to protein abundance across biological conditions. In recent years, a variety of computational methods have been developed to analyze such data, including correlation-based analyses, regression models, partial least-squares approaches, and matrix-factorization techniques, while more recent deep-learning methods aim to capture nonlinear cross-omic relationships but typically require large numbers of paired samples. In these studies, the dimensionality of each assay may be large, yet the number of paired transcriptomic and proteomic observations (samples) is often small because every condition requires coordinated sample collection, sequencing, mass spectrometry, and downstream processing. This imbalance creates a challenging learning problem: a model must estimate cross-omic relationships from only a few paired samples. MintOmics addresses this limited-sample setting through masked transcriptome-to-proteome inference. The workflow pairs biological samples, filters and normalizes bulk RNA-seq and LC-MS/MS data, maps gene symbols to protein accessions, partitions biological units to prevent information leakage, and generates randomly masked computational views within each partition. A transformer is then trained to predict the abundance classes of proteins corresponding to randomly masked transcripts from the remaining unmasked transcriptomic context, followed by held-out inference, attention interpretation, and downstream enrichment analysis. Tested on the transcriptomics and proteomics data of the mouse oviduct, this approach enables the prediction of protein abundance states from transcriptomic profiles when paired multi-omics observations are limited. Its attention-based outputs provide an interpretable view of the transcriptomic features (e.g., key transcription factors) contributing to protein abundance predictions, thereby supporting downstream analyses of biological processes and regulatory mechanisms. Key features * Predict protein abundance from gene expression via an interpretable transformer model. * Use random transcript masking for data augmentation to enable effective training of the transformer model in small-sample settings. * Provide exact tensor construction, transformer architecture, training, inference, and attention-ranking steps. * Provide representative intermediate dimensions, model parameters, and result-interpretation guidance for reproducible use. * Enable the identification of key gene candidates that may modulate protein expression and biological processes.",
+  "abstract_zh": "配对转录组与蛋白质组分析是系统生物学中理解基因表达程序如何跨生物学条件影响蛋白质丰度的核心方法。近年来，已开发多种计算方法来分析此类数据，包括基于相关性的分析、回归模型、偏最小二乘方法和矩阵分解技术，而更新的深度学习方法旨在捕捉非线性跨组学关系，但通常需要大量配对样本。在这些研究中，每种测定的维度可能很大，但配对转录组和蛋白质组观测（样本）的数量往往较少，因为每个条件都需要协调的样本采集、测序、质谱和下游处理。这种不平衡构成了一个具有挑战性的学习问题：模型必须仅从少量配对样本中估计跨组学关系。MintOmics通过掩蔽转录组到蛋白质组推断来解决这种有限样本设置。该工作流程配对生物样本，过滤并标准化批量RNA-seq和LC-MS/MS数据，将基因符号映射到蛋白质登录号，划分生物单元以防止信息泄漏，并在每个分区内生成随机掩蔽的计算视图。然后训练一个transformer，从剩余未掩蔽的转录组上下文中预测与随机掩蔽转录本对应的蛋白质丰度类别，随后进行留出推断、注意力解释和下游富集分析。在小鼠输卵管转录组和蛋白质组数据上测试，该方法能够在配对多组学观测有限时，从转录组谱预测蛋白质丰度状态。其基于注意力的输出提供了对贡献于蛋白质丰度预测的转录组特征（如关键转录因子）的可解释视图，从而支持对生物过程和调控机制的下游分析。关键特性 * 通过可解释的transformer模型从基因表达预测蛋白质丰度。 * 使用随机转录本掩蔽进行数据增强，以在少量样本设置中有效训练transformer模型。 * 提供精确的张量构建、transformer架构、训练、推断和注意力排序步骤。 * 提供代表性的中间维度、模型参数和结果解释指南，以确保可重复使用。 * 能够识别可能调节蛋白质表达和生物过程的关键基因候选。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122061/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43122061/",
+  "paper_page_path": "papers/pubmed/43122061/index.html"
+}

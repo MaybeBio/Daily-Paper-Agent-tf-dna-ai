@@ -1,0 +1,78 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no methods, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors propose seqMAE, a DNA sequence-based deep learning method that integrates paired transcriptome and chromatin accessibility data from single-cell multi-omics to infer transcription factor (TF) binding activity per cell and per genomic region. They claim accurate reconstruction of TF binding, effective representation of cellular states across multiple datasets, and high predictive performance validated against bulk ChIP-seq data.
+- **Visible evidence base** Abstract text only; no quantitative results, dataset descriptions, or validation details are provided
+- **Missing materials affecting confidence** Full manuscript, methods section, all figures and tables, dataset identifiers, baseline comparisons, and statistical details
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially useful contribution to single-cell regulatory genomics by proposing a sequence-based autoencoder that integrates RNA and chromatin accessibility to infer TF binding landscapes. The conceptual framing is timely and the intended application is of broad interest. However, the abstract lacks quantitative evidence, methodological detail, and clear comparisons to existing approaches. As presented, the core claims of accuracy, generalizability, and biological validity cannot be assessed. The work may be of interest to computational biologists and experimentalists working on gene regulation, but the current evidence base is insufficient to establish the case.
+- **Who would be interested in the results, and why** Computational biologists developing deep learning methods for single-cell multi-omics; experimental researchers studying transcriptional regulation, cellular differentiation, and disease mechanisms who seek interpretable TF activity maps from existing scMultiomics data; method developers interested in sequence-based models for regulatory genomics.
+- **Major strengths** The problem is well motivated and addresses a real bottleneck in scMultiomics analysis, namely data sparsity and incomplete motif annotations. The proposed integration of DNA sequence with paired RNA and chromatin accessibility is conceptually novel and could offer advantages over purely motif-based or purely accessibility-based approaches. The use of bulk ChIP-seq for external validation is a sensible strategy to support biological relevance.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The authors claim that seqMAE achieves "accurate reconstruction" of TF binding per cell and per region.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** No quantitative metrics are reported for reconstruction accuracy, such as correlation coefficients, area under the ROC curve, or reconstruction loss values. The term "accurate" is used without definition or threshold.  
+  - **Why it matters** Without quantitative performance measures, the central technical claim of the method cannot be evaluated. The reader cannot determine whether the reconstruction is meaningfully better than trivial baselines or existing tools.  
+  - **Resolution test** Provide reconstruction accuracy metrics on held-out data, with comparisons to at least one baseline method, and report confidence intervals or significance tests.  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Scientific importance  
+  - **Claim pointer** The authors claim that inferred TF activities "effectively represent cellular states" across multiple scMultiomics datasets.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** No specific datasets, cell types, or downstream tasks are named. The claim of effectiveness is not supported by any clustering, trajectory, or classification results.  
+  - **Why it matters** The biological utility of the method depends on demonstrating that inferred TF activities capture meaningful cellular heterogeneity. Without concrete examples or quantitative comparisons, this claim is unverifiable.  
+  - **Resolution test** Show at least one dataset where TF activity embeddings separate known cell types or recapitulate known developmental trajectories, with quantitative comparison to existing TF activity inference methods.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The authors claim "high prediction performance" of the sequence model in identifying TF bindings validated with bulk ChIP-seq data.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** No performance metrics, number of TFs tested, genomic region definitions, or comparison to ChIP-seq peak callers or other sequence models are reported.  
+  - **Why it matters** The external validation is the strongest evidence for biological relevance, but without metrics and context, the claim of high performance is not interpretable.  
+  - **Resolution test** Report area under the precision-recall curve or similar metrics for TF binding prediction across a defined set of TFs and genomic regions, with comparison to at least one existing sequence-based predictor.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Interdisciplinary readership  
+  - **Claim pointer** The abstract states that the model "may contribute to regulatory analysis for broad biological systems."  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The generalizability claim is speculative and not supported by evidence of application beyond the datasets implied but not named.  
+  - **Why it matters** Broad claims of utility require demonstration across diverse biological contexts. Without such evidence, the statement is promotional rather than scientific.  
+  - **Resolution test** Either temper the claim to reflect demonstrated scope or provide examples from at least two distinct biological systems beyond the primary validation.
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Readability for nonspecialists  
+  - **Affected element** Abstract terminology  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The term "TF-predictive features" is introduced without explanation of what these features are or how they are derived.  
+  - **Required correction** Define or briefly describe the nature of these features in the abstract.  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Technical soundness  
+  - **Affected element** Method description  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract does not specify the architecture of the autoencoder, the nature of the sequence encoding, or how RNA and chromatin accessibility are integrated.  
+  - **Required correction** Add one or two sentences describing the model architecture and input representation.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Scientific importance  
+  - **Affected element** Comparison to existing methods  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** No existing methods are named or compared, making it difficult to position the contribution.  
+  - **Required correction** Mention at least one existing approach and state the key advantage of seqMAE over it.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative results for reconstruction accuracy, cellular state representation, and ChIP-seq validation means the central claims are currently unsupported.
+
+## Risk / unsupported claims
+- The claim of "accurate reconstruction" is unsupported without metrics.
+- The claim that inferred TF activities "effectively represent cellular states" is unsupported without dataset names or downstream analyses.
+- The claim of "high prediction performance" against ChIP-seq data is unsupported without metrics or comparisons.
+- The statement that the model "may contribute to regulatory analysis for broad biological systems" is speculative and not evidenced.
+- The overall generalizability of the method across "multiple scMultiomics datasets" is not verifiable because no datasets are identified.

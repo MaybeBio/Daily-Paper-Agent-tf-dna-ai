@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors use residue-resolution coarse-grained simulations of FUS, hnRNPA1, and TDP-43 low-complexity domains to compare free and condensed chains under low- and high-temperature conditions maintaining dense-dilute coexistence. They report that condensation attenuates thermal responses of global chain dimensions, while Markov state analysis shows pronounced conformational redistribution and greater temperature-induced changes in selected interconversion probabilities in condensates. Heating accelerates loss of intrachain structural and partner-identity correlations, whereas interchain contact-number correlation persists longer. The authors conclude that modest average structural changes can coexist with substantial microscopic remodeling, and that condensate dynamics are distributed across organizational levels rather than captured by a single relaxation time.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary information
+- **Missing materials affecting confidence** Full manuscript, simulation protocols, force field parameters, Markov state model construction details, convergence criteria, error estimates, and all quantitative results
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually interesting claim that average structural observables in biomolecular condensates can mask substantial microscopic conformational remodeling. The choice of three biologically relevant low-complexity domains and the use of residue-resolution coarse-grained simulations are appropriate. However, the abstract alone provides insufficient detail to evaluate the technical soundness of the simulations, the robustness of the Markov state analysis, or the statistical significance of the reported differences. The central conclusion, while plausible, is not established from the supplied material.
+- **Who would be interested in the results, and why** Researchers in biomolecular phase separation, intrinsically disordered proteins, and computational biophysics would be interested. The claim that condensate dynamics are distributed across organizational levels challenges simplified single-relaxation-time descriptions and could inform both experimental design and theoretical modeling of condensate material properties.
+- **Major strengths** The study addresses a timely and important question about whether average structural order parameters adequately capture condensate behavior. The use of three distinct sequences strengthens the generality of the findings. The distinction between global chain dimensions and conformational state redistribution is a useful conceptual framework.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that condensation attenuates the thermal response of global chain dimensions and that Markov state analysis reveals pronounced conformational redistribution in condensates
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No quantitative data, error bars, or statistical tests are presented. The abstract reports qualitative differences without magnitudes, uncertainties, or significance levels. It is impossible to assess whether the reported effects are robust or within simulation noise.
+  - **Why it matters** The central conclusion depends on the reliability and statistical significance of the simulated differences between free and condensed states. Without error estimates or convergence assessments, the claims cannot be evaluated.
+  - **Resolution test** Provide quantitative values with confidence intervals, statistical tests comparing free and condensed conditions, and convergence metrics for the simulations and Markov state models.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that Markov state analysis reveals greater temperature-induced changes in selected interconversion probabilities in condensates for all three sequences
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The construction and validation of the Markov state models are not described. Key details are missing, including the number of states, the lag time selection, the implied timescale test, the Chapman-Kolmogorov validation, and the statistical uncertainty of the transition probabilities. The phrase "selected interconversion probabilities" suggests a post hoc selection that could introduce bias.
+  - **Why it matters** Markov state models are only meaningful if properly constructed and validated. Without these details, the reported conformational redistribution and interconversion probability changes cannot be trusted.
+  - **Resolution test** Describe the full Markov state model construction, including state definition, lag time selection, validation procedures, and uncertainty quantification. Justify the selection of specific interconversion probabilities and show that results are robust to model parameters.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility
+  - **Claim pointer** The claim that simulations maintain dense-dilute coexistence under low- and high-temperature conditions
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No simulation details are provided, including the coarse-grained force field, the system size, the box dimensions, the number of chains, the equilibration protocol, the production run length, or the method used to verify dense-dilute coexistence. The temperature range and how it relates to the phase boundary are also unspecified.
+  - **Why it matters** Reproducibility is a core requirement for computational studies. Without these details, the simulations cannot be repeated or independently verified, and the claim of maintained coexistence cannot be assessed.
+  - **Resolution test** Provide complete simulation parameters, system setup, and a demonstration that dense-dilute coexistence is maintained throughout the production runs at both temperatures.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "partner-identity correlations" is not defined. It is unclear whether this refers to correlations between specific residue pairs, chain identities, or something else.
+  - **Required correction** Define the term explicitly or rephrase to avoid ambiguity.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The statement "the interchain contact-number correlation takes longer to fall to a fixed reference level" is vague. The reference level is not specified, and it is unclear how it was chosen.
+  - **Required correction** Specify the reference level and justify its selection.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not mention any comparison to experimental data or predictions that could be tested experimentally.
+  - **Required correction** Add a sentence indicating how the findings could be validated experimentally or what experimental observables would distinguish the proposed behavior.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3
+- **Assessment against Nature-style criteria** Originality is moderate to high, as the idea that average structural order parameters mask microscopic conformational remodeling in condensates is a useful conceptual contribution. Scientific importance is potentially high for the phase separation community, but the current evidence is insufficient to establish the claim. Interdisciplinary readership is plausible, though the abstract is written for a specialized computational audience. Technical soundness cannot be assessed from the abstract alone, and the missing methodological details are a significant barrier. Readability for nonspecialists is adequate, but the undefined terms and vague statements reduce clarity.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual framing is promising, but the abstract alone does not provide sufficient technical detail or quantitative support. A full manuscript with complete methods, validation, and statistical analysis would be required to assess the claims.
+
+## Risk / unsupported claims
+- The claim that condensation attenuates thermal response of global chain dimensions is unsupported without quantitative data.
+- The claim that Markov state analysis reveals pronounced conformational redistribution is unsupported without model construction and validation details.
+- The claim that interchain contact-number correlation persists longer than intrachain correlations is unsupported without defined metrics and quantitative comparisons.
+- The claim that condensate dynamics are distributed across organizational levels is a reasonable interpretation but is not established from the supplied material.
+- The claim that dense-dilute coexistence is maintained is unverifiable without simulation details.

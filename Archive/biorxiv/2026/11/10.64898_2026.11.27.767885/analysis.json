@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.27.767885",
+  "title": "Machine learning applications to predict functional non-coding regions in non-model species",
+  "authors": "Peers JA; Nash WJ; Speak SA; Dong MX; Sibley HR; Lindblad-Toh K; Armstrong EE; Koepfli K; Haerty W",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-30",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 6,
+  "one_liner_zh": "该文用机器学习预测非模式物种的功能性非编码区，涉及转录因子结合基序和序列保守性，但未聚焦TF-DNA三维互作建模，方法可迁移但深度不足。",
+  "abstract": "<h4>Background</h4> The non-coding genome harbours a wealth of variation associated with diseases and key adaptive traits, but because non-coding variation is difficult to annotate, it is often overlooked in non-model species. Experimental identification of functional non-coding elements, such as promoters and enhancers, is costly and difficult to scale to wild populations. Meanwhile, comparative genomics approaches rely strictly on sequence conservation, which may overlook species-specific patterns. Machine learning (ML) techniques, such as convolutional neural networks, show potential for annotating the non-coding genome, but using such models to make predictions in non-model species has not been thoroughly tested. <h4>Results</h4> Here, we use publicly available data from model species to train, evaluate, and benchmark multiple models to predict genome-wide functional non-coding regions, comparing their performance within and across species. We find comparable precision–recall for cross-species predictions of functional non-coding regions. We highlight the issue of class imbalance in the non-coding genome, demonstrating that sequence conservation and transcription factor binding motifs can prioritise true positive results. We apply this approach to the cheetah ( Acinonyx jubatus ), a species with a long-term low effective population size, to identify putatively deleterious non-coding variants across wild and ex situ cheetah populations, including variants potentially associated with fertility-related genes previously shown to harbour deleterious coding variants. <h4>Conclusions</h4> Our findings show the potential of transfer learning to annotate non-coding genomes in non-model species without species-specific experimental data. We identify class imbalance as a key priority for developing future cross-species ML models.",
+  "abstract_zh": "<h4>背景</h4> 非编码基因组蕴含大量与疾病和关键适应性性状相关的变异，但由于非编码变异的注释困难，这些变异在非模式物种中常被忽视。实验性鉴定功能性非编码元件（如启动子和增强子）成本高昂，且难以扩展到野生种群。同时，比较基因组学方法严格依赖序列保守性，可能忽略物种特异性模式。机器学习（ML）技术，如卷积神经网络，显示出注释非编码基因组的潜力，但使用此类模型在非模式物种中进行预测尚未得到充分测试。<h4>结果</h4> 在此，我们利用模式物种的公开数据来训练、评估和基准测试多个模型，以预测全基因组功能性非编码区域，并比较它们在物种内和跨物种间的性能。我们发现跨物种预测功能性非编码区域的精确率-召回率相当。我们强调了非编码基因组中类别不平衡的问题，证明序列保守性和转录因子结合基序可以优先排序真阳性结果。我们将此方法应用于猎豹（Acinonyx jubatus），一个长期有效种群规模较小的物种，以识别野生和迁地保护猎豹种群中可能有害的非编码变异，包括与先前显示含有有害编码变异的生育相关基因可能相关的变异。<h4>结论</h4> 我们的研究结果表明，迁移学习在无需物种特异性实验数据的情况下注释非模式物种非编码基因组的潜力。我们将类别不平衡确定为开发未来跨物种ML模型的关键优先事项。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.767885",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.27.767885",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.27.767885/index.html"
+}

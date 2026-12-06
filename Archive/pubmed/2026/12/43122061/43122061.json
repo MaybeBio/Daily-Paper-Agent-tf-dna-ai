@@ -1,0 +1,280 @@
+{
+  "identity": {
+    "pmid": "43122061",
+    "doi": "10.21769/BioProtoc.5873",
+    "title": "Predicting Proteomics Data From Transcriptomics Data With MintOmics."
+  },
+  "content": {
+    "abstract": "Paired transcriptomic and proteomic profiling is a central approach in systems biology for understanding how gene-expression programs relate to protein abundance across biological conditions. In recent years, a variety of computational methods have been developed to analyze such data, including correlation-based analyses, regression models, partial least-squares approaches, and matrix-factorization techniques, while more recent deep-learning methods aim to capture nonlinear cross-omic relationships but typically require large numbers of paired samples. In these studies, the dimensionality of each assay may be large, yet the number of paired transcriptomic and proteomic observations (samples) is often small because every condition requires coordinated sample collection, sequencing, mass spectrometry, and downstream processing. This imbalance creates a challenging learning problem: a model must estimate cross-omic relationships from only a few paired samples. MintOmics addresses this limited-sample setting through masked transcriptome-to-proteome inference. The workflow pairs biological samples, filters and normalizes bulk RNA-seq and LC-MS/MS data, maps gene symbols to protein accessions, partitions biological units to prevent information leakage, and generates randomly masked computational views within each partition. A transformer is then trained to predict the abundance classes of proteins corresponding to randomly masked transcripts from the remaining unmasked transcriptomic context, followed by held-out inference, attention interpretation, and downstream enrichment analysis. Tested on the transcriptomics and proteomics data of the mouse oviduct, this approach enables the prediction of protein abundance states from transcriptomic profiles when paired multi-omics observations are limited. Its attention-based outputs provide an interpretable view of the transcriptomic features (e.g., key transcription factors) contributing to protein abundance predictions, thereby supporting downstream analyses of biological processes and regulatory mechanisms. Key features * Predict protein abundance from gene expression via an interpretable transformer model. * Use random transcript masking for data augmentation to enable effective training of the transformer model in small-sample settings. * Provide exact tensor construction, transformer architecture, training, inference, and attention-ranking steps. * Provide representative intermediate dimensions, model parameters, and result-interpretation guidance for reproducible use. * Enable the identification of key gene candidates that may modulate protein expression and biological processes.",
+    "keywords": [
+      "Attention",
+      "LC-MS/MS proteomics",
+      "Masked learning",
+      "Multi-omics integration",
+      "Protein-abundance inference",
+      "Reproducibility",
+      "Transcriptomics",
+      "Transformer"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hegde, Akshata",
+        "Wang, Yanli",
+        "Boadu, Frimpong",
+        "Finnerty, Ryan M",
+        "Winuthayanon, Wipawee",
+        "Cheng, Jianlin"
+      ],
+      "short_names": [
+        "Hegde A",
+        "Wang Y",
+        "Boadu F",
+        "Finnerty RM",
+        "Winuthayanon W",
+        "Cheng J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+        "Department of Electrical Engineering and Computer Science, University of Missouri, Columbia, MO, USA.",
+        "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+        "Department of Electrical Engineering and Computer Science, University of Missouri, Columbia, MO, USA.",
+        "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+        "Department of Electrical Engineering and Computer Science, University of Missouri, Columbia, MO, USA.",
+        "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+        "Department of Obstetrics, Gynecology and Women's Health, School of Medicine, University of Missouri, Columbia, MO, USA.",
+        "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+        "Department of Obstetrics, Gynecology and Women's Health, School of Medicine, University of Missouri, Columbia, MO, USA.",
+        "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+        "Department of Electrical Engineering and Computer Science, University of Missouri, Columbia, MO, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hegde, Akshata",
+        "short_name": "Hegde A",
+        "identifiers": [],
+        "affiliations": [
+          "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+          "Department of Electrical Engineering and Computer Science, University of Missouri, Columbia, MO, USA."
+        ]
+      },
+      {
+        "full_name": "Wang, Yanli",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+          "Department of Electrical Engineering and Computer Science, University of Missouri, Columbia, MO, USA."
+        ]
+      },
+      {
+        "full_name": "Boadu, Frimpong",
+        "short_name": "Boadu F",
+        "identifiers": [],
+        "affiliations": [
+          "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+          "Department of Electrical Engineering and Computer Science, University of Missouri, Columbia, MO, USA."
+        ]
+      },
+      {
+        "full_name": "Finnerty, Ryan M",
+        "short_name": "Finnerty RM",
+        "identifiers": [],
+        "affiliations": [
+          "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+          "Department of Obstetrics, Gynecology and Women's Health, School of Medicine, University of Missouri, Columbia, MO, USA."
+        ]
+      },
+      {
+        "full_name": "Winuthayanon, Wipawee",
+        "short_name": "Winuthayanon W",
+        "identifiers": [],
+        "affiliations": [
+          "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+          "Department of Obstetrics, Gynecology and Women's Health, School of Medicine, University of Missouri, Columbia, MO, USA."
+        ]
+      },
+      {
+        "full_name": "Cheng, Jianlin",
+        "short_name": "Cheng J",
+        "identifiers": [],
+        "affiliations": [
+          "Roy Blunt NextGen Precision Health, University of Missouri, Columbia, MO, USA.",
+          "Department of Electrical Engineering and Computer Science, University of Missouri, Columbia, MO, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bio-protocol"
+    ],
+    "journal_abbrev": [
+      "Bio Protoc"
+    ],
+    "pub_date": "2026 Nov 20",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 11:33",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43122061",
+      "42475469",
+      "26269925",
+      "41310253",
+      "41975483",
+      "37851522",
+      "40704792",
+      "36321557",
+      "36147664",
+      "34227347",
+      "23912807",
+      "38003008",
+      "35466851",
+      "26042329",
+      "42650039",
+      "19447782",
+      "42843589",
+      "34227342",
+      "27260494",
+      "42399758",
+      "42989092",
+      "42419494",
+      "40098114",
+      "41611834",
+      "41683668",
+      "34505426",
+      "40306096",
+      "21212895",
+      "42645652",
+      "41771177",
+      "41257600",
+      "41716413",
+      "36356032",
+      "23501674",
+      "40799620",
+      "29746690",
+      "18452325",
+      "31296204",
+      "41665764",
+      "19087345",
+      "41353326",
+      "33620822",
+      "41596454",
+      "42682825",
+      "42032017",
+      "29278786",
+      "25762301",
+      "43023013",
+      "42625370",
+      "34213109",
+      "39900759",
+      "33039573",
+      "42614561",
+      "42296264",
+      "41033661",
+      "40883359",
+      "34904892",
+      "39101486",
+      "41811907",
+      "36523490",
+      "32627139",
+      "22527513",
+      "42964907",
+      "42853794",
+      "42814674",
+      "42168176",
+      "41828350",
+      "29069483",
+      "30211418",
+      "40220593",
+      "42709957",
+      "42277023",
+      "34190319",
+      "40515391",
+      "42636032",
+      "43056227",
+      "42754836",
+      "38483032",
+      "23747450",
+      "40966644",
+      "42123551",
+      "30125121",
+      "35601960",
+      "27933318",
+      "20432478",
+      "30582332",
+      "42168843",
+      "42567444",
+      "30342519",
+      "41396985",
+      "27343053",
+      "40910306",
+      "42928020",
+      "42024670",
+      "32585426",
+      "41828381",
+      "40429886",
+      "41640423",
+      "23875761",
+      "41021958"
+    ],
+    "review": [
+      "43122061",
+      "26269925",
+      "36321557",
+      "36147664",
+      "34227347",
+      "38003008",
+      "26042329",
+      "34227342",
+      "41683668",
+      "34505426",
+      "29746690",
+      "41353326",
+      "41596454",
+      "34213109",
+      "33039573",
+      "30211418",
+      "40220593",
+      "34190319",
+      "42123551"
+    ],
+    "pmc": [
+      "13821338"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43122061/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://bio-protocol.org/e5873",
+        "provider": "Bio-Protocol, LLC",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

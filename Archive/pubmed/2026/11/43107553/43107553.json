@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "pmid": "43107553",
+    "doi": "10.1007/s11030-026-11742-9",
+    "title": "Graph neural network-driven discovery of novel BRD4 inhibitors."
+  },
+  "content": {
+    "abstract": "Bromodomain-containing protein 4 (BRD4) is a key epigenetic regulator that controls transcriptional elongation and enhancer activity by recognizing acetylated lysine residues. Given its critical role, BRD4 is a promising therapeutic target in inflammatory diseases and various cancers. However, conventional screening strategies have limitations in systematically identifying structurally diverse inhibitors. To address this, we developed a computational workflow integrating graph-based machine learning, molecular docking, molecular dynamics simulations, and cross-target virtual screening. Nine machine learning models were evaluated using a ChEMBL-derived BRD activity dataset, and GIN-EdgePred demonstrated the most balanced performance across Accuracy, Matthews correlation coefficient, and RMSE. Applying this model to a protein-protein interaction-centered chemical space of 16,181 compounds yielded 69 candidates meeting the probability criteria, from which 15 compounds were prioritized based on predictive reliability and target diversity. Structure-based analysis showed that the top three compounds stably occupied the BRD4 acetyl-lysine pocket, with Compound A achieving a docking score of - 9.6 kcal.mol(-)(1). In the 200-ns molecular dynamics simulation, Compound A exhibited the most favorable MM-PBSA binding free energy (- 27.38 kcal.mol(-)(1)), which was lower than that of the reference BRD4 inhibitor JQ1. These results highlight that combining graph-based predictive models with atomistic simulations is an effective strategy for discovering chemically diverse BRD4 candidate compounds.",
+    "keywords": [
+      "Bromodomain-containing protein 4 (BRD4)",
+      "Graph neural network",
+      "Molecular docking",
+      "Molecular dynamics simulation",
+      "Virtual screening"
+    ],
+    "mesh_terms": [
+      "Bromodomain Containing Proteins",
+      "*Transcription Factors/antagonists & inhibitors/chemistry/metabolism",
+      "Cell Cycle Proteins",
+      "Molecular Dynamics Simulation",
+      "Molecular Docking Simulation",
+      "Humans",
+      "*Drug Discovery/methods",
+      "Graph Neural Networks",
+      "*Nuclear Proteins/antagonists & inhibitors/chemistry",
+      "Protein Binding"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Park, Juwon",
+        "Choi, Jiwon"
+      ],
+      "short_names": [
+        "Park J",
+        "Choi J"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-0786-6187"
+      ],
+      "affiliations": [
+        "College of Pharmacy, Dongduk Women's University, Seoul, 02748, South Korea.",
+        "College of Pharmacy, Dongduk Women's University, Seoul, 02748, South Korea. edccjw@gmail.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Park, Juwon",
+        "short_name": "Park J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Pharmacy, Dongduk Women's University, Seoul, 02748, South Korea."
+        ]
+      },
+      {
+        "full_name": "Choi, Jiwon",
+        "short_name": "Choi J",
+        "identifiers": [
+          "0000-0002-0786-6187"
+        ],
+        "affiliations": [
+          "College of Pharmacy, Dongduk Women's University, Seoul, 02748, South Korea. edccjw@gmail.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecular diversity"
+    ],
+    "journal_abbrev": [
+      "Mol Divers"
+    ],
+    "pub_date": "2026 Nov 29",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 21:53",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43107553",
+      "41442825",
+      "30411639",
+      "36841551",
+      "38425011",
+      "27494802",
+      "41125627",
+      "36773087",
+      "37656159",
+      "31701109",
+      "24976024",
+      "37570684",
+      "39773125",
+      "38675678",
+      "39274873",
+      "30079805",
+      "39823809",
+      "43066817",
+      "28901664",
+      "42207497",
+      "28636361",
+      "32149490",
+      "28466681",
+      "36524430",
+      "31587361",
+      "33637650",
+      "24090311",
+      "42118388",
+      "34105560",
+      "35156677",
+      "36907648",
+      "36644887",
+      "38317535",
+      "32657160",
+      "42584524",
+      "42492506",
+      "42732699",
+      "24767840",
+      "24568369",
+      "42864797",
+      "27266999",
+      "30012592",
+      "27290915",
+      "26263125",
+      "41780347",
+      "42893649",
+      "41111131",
+      "42013619",
+      "42599595",
+      "37005531",
+      "40825424",
+      "40934169",
+      "41442824",
+      "42198410",
+      "29941841",
+      "42068607",
+      "42565435",
+      "41764695",
+      "24497639",
+      "41720062",
+      "42749429",
+      "34845959",
+      "40973684",
+      "41380451",
+      "37446009",
+      "40429764",
+      "42748747",
+      "33392965",
+      "34710811",
+      "26596901",
+      "33820450",
+      "42371179",
+      "27782467",
+      "42210816",
+      "27238211",
+      "42112455",
+      "42103119",
+      "28347667",
+      "35011350",
+      "38954072",
+      "34982556",
+      "39729480",
+      "42285310",
+      "42511781",
+      "41037200",
+      "41497266",
+      "42580172",
+      "30268702",
+      "32496901",
+      "42011130",
+      "42589677",
+      "28535045",
+      "42185552",
+      "40117728",
+      "42714811",
+      "39740323",
+      "26022843",
+      "41386877",
+      "40892008",
+      "42893385"
+    ],
+    "review": [
+      "43107553",
+      "42492506",
+      "27290915"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1007/s11030-026-11742-9",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-76",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

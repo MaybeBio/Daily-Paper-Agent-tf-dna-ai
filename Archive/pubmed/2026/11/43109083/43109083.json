@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "pmid": "43109083",
+    "doi": "10.1093/nar/gkag1269",
+    "title": "Generative AI-based design of transcriptional activator proteins with hybrid DNA-binding specificity."
+  },
+  "content": {
+    "abstract": "Transcriptional control arises from the specific recognition of promoter DNA by transcription factors (TFs), forming the basis of cellular information processing and gene regulation. In synthetic biology, TF-promoter interactions are assembled into genetic circuits to program cellular behaviors. To ensure expected circuit performance, most synthetic genetic circuits rely on combinations of well-characterized and orthogonal transcriptional regulations. This reliance minimizes cross talk but constrains circuit complexity and information integration. Engineering transcriptional regulators with programmable or hybrid promoter-recognition properties, so that a single regulatory element can address multiple promoters, could therefore expand the design space of synthetic regulatory systems. However, it remains unclear whether hybrid functions can be created by mixing amino-acid sequences. Here, we show that a variational autoencoder (VAE) trained on LuxR-family DNA-binding domains can generate transcriptional activators with hybrid and partially novel promoter-recognition properties. By sampling intermediate regions of the VAE-learned latent space, we designed hybrid DNA-binding proteins that activate both the lux and las promoters. Sort-seq assays together with individual in vivo assays revealed that a subset of functional variants exhibited dual promoter activation while maintaining sequence-selective DNA recognition. Together, these results provide a data-driven strategy for exploring functional intermediate sequences between closely related proteins.",
+    "keywords": [],
+    "mesh_terms": [
+      "Promoter Regions, Genetic",
+      "Generative Artificial Intelligence",
+      "*DNA/metabolism",
+      "Transcriptional Activation",
+      "*DNA-Binding Proteins/genetics/metabolism/chemistry",
+      "Autoencoder",
+      "Protein Binding",
+      "Transcription Factors/genetics/metabolism",
+      "*Trans-Activators/genetics/metabolism",
+      "*Protein Engineering/methods"
+    ],
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Okuda, Sota L",
+        "Minami, Atsushi",
+        "Aiko, Michio",
+        "Uetsuka, Kohei",
+        "Miyazaki, Kazuteru",
+        "Ohtake, Kazumasa",
+        "Kiga, Daisuke"
+      ],
+      "short_names": [
+        "Okuda SL",
+        "Minami A",
+        "Aiko M",
+        "Uetsuka K",
+        "Miyazaki K",
+        "Ohtake K",
+        "Kiga D"
+      ],
+      "auids": [
+        "ORCID: 0009-0007-1157-4535",
+        "ORCID: 0009-0007-6564-6872",
+        "ORCID: 0009-0001-3910-5497",
+        "ORCID: 0000-0001-8175-213X",
+        "ORCID: 0000-0003-3778-5887"
+      ],
+      "affiliations": [
+        "Department of Electrical Engineering and Bioscience, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+        "Research Institute for Science and Engineering, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+        "The Smart Life Science Institute, Advanced Collaborative Research Organization for Smart Society, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+        "Department of Electrical Engineering and Bioscience, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+        "Research Department, National Institution for Academic Degrees and Quality Enhancement of Higher Education, Kodaira-shi, Tokyo 187-8587, Japan.",
+        "Department of Electrical Engineering and Bioscience, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+        "Research Institute for Science and Engineering, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+        "Department of Electrical Engineering and Bioscience, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+        "Research Institute for Science and Engineering, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+        "The Smart Life Science Institute, Advanced Collaborative Research Organization for Smart Society, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Okuda, Sota L",
+        "short_name": "Okuda SL",
+        "identifiers": [
+          "0009-0007-1157-4535"
+        ],
+        "affiliations": [
+          "Department of Electrical Engineering and Bioscience, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan."
+        ]
+      },
+      {
+        "full_name": "Minami, Atsushi",
+        "short_name": "Minami A",
+        "identifiers": [
+          "0009-0007-6564-6872"
+        ],
+        "affiliations": [
+          "Research Institute for Science and Engineering, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan."
+        ]
+      },
+      {
+        "full_name": "Aiko, Michio",
+        "short_name": "Aiko M",
+        "identifiers": [],
+        "affiliations": [
+          "The Smart Life Science Institute, Advanced Collaborative Research Organization for Smart Society, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan."
+        ]
+      },
+      {
+        "full_name": "Uetsuka, Kohei",
+        "short_name": "Uetsuka K",
+        "identifiers": [
+          "0009-0001-3910-5497"
+        ],
+        "affiliations": [
+          "Department of Electrical Engineering and Bioscience, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan."
+        ]
+      },
+      {
+        "full_name": "Miyazaki, Kazuteru",
+        "short_name": "Miyazaki K",
+        "identifiers": [
+          "0000-0001-8175-213X"
+        ],
+        "affiliations": [
+          "Research Department, National Institution for Academic Degrees and Quality Enhancement of Higher Education, Kodaira-shi, Tokyo 187-8587, Japan."
+        ]
+      },
+      {
+        "full_name": "Ohtake, Kazumasa",
+        "short_name": "Ohtake K",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Electrical Engineering and Bioscience, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+          "Research Institute for Science and Engineering, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan."
+        ]
+      },
+      {
+        "full_name": "Kiga, Daisuke",
+        "short_name": "Kiga D",
+        "identifiers": [
+          "0000-0003-3778-5887"
+        ],
+        "affiliations": [
+          "Department of Electrical Engineering and Bioscience, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+          "Research Institute for Science and Engineering, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan.",
+          "The Smart Life Science Institute, Advanced Collaborative Research Organization for Smart Society, Waseda University, Shinjuku-ku, Tokyo 169-8050, Japan."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 05:32",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43109083",
+      "12217688",
+      "29500267",
+      "10672184",
+      "23685433",
+      "32989300",
+      "20303951",
+      "22465792",
+      "8657150",
+      "21625552",
+      "7595374",
+      "9271397",
+      "8668165",
+      "7791790",
+      "15078966",
+      "7809088",
+      "22581776",
+      "8633061",
+      "7595375",
+      "8919907",
+      "15112319",
+      "10947953",
+      "9566884",
+      "10517325",
+      "17434533",
+      "12391222",
+      "9343426",
+      "10799590",
+      "8510925",
+      "23839217",
+      "10194769",
+      "15461447",
+      "11940591",
+      "11183772",
+      "15688401",
+      "10873449",
+      "12139008",
+      "9774660",
+      "11096067",
+      "15604678",
+      "7565697",
+      "7565728",
+      "11029691",
+      "9341115",
+      "9852139",
+      "12172034",
+      "8816482",
+      "12142422",
+      "8627667",
+      "12482979",
+      "15214725",
+      "10557089",
+      "12724402",
+      "41801512",
+      "11027679",
+      "28228591",
+      "18373522",
+      "8078459",
+      "9774672",
+      "10490830",
+      "9540062",
+      "9681005",
+      "12672823",
+      "1924310",
+      "19775246",
+      "8389909",
+      "15838027",
+      "12631740",
+      "8164678",
+      "7635828",
+      "12036432",
+      "7473742",
+      "9705341",
+      "10233885",
+      "10866657",
+      "10082539",
+      "26151032",
+      "29625990",
+      "12161428",
+      "8654375",
+      "16469103",
+      "32641483",
+      "1661258",
+      "12551949",
+      "8419915",
+      "8672890",
+      "8314088",
+      "9376596",
+      "26443215",
+      "31053165",
+      "10715204",
+      "8923467",
+      "7934843",
+      "8932392",
+      "2155158",
+      "21515579",
+      "16244139",
+      "23521778",
+      "11133985",
+      "8670419"
+    ],
+    "review": [
+      "43109083",
+      "11183772"
+    ],
+    "pmc": [
+      "13816614"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43109083/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1269",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

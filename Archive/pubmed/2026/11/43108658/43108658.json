@@ -1,0 +1,360 @@
+{
+  "identity": {
+    "pmid": "43108658",
+    "doi": "10.1096/fj.202603390R",
+    "title": "Integrated Multi-Omics Combined With Machine Learning Analysis Identifies SRGN, LITAF, CXCR4, and PSMB9 as Key Biomarkers for Rheumatoid Arthritis Diagnosis."
+  },
+  "content": {
+    "abstract": "Rheumatoid arthritis (RA) is a complex autoimmune disease with persistent synovial inflammation and significant genetic heritability, yet its pathogenesis remains incompletely understood. This study integrated single-cell RNA sequencing (scRNA-seq), bulk transcriptomics, machine learning (ML), and Mendelian randomization (MR) to identify key biomarkers and elucidate RA mechanisms from both transcriptional and genetic perspectives. Four bulk transcriptomic datasets (259 RA, 40 controls) and scRNA-seq data from synovial tissues (3 RA, 3 osteoarthritis) were integrated. Differential expression, ssGSEA, WGCNA, 12 ML algorithm combinations, SHAP analysis, and consensus clustering were sequentially performed. Two-sample MR analyses using cis-eQTL data from eQTLGen and RA genome-wide association studies (GWAS) summary statistics validated causal relationships between key genes and RA. In vivo validation employed immunohistochemistry, ELISA, and Micro-CT in collagen-induced arthritis (CIA) mice. scRNA-seq identified 26 subclusters (9 cell types), with T cells and macrophages markedly increased in RA. Fifty core candidate genes were screened; the RF-XGBoost model (AUC = 1.000 training, 0.899 validation) with SHAP identified SRGN, LITAF, CXCR4, and PSMB9 as key genes. MR confirmed significant causal associations between genetically predicted expression of these genes and RA susceptibility, with no heterogeneity or horizontal pleiotropy. Consensus clustering stratified patients into two molecular subtypes (C1 and C2) with distinct immune infiltration, C1 showing more active infiltration. In CIA mice, all four proteins were significantly upregulated and correlated with joint inflammation and bone destruction. SRGN, LITAF, CXCR4, PSMB9 are novel diagnostic targets. By combining a multi-omics strategy with two-sample Mendelian Randomization analyses based on eQTL SNPs, our approach clarifies RA heterogeneity and immune remodeling from the dual dimensions of transcriptomic relevance and genetic causality, providing a basis for personalized treatment and genetically-informed precision intervention.",
+    "keywords": [
+      "Mendelian randomization",
+      "eQTL",
+      "machine learning",
+      "rheumatoid arthritis",
+      "scRNA-seq"
+    ],
+    "mesh_terms": [
+      "*Arthritis, Rheumatoid/diagnosis/genetics/metabolism",
+      "Animals",
+      "*Machine Learning",
+      "*Receptors, CXCR4/genetics/metabolism",
+      "Mice",
+      "Biomarkers/metabolism",
+      "Multiomics",
+      "Humans",
+      "Genome-Wide Association Study",
+      "*Transcription Factors/genetics/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Sun, Qidi",
+        "Liang, Huiming",
+        "Yang, Lu",
+        "Zhou, Haiyan",
+        "Zhang, Lingyu",
+        "Peng, Mingming",
+        "Liu, Zhigang",
+        "Shang, Ziyun",
+        "Li, Ji",
+        "Sun, Sipeng",
+        "Liu, Guangning",
+        "Du, Haifang"
+      ],
+      "short_names": [
+        "Sun Q",
+        "Liang H",
+        "Yang L",
+        "Zhou H",
+        "Zhang L",
+        "Peng M",
+        "Liu Z",
+        "Shang Z",
+        "Li J",
+        "Sun S",
+        "Liu G",
+        "Du H"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-5721-1779"
+      ],
+      "affiliations": [
+        "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+        "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+        "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China.",
+        "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+        "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+        "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China.",
+        "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+        "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+        "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China.",
+        "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+        "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+        "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+        "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+        "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China.",
+        "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+        "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+        "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China.",
+        "Southern Medical University, Guangzhou, Guangdong Province, China.",
+        "The First Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+        "College of Bioscience and Biotechnology, Hunan Agricultural University, Changsha, Hunan Province, China.",
+        "Translational Medical Center, Weifang No. 2 People's Hospital, Weifang Respiratory Disease Hospital, Weifang, Shandong Province, China.",
+        "Department of Pediatrics, Weihai Municipal Hospital, Cheeloo College of Medicine, Shandong University, Weihai, Shandong Province, China.",
+        "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+        "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+        "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Sun, Qidi",
+        "short_name": "Sun Q",
+        "identifiers": [],
+        "affiliations": [
+          "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+          "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+          "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Liang, Huiming",
+        "short_name": "Liang H",
+        "identifiers": [],
+        "affiliations": [
+          "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+          "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+          "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Lu",
+        "short_name": "Yang L",
+        "identifiers": [],
+        "affiliations": [
+          "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+          "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+          "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Zhou, Haiyan",
+        "short_name": "Zhou H",
+        "identifiers": [],
+        "affiliations": [
+          "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+          "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Lingyu",
+        "short_name": "Zhang L",
+        "identifiers": [],
+        "affiliations": [
+          "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+          "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+          "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Peng, Mingming",
+        "short_name": "Peng M",
+        "identifiers": [],
+        "affiliations": [
+          "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+          "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+          "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Zhigang",
+        "short_name": "Liu Z",
+        "identifiers": [],
+        "affiliations": [
+          "Southern Medical University, Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Shang, Ziyun",
+        "short_name": "Shang Z",
+        "identifiers": [],
+        "affiliations": [
+          "The First Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China."
+        ]
+      },
+      {
+        "full_name": "Li, Ji",
+        "short_name": "Li J",
+        "identifiers": [],
+        "affiliations": [
+          "College of Bioscience and Biotechnology, Hunan Agricultural University, Changsha, Hunan Province, China."
+        ]
+      },
+      {
+        "full_name": "Sun, Sipeng",
+        "short_name": "Sun S",
+        "identifiers": [],
+        "affiliations": [
+          "Translational Medical Center, Weifang No. 2 People's Hospital, Weifang Respiratory Disease Hospital, Weifang, Shandong Province, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Guangning",
+        "short_name": "Liu G",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pediatrics, Weihai Municipal Hospital, Cheeloo College of Medicine, Shandong University, Weihai, Shandong Province, China."
+        ]
+      },
+      {
+        "full_name": "Du, Haifang",
+        "short_name": "Du H",
+        "identifiers": [
+          "0000-0002-5721-1779"
+        ],
+        "affiliations": [
+          "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, Guangdong Province, China.",
+          "State Key Laboratory of Traditional Chinese Medicine Syndrome, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine (Guangdong Provincial Hospital of Chinese Medicine), Guangzhou, Guangdong Province, China.",
+          "Guangdong Provincial Key Laboratory of Clinical Research on Traditional Chinese Medicine Syndrome, Guangzhou, Guangdong Province, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "FASEB journal : official publication of the Federation of American Societies for Experimental Biology"
+    ],
+    "journal_abbrev": [
+      "FASEB J"
+    ],
+    "pub_date": "2026 Dec 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 05:32",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43108658",
+      "38962008",
+      "42003657",
+      "41287581",
+      "41846910",
+      "42456406",
+      "41680947",
+      "41913032",
+      "42981373",
+      "42948308",
+      "42558367",
+      "40754101",
+      "40148470",
+      "42340574",
+      "40681713",
+      "41693713",
+      "42741539",
+      "42583273",
+      "42700177",
+      "42897363",
+      "41630247",
+      "41415264",
+      "41699549",
+      "42510868",
+      "42243611",
+      "40045304",
+      "42492262",
+      "36068607",
+      "41131607",
+      "42416066",
+      "42695305",
+      "42864931",
+      "41065575",
+      "41963573",
+      "41212891",
+      "39067546",
+      "42123756",
+      "40500570",
+      "40822862",
+      "41939867",
+      "42236612",
+      "42291321",
+      "41792070",
+      "42269260",
+      "41341599",
+      "41080564",
+      "42735428",
+      "41972123",
+      "40909263",
+      "39845946",
+      "42051535",
+      "41929818",
+      "40636121",
+      "36045515",
+      "40153321",
+      "42509710",
+      "42734902",
+      "39840076",
+      "42292364",
+      "42351206",
+      "41261618",
+      "41333919",
+      "42652231",
+      "40254686",
+      "40877393",
+      "39509434",
+      "41816328",
+      "42450069",
+      "42305536",
+      "43094521",
+      "40762897",
+      "39953769",
+      "41951989",
+      "42609827",
+      "34484236",
+      "39260308",
+      "41488645",
+      "40262193",
+      "42840999",
+      "40745068",
+      "39736250",
+      "42852755",
+      "40644421",
+      "42775259",
+      "42718841",
+      "41107929",
+      "42929463",
+      "41459480",
+      "39835297",
+      "43100796",
+      "41261583",
+      "37926850",
+      "38711508",
+      "40617003",
+      "38656728",
+      "39421742",
+      "39139563",
+      "42429909",
+      "40419156",
+      "41239930"
+    ],
+    "review": [
+      "43108658",
+      "41287581"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/rheumatoidarthritis.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Rheumatoid Arthritis"
+      },
+      {
+        "url": "https://doi.org/10.1096/fj.202603390R",
+        "provider": "Wiley",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1104",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

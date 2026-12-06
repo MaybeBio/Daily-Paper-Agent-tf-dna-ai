@@ -1,0 +1,85 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors report the discovery of an expanded lexicon of composite elements (CEs) in cis-regulatory sequences, identified through a computational tool (CEseek) and validated with massively parallel reporter assays (MPRAs). They further present a deep learning model (GRACE) trained on MPRA data at single-nucleotide resolution that learns this CE lexicon and predicts variant and alternative stereospecific CE activities. Comparative analyses with other sequence-to-function models are claimed to show convergence within the CE lexicon. The authors assert that the expanded lexicon enables CE-aware interpretation of disease-associated non-coding variants.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary information were provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, methods descriptions, MPRA data, model architecture and training details, comparative analysis results, and variant interpretation examples
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially significant advance in understanding cis-regulatory grammar by moving beyond isolated TF motifs to composite elements. The combination of computational discovery, high-throughput experimental validation, and deep learning prediction is conceptually compelling. However, the abstract alone provides insufficient detail to evaluate the technical soundness of the methods, the robustness of the claims, or the generalizability of the findings. Several claims, particularly those regarding the extent of the CE lexicon, the performance of GRACE, and the convergence with orthogonal models, cannot be assessed without access to the underlying data and analyses.
+- **Who would be interested in the results, and why** Researchers in gene regulation, transcriptional control, computational genomics, and deep learning applications in biology would be interested. The work also has potential relevance for those studying non-coding variant interpretation in human disease, as the CE-aware framework could improve functional annotation of regulatory variants.
+- **Major strengths** The conceptual framing of composite elements as a higher-order regulatory lexicon is timely and addresses a recognized gap in the field. The integration of computational discovery with experimental validation via MPRA is a rigorous approach. The use of a deep learning model trained at single-nucleotide resolution to predict variant effects and alternative configurations suggests a scalable framework for expanding regulatory annotation.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that CEs comprise an extensive, cell-type-specific higher-order lexicon of the gene regulatory code, including activating, repressing and configuration-dependent elements.
+  - **Evidence pointer** Abstract only; no figures or tables provided
+  - **Concern** The abstract states that CEs are "extensive" and "cell-type-specific," but no quantitative metrics are provided, such as the number of CEs discovered, the fraction of regulatory sequences containing them, or the degree of cell-type specificity observed. Without these data, the magnitude and significance of the claimed lexicon cannot be evaluated.
+  - **Why it matters** The central claim of the manuscript rests on the prevalence and diversity of CEs. If the number of identified CEs is small or their cell-type specificity is marginal, the broader significance of the work would be substantially diminished.
+  - **Resolution test** Provide quantitative summaries of CE discovery, including counts, genomic coverage, and cell-type specificity metrics, with appropriate statistical comparisons.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that GRACE "learns the CE lexicon and predicts activities of variants and alternative stereospecific CE configurations that were not included in the experimental design."
+  - **Evidence pointer** Abstract only; no model details or performance metrics provided
+  - **Concern** No performance metrics for GRACE are reported, such as prediction accuracy, correlation with experimental measurements, or benchmarking against existing models. The claim that the model generalizes to unseen configurations is central to the paper's contribution, but the abstract provides no evidence to support this.
+  - **Why it matters** Without quantitative validation of GRACE's predictive performance, the utility of the model for variant interpretation and regulatory grammar discovery remains unsubstantiated.
+  - **Resolution test** Report model performance metrics on held-out MPRA data, including correlation coefficients, error rates, and comparisons to baseline or existing models.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that comparative analysis with other sequence-to-function models "demonstrates convergence within the CE lexicon while resolving how individual motifs contribute to transcription versus chromatin accessibility."
+  - **Evidence pointer** Abstract only; no comparative analysis details provided
+  - **Concern** The nature of the comparative analysis is not described. It is unclear which models were compared, what metrics were used to assess convergence, or how the resolution of motif contributions to transcription versus chromatin accessibility was achieved. The claim of "convergence" is vague and could mean different things in different analytical contexts.
+  - **Why it matters** This comparison is presented as a key validation of the CE lexicon concept. Without specifics, the claim cannot be evaluated, and the distinction between transcription and chromatin accessibility contributions is a strong mechanistic assertion that requires direct evidence.
+  - **Resolution test** Describe the comparative framework, including models compared, data modalities, and specific metrics demonstrating convergence and differential motif contributions.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility and data availability
+  - **Claim pointer** The authors claim that the expanded lexicon enables "CE-aware predictions and mechanistic interpretation of disease-associated non-coding variants."
+  - **Evidence pointer** Abstract only; no examples or validation provided
+  - **Concern** No specific examples of disease-associated variant interpretation are given. It is unclear how many variants were analyzed, whether predictions were experimentally validated, or how the CE-aware framework improves upon existing variant interpretation methods.
+  - **Why it matters** The translational relevance of the work depends on demonstrating that the CE lexicon provides added value for interpreting non-coding variants. Without concrete examples and validation, this claim remains speculative.
+  - **Resolution test** Provide case studies of disease-associated variants with CE-aware predictions, including experimental validation or strong computational evidence of functional impact.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract, first sentence
+  - **Issue** The phrase "elaborate combinations of TF motifs" is vague and could be more specific about the nature of the combinations being studied.
+  - **Required correction** Clarify what constitutes an "elaborate combination" in the context of this work, perhaps by referencing the stereospecific arrangements mentioned later.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract, description of GRACE
+  - **Issue** The acronym GRACE is defined, but the relationship between the model name and its function is not immediately clear from the abstract.
+  - **Required correction** Consider a brief phrase explaining why the model is named GRACE or how it relates to the analysis of simple and composite elements.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract, final sentence
+  - **Issue** The claim of "moving regulatory annotation beyond isolated motifs towards a higher-order grammar" is a strong statement that would benefit from a brief mention of the broader implications or potential applications.
+  - **Required correction** Add a sentence or phrase that contextualizes the significance of this shift for the field, such as implications for understanding gene regulatory networks or disease mechanisms.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3, R1-M4. The abstract does not provide sufficient quantitative or methodological detail to establish the central claims of CE prevalence, model performance, comparative convergence, or variant interpretation utility.
+- **Assessment against Nature-style criteria** 
+  - Originality: The concept of a higher-order CE lexicon is a novel contribution that extends beyond simple motif cataloging. The integration of computational discovery, MPRA, and deep learning is an original approach.
+  - Scientific importance: If substantiated, the work could significantly advance understanding of cis-regulatory grammar and improve non-coding variant interpretation. The potential impact is high.
+  - Interdisciplinary readership: The work bridges genomics, computational biology, and machine learning, and would appeal to a broad readership in these areas.
+  - Technical soundness: Cannot be assessed from the abstract alone. The lack of methodological detail and performance metrics is a major limitation.
+  - Readability for nonspecialists: The abstract is generally clear but uses specialized terminology (e.g., "stereospecific arrangements," "composite elements") that may be challenging for nonspecialists. The significance of the findings is stated but not fully contextualized.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a compelling vision, but the absence of quantitative results, methodological details, and validation data prevents a supportive recommendation. The authors should provide the full manuscript with detailed methods, results, and performance metrics for a thorough evaluation.
+
+## Risk / unsupported claims
+- The claim that CEs comprise an "extensive" and "cell-type-specific" lexicon is unsupported without quantitative data.
+- The claim that GRACE "learns the CE lexicon" and predicts unseen configurations is unsupported without performance metrics.
+- The claim of "convergence" with other models is unsupported without details of the comparative analysis.
+- The claim of "mechanistic interpretation" of disease-associated variants is unsupported without specific examples or validation.
+- The overall assertion of a "higher-order grammar" of gene regulation is a conceptual claim that requires substantial evidence to be fully supported.

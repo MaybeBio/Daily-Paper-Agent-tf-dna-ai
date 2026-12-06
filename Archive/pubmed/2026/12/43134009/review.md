@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors report that IKK2/beta directly phosphorylates transcription factor ETS2 at S295, a site distal to the DNA-binding domain. They propose that this phosphorylation induces conformational constriction of the N-terminal region and suppresses DNA-binding activity, based on in vitro kinase assays, mass spectrometry, mutagenesis, molecular dynamics simulations, and electrophoretic mobility shift assays.
+- **Visible evidence base** Abstract text only; no experimental details, numerical data, or methodological specifics provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, supplementary data, detailed methods, statistical analyses, and sequence alignments
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting phosphoregulatory link between ETS2 and IKK2, with a plausible mechanistic hypothesis. However, the evidence as summarized is insufficient to establish the central claims. Key experimental details, quantitative results, and controls are absent, and the logical connection between some findings and the conclusions is not fully transparent. The work may be of interest to specialists in transcription factor regulation and kinase signaling, but the current abstract does not provide enough information to assess technical rigor or general significance.
+- **Who would be interested in the results, and why** Researchers studying ETS family transcription factors, NF-kappaB signaling, IKK2/beta substrates, and post-translational regulation of DNA-binding activity. The proposed cross-talk between ETS2 and IKK2 could be relevant to inflammation and cancer biology, where both pathways are implicated.
+- **Major strengths** The study combines multiple complementary approaches, including in vitro kinase assays, mass spectrometry, mutagenesis, molecular dynamics simulations, and DNA-binding assays. The identification of a specific phosphorylation site (S295) distal to the DNA-binding domain is a concrete and testable finding. The use of phosphomimetic substitution to probe functional consequences is a reasonable strategy.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "In vitro kinase assays using deletion constructs, high-resolution mass spectrometry, and site-directed mutagenesis identified S295 as a prominent phosphorylation site distal to the DNA-binding domain"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not specify how S295 was validated as the major site. It is unclear whether mass spectrometry identified multiple sites and how S295 was prioritized. The deletion constructs used are not described, so it is impossible to assess whether the mapping strategy was comprehensive or whether other phosphorylation sites were excluded.
+  - **Why it matters** Without a clear demonstration that S295 is the functionally relevant site, the subsequent phosphomimetic and simulation experiments may be based on an incomplete or incorrect premise. Overlooking additional phosphorylation sites could confound the interpretation of the DNA-binding suppression phenotype.
+  - **Resolution test** Provide a detailed description of the deletion constructs, mass spectrometry results including site occupancy and stoichiometry, and a comparison of all identified phosphorylation sites. Show that mutation of S295 alone recapitulates the effects of IKK2-mediated phosphorylation, and that other candidate sites do not contribute.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Molecular dynamics simulations clearly indicate conformational constriction of the otherwise disordered N-terminal region and inhibition of DNA-binding activity upon phosphorylation"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims that simulations "clearly indicate" conformational changes and functional inhibition, but no simulation parameters, force fields, timescales, or convergence criteria are provided. It is also unclear whether the simulations were performed on the full-length protein or a truncated construct, and whether the phosphorylation was modeled as a static modification or dynamically. The term "clearly" is not supported by any quantitative metric in the abstract.
+  - **Why it matters** Molecular dynamics results are highly sensitive to simulation setup and analysis. Without methodological details and quantitative measures of conformational change (e.g., RMSD, radius of gyration, contact maps), the claim of "conformational constriction" cannot be evaluated. Overinterpretation of simulation data without experimental validation is a common pitfall.
+  - **Resolution test** Provide simulation details, including system construction, equilibration protocol, simulation length, and replicate runs. Show quantitative comparisons of conformational ensembles for phosphorylated versus unphosphorylated states, with error estimates. Ideally, validate the predicted conformational change with an orthogonal experimental method such as limited proteolysis or hydrogen-deuterium exchange.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "phosphomimetic substitution further promoted ETS2 phosphorylation" and "inhibition of DNA-binding activity upon phosphorylation, which was further confirmed by electrophoretic mobility shift assays"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that phosphomimetic substitution promoted further phosphorylation, but the mechanistic implication is unclear. Does this mean S295 phosphorylation creates a priming site for additional phosphorylation? If so, the functional relevance of the additional sites is not addressed. For the electrophoretic mobility shift assays, no quantitative data are shown, and it is unclear whether the inhibition was partial or complete, and whether it was specific to S295 phosphorylation or a general effect of the phosphomimetic mutation.
+  - **Why it matters** The causal link between S295 phosphorylation and reduced DNA binding is central to the paper's conclusion. If the phosphomimetic also promotes other phosphorylation events, the observed effect on DNA binding may not be directly attributable to S295. Without dose-response or kinetic data, the biological significance of the inhibition cannot be assessed.
+  - **Resolution test** Show EMSA data with quantified binding affinities or fractional occupancy for wild-type, phosphomimetic, and phosphodead mutants, with and without IKK2 treatment. Clarify whether the "further promoted phosphorylation" is a distinct finding and whether it is required for the DNA-binding effect. Provide statistical analysis of replicate experiments.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract structure
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract uses specialized terms such as "phosphomimetic substitution" and "conformational constriction" without brief explanation, which may limit accessibility for readers outside the immediate field.
+  - **Required correction** Add a brief parenthetical explanation for "phosphomimetic" and describe the conformational change in more accessible language, e.g., "a more compact structure" rather than "conformational constriction."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Clarity of claims
+  - **Affected element** Statement on IKK2-ETS2 link
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The opening states that "any link between ETS2 and IKK2 remains elusive," but the abstract does not clarify whether this is the first reported connection or whether prior indirect evidence existed. The novelty claim is implicit but not explicit.
+  - **Required correction** State explicitly whether this is the first demonstration of a direct biochemical link between ETS2 and IKK2, and if not, cite prior indirect evidence.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness of reporting
+  - **Affected element** Experimental context
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not mention the cell type or in vivo relevance of the phosphorylation. It is unclear whether the findings are limited to in vitro systems or whether any cellular validation was performed.
+  - **Required correction** Add a sentence indicating whether the phosphorylation was confirmed in cells and, if so, under what stimulation conditions. If not, state that cellular validation is pending.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The identification of S295 as the key site, the interpretation of molecular dynamics simulations, and the causal link between phosphorylation and DNA-binding inhibition are all insufficiently supported by the abstract-level evidence.
+- **Assessment against Nature-style criteria** Originality: The proposed ETS2-IKK2 connection is novel and potentially interesting, but the abstract does not establish how this finding advances beyond known NF-kappaB regulation. Scientific importance: The work could be relevant to inflammation and cancer, but the abstract does not articulate broader implications or potential impact on the field. Interdisciplinary readership: The topic is likely to appeal to biochemists, cell biologists, and structural biologists, but the abstract is too specialized and lacks context for a general audience. Technical soundness: The combination of methods is appropriate, but the lack of detail prevents assessment of rigor. Readability for nonspecialists: The abstract is concise but uses jargon without explanation, limiting accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a plausible hypothesis and a reasonable experimental strategy, but the lack of methodological detail, quantitative results, and controls means that the central claims cannot be evaluated. I would be supportive if the full manuscript provides the missing evidence and addresses the concerns raised.
+
+## Risk / unsupported claims
+- The claim that S295 is "a prominent phosphorylation site" is unsupported without mass spectrometry quantification or site occupancy data.
+- The claim that molecular dynamics simulations "clearly indicate" conformational constriction is unsupported without simulation details and quantitative metrics.
+- The claim that phosphorylation "suppresses its DNA-binding activity" is only weakly supported by the abstract, as no quantitative EMSA data are provided.
+- The statement that "phosphomimetic substitution further promoted ETS2 phosphorylation" is ambiguous and its functional relevance is not explained.
+- The broader significance of the ETS2-IKK2 link for NF-kappaB pathway regulation is asserted but not substantiated with any functional or cellular data.

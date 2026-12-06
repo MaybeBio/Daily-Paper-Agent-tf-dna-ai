@@ -1,0 +1,250 @@
+{
+  "identity": {
+    "pmid": "43127915",
+    "doi": "10.1016/j.molp.2026.11.016",
+    "title": "DeepTAN: A graph-based deep learning architecture for trait-aware gene network inference and functional gene prioritization."
+  },
+  "content": {
+    "abstract": "Inferring biologically informative gene networks from high-dimensional omics data remains challenging because of data sparsity, biological heterogeneity, and the difficulty of linking learned representations to complex traits. Here, we developed DeepTAN, a graph-based deep learning framework that integrates guidance-graph initialization, adaptive multi-scale representation learning, multi-task optimization, and context-specific gene network inference. Systematic evaluation across Arabidopsis, rice, and maize datasets showed that DeepTAN learned informative representations for cell-population prediction, sample clustering, and feature reconstruction, with generally stable performance under data perturbation and variation in key model parameters. Tissue-specific fine-tuning revealed distinct network organization across tissue contexts, while cell-population-resolved analysis further showed that tissue-associated network variation was more strongly associated with network variation within shared populations than with differences in population composition. We further extended DeepTAN through trait-guided fine-tuning to construct a trait-aware gene network for flowering time. The resulting network recovered modules associated with flowering related processes and prioritized PRK1 and ECT5 for biological evaluation. The inferred network was further supported by independent transcription factor binding data, while genetic and molecular experiments supported a functional connection between PRK1 and ECT5 involving protein phosphorylation and m(6)A-associated RNA regulation. Together, DeepTAN provides a flexible framework for linking learned representations to gene network organization across biological contexts and for extending network analysis toward trait-aware candidate prioritization in plants.",
+    "keywords": [
+      "DeepTAN",
+      "flowering time",
+      "gene network inference",
+      "graph neural network",
+      "representation learning",
+      "trait-aware network"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Ying",
+        "Meng, Zeming",
+        "Hu, Xiaona",
+        "Wu, Chenhua",
+        "Feng, Jiabao",
+        "Li, Zenglin",
+        "Miao, Zhenyan"
+      ],
+      "short_names": [
+        "Wang Y",
+        "Meng Z",
+        "Hu X",
+        "Wu C",
+        "Feng J",
+        "Li Z",
+        "Miao Z"
+      ],
+      "auids": [],
+      "affiliations": [
+        "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+        "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+        "College of Chemistry & Pharmacy, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+        "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+        "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+        "College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China.",
+        "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China. Electronic address: miaozhenyan@nwafu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Ying",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China."
+        ]
+      },
+      {
+        "full_name": "Meng, Zeming",
+        "short_name": "Meng Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China."
+        ]
+      },
+      {
+        "full_name": "Hu, Xiaona",
+        "short_name": "Hu X",
+        "identifiers": [],
+        "affiliations": [
+          "College of Chemistry & Pharmacy, Northwest A&F University, Yangling, Shaanxi 712100, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Chenhua",
+        "short_name": "Wu C",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China."
+        ]
+      },
+      {
+        "full_name": "Feng, Jiabao",
+        "short_name": "Feng J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China."
+        ]
+      },
+      {
+        "full_name": "Li, Zenglin",
+        "short_name": "Li Z",
+        "identifiers": [],
+        "affiliations": [
+          "College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China."
+        ]
+      },
+      {
+        "full_name": "Miao, Zhenyan",
+        "short_name": "Miao Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory for Crop Stress Resistance and High-Efficiency Production, Center of Bioinformatics, College of Life Sciences, Northwest A&F University, Yangling, Shaanxi 712100, China. Electronic address: miaozhenyan@nwafu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecular plant"
+    ],
+    "journal_abbrev": [
+      "Mol Plant"
+    ],
+    "pub_date": "2026 Dec 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/03 05:36",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43127915",
+      "42475469",
+      "42661672",
+      "42650039",
+      "42265576",
+      "42927791",
+      "42308421",
+      "42928020",
+      "42614561",
+      "42999447",
+      "41757800",
+      "42682825",
+      "36241966",
+      "41409156",
+      "42994031",
+      "42402496",
+      "41757003",
+      "41050338",
+      "43062793",
+      "41317402",
+      "41554051",
+      "40306096",
+      "42753938",
+      "42910915",
+      "42332551",
+      "42870190",
+      "41132794",
+      "42757896",
+      "42993979",
+      "41206398",
+      "38950180",
+      "42693317",
+      "42540372",
+      "38328080",
+      "42968020",
+      "36064320",
+      "42108634",
+      "37985457",
+      "39704704",
+      "34706640",
+      "40646507",
+      "40073281",
+      "35062026",
+      "41206950",
+      "42337558",
+      "41981652",
+      "42399758",
+      "41840728",
+      "38877401",
+      "42600058",
+      "40251476",
+      "40641005",
+      "41554048",
+      "42110915",
+      "42883205",
+      "41805524",
+      "42487908",
+      "42541540",
+      "42837364",
+      "39900656",
+      "42558367",
+      "40708222",
+      "42670852",
+      "43062791",
+      "39923340",
+      "42380227",
+      "41947419",
+      "36307979",
+      "39995744",
+      "42353756",
+      "37531860",
+      "41771960",
+      "42653305",
+      "42000900",
+      "42223712",
+      "37956172",
+      "43121581",
+      "39804726",
+      "40956752",
+      "42003104",
+      "41547391",
+      "43060182",
+      "41716413",
+      "37303949",
+      "43002600",
+      "42589294",
+      "41795367",
+      "41139924",
+      "40037709",
+      "42956631",
+      "38365583",
+      "41675529",
+      "38225583",
+      "41801512",
+      "42906045",
+      "42691127",
+      "43010092",
+      "42650058",
+      "41883144",
+      "42508236"
+    ],
+    "review": [
+      "43127915"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1674-2052(26)00398-9",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,75 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract; no methods, figures, or data tables were provided for evaluation
+- **Shared manuscript claim summary** The authors report that N-terminal regulatory domains of human DNMT1, specifically the intrinsically disordered region (IDR) and the Replication Foci Targeting Sequence (RFTS), contribute to DNA binding and methylation activity. They further report that the number and spacing of adjacent hemi-methylated CpG sites on substrate DNA have a modest effect on activity within a two-fold range, and that the RFTS domain contribution is consistent with autoinhibitory function, DNA engagement, and possible facilitation of processivity.
+- **Visible evidence base** Abstract text only; no experimental details, figures, tables, or statistical analyses were supplied
+- **Missing materials affecting confidence** Full manuscript text, methods section, all figures and tables, raw data, statistical analyses, and any supplementary information
+
+## Reviewer
+- **Overall assessment** The abstract presents a focused biochemical investigation into the roles of DNMT1 N-terminal regulatory domains, a topic of relevance to epigenetic regulation and cancer biology. The claims are plausible and align with existing literature on DNMT1 autoinhibition and processivity. However, the abstract alone provides insufficient evidence to evaluate the rigor of the experimental design, the magnitude and reproducibility of the reported effects, or the strength of the mechanistic interpretations. The conclusion regarding processivity is particularly speculative given the absence of supporting data.
+- **Who would be interested in the results, and why** Researchers in epigenetics, DNA methylation biology, chromatin regulation, and cancer biology would be interested. The work addresses fundamental questions about how DNMT1 achieves substrate recognition and catalytic efficiency, which has implications for understanding maintenance methylation fidelity and for developing therapeutic strategies targeting DNMT1 in cancers.
+- **Major strengths** The study addresses a mechanistically important question about the contribution of regulatory domains to DNMT1 function. The use of protein deletions and in vitro assays is a direct approach to dissect domain contributions. The finding that CpG site spacing has only a modest effect is a useful negative result that constrains models of substrate recognition.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The claim that the IDR and RFTS contribute to DNA binding and methylation activity
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that the IDR and RFTS contribute to DNA binding and methylation activity, but no quantitative data, effect sizes, or statistical significance are reported. It is unclear whether the contributions are large or marginal, whether they are additive or synergistic, and whether the effects are consistent across multiple substrate contexts.
+  - **Why it matters** Without quantitative detail, the reader cannot assess the biological significance of the observed contributions. A domain that contributes 10% of activity versus one that contributes 90% has very different implications for mechanism and for therapeutic targeting.
+  - **Resolution test** Provide quantitative activity and binding data for full-length DNMT1 versus deletion constructs, including replicate numbers, error estimates, and statistical tests. Report fold-changes and confidence intervals for each domain deletion.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Interpretive rigor
+  - **Claim pointer** The claim that the RFTS contribution is consistent with autoinhibitory function, engagement with DNA, and possible facilitation of processivity
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract bundles three distinct mechanistic interpretations into a single statement. Autoinhibition, DNA engagement, and processivity facilitation are conceptually different functions that would require distinct experimental evidence. The phrase "possible facilitation of processivity" is explicitly speculative, yet it is presented alongside more definitive claims without clear differentiation of confidence levels.
+  - **Why it matters** Overinterpretation of domain functions can mislead the field, particularly if the processivity claim is later cited without appropriate caveats. The distinction between direct DNA engagement and indirect effects on activity is critical for mechanistic models.
+  - **Resolution test** Provide separate experiments that directly test each proposed function. For autoinhibition, show relief of inhibition upon RFTS deletion. For DNA engagement, show direct binding data. For processivity, show processivity assays with defined substrates and single-turnover or multiple-turnover analyses.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scope of conclusion
+  - **Claim pointer** The claim that the number and spacing of adjacent hemi-methylated CpG sites have a modest effect on activity within a two-fold range
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract reports a two-fold range of activity modulation, but it is unclear how many substrate configurations were tested, whether the effect is monotonic with spacing, and whether the two-fold range is consistent across different DNMT1 constructs or only for the full-length enzyme.
+  - **Why it matters** The interpretation of "modest" depends on the dynamic range of the assay and the biological context. A two-fold effect could be functionally significant in a cellular setting where methylation levels are tightly regulated, or it could be within experimental noise.
+  - **Resolution test** Report the full matrix of substrate configurations tested, the activity values for each, and the statistical comparison across conditions. Clarify whether the two-fold range is observed for all constructs or only for specific ones.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "contribute to DNA binding and methylation activity" is vague. It does not specify whether the contributions are to binding affinity, catalytic rate, or both, and whether they are independent or coupled.
+  - **Required correction** Specify the kinetic and binding parameters measured, such as Km, kcat, or Kd, and state which parameters are affected by each domain deletion.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract context
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not mention whether the experiments were performed with human DNMT1 purified from a recombinant source, and whether post-translational modifications were present, which could affect domain function.
+  - **Required correction** Add a sentence in the abstract or methods indicating the protein source and any relevant modifications or lack thereof.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** Use of "processivity"
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "processivity" is used without definition. In the context of a methyltransferase, processivity could mean multiple methylation events per binding event, or movement along DNA. The intended meaning should be clarified.
+  - **Required correction** Define processivity in the context of this assay, and specify the experimental approach used to measure it.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the abstract does not provide sufficient quantitative or mechanistic evidence to support the central claims. The lack of methods and data prevents verification of the experimental approach and the robustness of the findings.
+- **Assessment against Nature-style criteria** 
+  - Originality: The work addresses a known question but may offer new mechanistic detail. The originality cannot be fully assessed from the abstract alone.
+  - Scientific importance: The topic is important for understanding maintenance methylation and its dysregulation in disease. The potential importance is high if the claims are well supported.
+  - Interdisciplinary readership: The findings would appeal to biochemists, molecular biologists, and cancer researchers. The abstract is written in a way that is accessible to a broad biological audience.
+  - Technical soundness: Cannot be evaluated from the abstract. No methods, controls, or statistical analyses are visible.
+  - Readability for nonspecialists: The abstract is clear and well structured, with appropriate context for readers outside the immediate field.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents plausible hypotheses and preliminary findings, but the absence of data, methods, and statistical detail precludes a supportive recommendation. The authors should provide the full manuscript with quantitative results and direct tests of the proposed mechanisms.
+
+## Risk / unsupported claims
+- The claim that the IDR and RFTS contribute to DNA binding and methylation activity is unsupported without quantitative data.
+- The claim that the RFTS contribution is consistent with autoinhibition, DNA engagement, and possible processivity facilitation is unsupported and conflates distinct mechanistic interpretations.
+- The claim that CpG site spacing has a modest effect within a two-fold range is unverifiable without the substrate matrix and statistical comparisons.
+- The overall conclusion that N-terminal regulatory domains are functionally important for DNMT1 activity is plausible but not established from the abstract alone.

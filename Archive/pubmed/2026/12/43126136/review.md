@@ -1,0 +1,90 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no access to figures, tables, methods, or supplementary materials
+- **Shared manuscript claim summary** The authors present a single-cell multi-omic atlas of human lung development (PCW 12 to 23) capturing chromatin accessibility and transcriptome from the same cells. They report 44 cell clusters, 581,745 candidate cis-regulatory elements, 121,486 peak-to-gene linkages, trajectory and convolutional neural network (CNN) analyses of regulatory programs, identification of vascular smooth muscle subpopulations with niche-specific signaling, regulatory modules for surfactant production, and prioritization of disease-associated variants with nominated transcription factors.
+- **Visible evidence base** Abstract text only; no quantitative validation, methodological details, or data availability statements are provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, methods section, supplementary data, statistical details, and any validation experiments
+
+## Reviewer
+- **Overall assessment** The abstract describes a potentially valuable resource for the study of human lung development. The combination of chromatin accessibility and transcriptome from the same single cells across a developmental time course is technically ambitious and could provide significant insight into gene regulatory mechanisms. However, the abstract alone does not provide sufficient evidence to evaluate the robustness of the claims. Key methodological details, validation metrics, and biological interpretations are not accessible. The claim of "cellular and nucleotide precision" is strong and would require substantial evidence to support. The identification of vascular smooth muscle subpopulations and surfactant regulatory modules are interesting but their significance cannot be assessed without data. The variant prioritization and transcription factor nomination are potentially clinically relevant but lack context. Overall, the work appears promising but the case is not established from the abstract alone.
+- **Who would be interested in the results, and why** Developmental biologists studying organogenesis, particularly lung development; researchers in gene regulation and chromatin biology; computational biologists developing single-cell multi-omic methods; clinicians and geneticists interested in pulmonary disease variants; and those studying vascular development and alveolar biology. The atlas could serve as a reference for future studies on lung development and disease.
+- **Major strengths** The simultaneous capture of chromatin accessibility and transcriptome from the same cells is a technical strength. The developmental window (PCW 12 to 23) covers key stages of lung maturation. The scale of the data (44 clusters, hundreds of thousands of regulatory elements) suggests a comprehensive resource. The integration of trajectory analysis, interpretable CNN models, and disease variant prioritization indicates a multi-faceted analytical approach.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that the atlas captures both chromatin accessibility and transcriptome from each cell across PCW 12 to 23
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not provide any information on the number of cells sequenced, the quality control metrics, the platform used, or the validation of the multi-omic capture efficiency. Without these details, it is impossible to assess whether the data quality supports the downstream analyses.
+  - **Why it matters** The core value of the resource depends on the reliability of the simultaneous measurement. If the multi-omic capture is inefficient or biased, all downstream claims about regulatory linkages and cell states could be compromised.
+  - **Resolution test** Provide cell counts, quality metrics (e.g., fraction of reads in peaks, gene detection rates), and a demonstration that the chromatin and transcriptome data are concordant across cell types.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The identification of 581,745 candidate cis-regulatory elements and 121,486 non-redundant peak-to-gene linkages
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not describe the criteria used to define candidate elements or peak-to-gene linkages. The number of linkages is unusually high, and without a clear definition of "non-redundant" and the method for linking peaks to genes (e.g., correlation, co-accessibility, CRISPR validation), the biological relevance is unclear.
+  - **Why it matters** Overly permissive linkage definitions can produce false positives, undermining the utility of the resource for regulatory inference. The field requires clear standards for such annotations.
+  - **Resolution test** Specify the computational methods, thresholds, and any experimental validation (e.g., CRISPR or reporter assays) for a subset of linkages.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** The identification of distinct vascular smooth muscle subpopulations with unique spatial associations and reciprocal signaling
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims distinct subpopulations and reciprocal signaling but provides no details on how these were defined, what markers distinguish them, or how spatial associations were determined. The term "reciprocal signaling" implies a functional interaction that requires experimental support.
+  - **Why it matters** This is a potentially novel finding, but without evidence, it remains an assertion. The significance for lung vascular biology depends on the robustness of the subpopulation definition and the signaling inference.
+  - **Resolution test** Provide marker genes, validation of subpopulation identity (e.g., immunostaining or spatial transcriptomics), and functional assays or ligand-receptor analysis to support reciprocal signaling.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The use of interpretable cell type-specific convolutional neural network models to identify regulatory programs
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not describe the CNN architecture, training data, or how interpretability was achieved. It is unclear whether the models were validated against known regulatory programs or whether they provide new insights beyond standard trajectory analysis.
+  - **Why it matters** The claim of identifying regulatory programs driving developmental transitions is central to the paper's contribution. Without details on model performance and validation, the results cannot be evaluated.
+  - **Resolution test** Describe the model, training and test sets, performance metrics, and a comparison to existing methods or known regulatory mechanisms.
+  - **Concern ID** R1-M5
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** The prioritization of variants associated with pulmonary diseases and nomination of disrupted transcription factors
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not specify which diseases, how variants were prioritized, or how transcription factors were nominated. The link between the atlas and disease variants requires a clear statistical framework and functional interpretation.
+  - **Why it matters** This claim has potential clinical relevance, but without details, it is not possible to assess whether the prioritization is robust or whether the nominated transcription factors are credible.
+  - **Resolution test** Specify the diseases, the variant-to-function approach, statistical thresholds, and any experimental validation of transcription factor disruption.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "pulmogenesis" is used, which is less common than "pulmonary organogenesis" or "lung development." This may reduce accessibility for a broader audience.
+  - **Required correction** Consider using "lung development" or "pulmonary organogenesis" in the abstract for clarity.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Claim of "cellular and nucleotide precision"
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "cellular and nucleotide precision" is vague and could be interpreted as overclaiming. It is unclear what specific resolution is meant.
+  - **Required correction** Clarify what is meant by "precision" and provide specific metrics (e.g., single-cell resolution, base-pair resolution of regulatory elements).
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Number of cell clusters
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states 44 distinct developing cell clusters but does not indicate whether these include all major lung cell types or whether some are rare or novel.
+  - **Required correction** Provide a list of major cell types and note any novel or unexpected clusters.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3, R1-M4, R1-M5. The abstract does not provide sufficient methodological detail or validation to support the central claims. Without access to the full manuscript, the technical soundness cannot be confirmed.
+- **Assessment against Nature-style criteria** Originality: The concept of a single-cell multi-omic atlas of human lung development is not entirely novel, as similar atlases exist for other organs, but the specific focus on lung and the integration of multiple analytical approaches may offer new insights. Scientific importance: The potential to uncover regulatory mechanisms in lung development and disease is high, but the importance is not fully demonstrated in the abstract. Interdisciplinary readership: The work could appeal to developmental biologists, computational biologists, and clinicians, but the abstract is written in a way that may be dense for nonspecialists. Technical soundness: Cannot be assessed from the abstract; the lack of methodological detail is a major limitation. Readability for nonspecialists: The abstract is concise but uses jargon that may limit accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a potentially valuable resource, but the lack of methodological detail and validation means the claims cannot be evaluated. A full review of the manuscript would be required to determine whether the technical concerns are resolved.
+
+## Risk / unsupported claims
+- The claim of "cellular and nucleotide precision" is unsupported without specific metrics.
+- The identification of 581,745 candidate cis-regulatory elements and 121,486 peak-to-gene linkages is unverifiable without criteria and validation.
+- The existence of distinct vascular smooth muscle subpopulations with reciprocal signaling is unsupported without marker or functional data.
+- The regulatory modules for surfactant production are not described in sufficient detail to assess.
+- The prioritization of disease-associated variants and nomination of transcription factors is unverifiable without disease specification and statistical framework.
+- The overall claim that the atlas reveals gene-regulatory architecture "with cellular and nucleotide precision" is not supported by the abstract alone.

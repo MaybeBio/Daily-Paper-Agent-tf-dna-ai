@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.30.769980",
+  "title": "CreatiPhage-1.6: Scaling an autoregressive DNA language model for bacteriophages",
+  "authors": "Hao Ding; Nannan Wu; Tianyi Qiu",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 3,
+  "one_liner_zh": "该文开发噬菌体DNA语言模型，聚焦基因组序列生成与结构预测，未涉及蛋白质-DNA互作或TF-DNA结合机制，仅方法上对核酸大模型有间接参考价值。",
+  "abstract": "We present CreatiPhage-1.6, a 299.06M-parameter autoregressive DNA language model for bacterio-phages pretrained exclusively on 918,726 viral records spanning 39.90 billion bases. Built on the stabilized training recipe of CreatiPhage-1.5, CreatiPhage-1.6 expands the backbone to 16 layers and hidden width 1,024 over 43,562 training steps. On 7,500 held-out phage genomes, CreatiPhage-1.6 lowers test perplexity to 2.7939, improving over CreatiPhage-1.5 (2.9753), CreatiPhage-1 (3.3550), megaDNA (3.5491), and the 7B-parameter Evo 1 model (2.9628), and approaching Evo 2 7B (2.7412) with 4% of its parameters. Despite never seeing bacterial genomes during pretraining, frozen embeddings from CreatiPhage-1.6 improve over CreatiPhage-1.5 on E. coli infA fitness (Spearman ρ = 0.7873), Ryu (0.6349), and DH10B (0.6758), reach 0.9960 AUROC on three-domain classification, and exceed Evo 2 7B on three of four bacterial translation-efficiency benchmarks. Across 1,024 de novo generated sequences, CreatiPhage-1.6 raises median ESMFold marker pLDDT from 36.06 to 52.12, raises Phold functional coverage from 7.18% to 10.81%, and recovers 109 High-quality and 316 Medium-quality CheckV records. Canonical co-directional terminase–portal–major head packaging modules (≤ 20 kb) appear in 103 sequences (versus 72 for CreatiPhage-1.5 and one for CreatiPhage-1), and a generated major head protein (mean pLDDT 84.27) aligns across 92.2% of the experimental bacteriophage Chi capsid structure (TM-score 0.809 / 0.834, RMSD 2.50 Å, 34.0% sequence identity).",
+  "abstract_zh": "我们提出CreatiPhage-1.6，一个299.06M参数的噬菌体自回归DNA语言模型，仅在918,726条病毒记录（涵盖399亿个碱基）上预训练。基于CreatiPhage-1.5的稳定训练方案，CreatiPhage-1.6将骨干网络扩展至16层，隐藏宽度1,024，训练步数43,562。在7,500个留出的噬菌体基因组上，CreatiPhage-1.6将测试困惑度降至2.7939，优于CreatiPhage-1.5（2.9753）、CreatiPhage-1（3.3550）、megaDNA（3.5491）以及7B参数的Evo 1模型（2.9628），并以4%的参数接近Evo 2 7B（2.7412）。尽管在预训练期间从未见过细菌基因组，CreatiPhage-1.6的冻结嵌入在大肠杆菌infA适应性（Spearman ρ = 0.7873）、Ryu（0.6349）和DH10B（0.6758）上优于CreatiPhage-1.5，在三域分类上达到0.9960 AUROC，并在四个细菌翻译效率基准中的三个上超过Evo 2 7B。在1,024条从头生成的序列中，CreatiPhage-1.6将中位ESMFold标记pLDDT从36.06提升至52.12，将Phold功能覆盖率从7.18%提升至10.81%，并恢复109条高质量和316条中等质量的CheckV记录。典型的同向末端酶-门户蛋白-主要头部包装模块（≤ 20 kb）出现在103条序列中（相比之下，CreatiPhage-1.5为72条，CreatiPhage-1为1条），生成的主要头部蛋白（平均pLDDT 84.27）与实验性噬菌体Chi衣壳结构的92.2%对齐（TM-score 0.809 / 0.834，RMSD 2.50 Å，序列同一性34.0%）。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769980",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.30.769980",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.30.769980/index.html"
+}

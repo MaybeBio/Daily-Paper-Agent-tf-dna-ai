@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43114432",
+  "title": "Machine learning-based definition of cellular senescence reveals pro-senescence potential implications in lung adenocarcinoma.",
+  "authors": "Ma, Lifei; Li, Huiyang; Li, Yiling; Lin, Zhi-Ai; Li, Jia-Qi; Zhang, Yu-Zi; Zhang, Peng; Yao, Zehao; Li, Jialing; Xiong, Min; Cao, Yinghao; Li, Ruidong; Yang, Chen; Tang, Xiaoqiang; Chen, Minjiang; Wang, He-Ping; Zheng, Wenjie; Yang, Jing; Wang, Xiaoyue; Wei, Gong-Hong; Wang, Xiaoman; Chen, Hou-Zao",
+  "journal": "Genome medicine",
+  "published_date": "2026-12-01",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 3,
+  "one_liner_zh": "该文用机器学习定义细胞衰老并预测肺腺癌预后，虽涉及转录因子FOSB但非蛋白质-DNA互作建模，方法为转录组学而非AI/物理模拟结合建模，与本课题关联弱。",
+  "abstract": "BACKGROUND: Despite growing evidence implicating cellular senescence in tumor progression, methodological challenges in objectively quantifying senescent cell burden across cancer types continue to limit mechanistic studies and clinical translation. METHODS: To establish a robust quantification framework, we curated a comprehensive compendium of 888 transcriptomic profiles spanning diverse cell types and senescence-inducing conditions. Following rigorous normalization and batch-effect correction, the Boruta algorithm was employed to derive a stable consensus cellular senescence-related gene signature (CSGS). By benchmarking ten machine learning algorithms within a rigorous cross-validation framework, we developed the Predictive Cellular Senescence Model (PreCSenM), which integrates the CSGS to compute a continuous cellular senescence (CS) score as a standardized metric for senescence level. RESULTS: Benchmarking analyses demonstrated that PreCSenM achieves robust and consistent performance, providing more reliable prediction of senescent states than existing methods across both normal and cancer transcriptomic datasets. In lung adenocarcinoma (LUAD), PreCSenM identified the CS score as a robust predictor of clinical outcomes. Multi-omics analyses further revealed that higher CS levels correlate with greater genomic stability and enhanced immune-related features, aligning with clinical observations. Notably, drug discovery using PreCSenM identified histone deacetylase inhibitors (HDACis) as potent inducers of CS in LUAD. Transcriptional and epigenetic profiling of HDACi-treated cells pinpointed FOSB as a core transcription factor driving CS, and FOSB knockdown reduced HDACi-induced senescence. CONCLUSIONS: Our study establishes PreCSenM as a multidimensional senescence quantification tool, bridging computational prediction with clinical relevance and mechanistic validation to enable senescence-directed therapies in precision oncology. A user-accessible web portal for PreCSenM is available at http://precsenm.bmicc.org/ .",
+  "abstract_zh": "背景：尽管越来越多的证据表明细胞衰老在肿瘤进展中发挥作用，但在客观量化不同癌症类型中衰老细胞负荷方面的方法学挑战，持续限制了机制研究和临床转化。方法：为建立稳健的量化框架，我们整理了一个包含888个转录组谱的综合数据集，涵盖多种细胞类型和衰老诱导条件。经过严格的归一化和批次效应校正，采用Boruta算法推导出稳定的共识细胞衰老相关基因特征（CSGS）。通过在严格的交叉验证框架内对十种机器学习算法进行基准测试，我们开发了预测性细胞衰老模型（PreCSenM），该模型整合CSGS以计算连续的细胞衰老（CS）评分，作为衰老水平的标准化指标。结果：基准分析表明，PreCSenM实现了稳健且一致的性能，在正常和癌症转录组数据集中，相比现有方法能更可靠地预测衰老状态。在肺腺癌（LUAD）中，PreCSenM将CS评分识别为临床结局的稳健预测因子。多组学分析进一步揭示，较高的CS水平与更大的基因组稳定性和增强的免疫相关特征相关，这与临床观察一致。值得注意的是，使用PreCSenM进行的药物发现将组蛋白去乙酰化酶抑制剂（HDACis）识别为LUAD中CS的强效诱导剂。对HDACi处理细胞的转录和表观遗传谱分析，将FOSB定位为驱动CS的核心转录因子，且FOSB敲低减少了HDACi诱导的衰老。结论：我们的研究将PreCSenM确立为多维衰老量化工具，桥接计算预测与临床相关性和机制验证，以实现精准肿瘤学中的衰老导向治疗。PreCSenM的用户可访问网络门户位于 http://precsenm.bmicc.org/ 。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43114432/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43114432/",
+  "paper_page_path": "papers/pubmed/43114432/index.html"
+}

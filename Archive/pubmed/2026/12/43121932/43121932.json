@@ -1,0 +1,269 @@
+{
+  "identity": {
+    "pmid": "43121932",
+    "doi": "10.2147/JIR.S634051",
+    "title": "Single-Cell RNA Sequencing Integrated with Machine Learning Identifies CTSD, ELANE, and FCGR1A as Experimentally Validated Candidate Shared Biomarkers Associated with Tuberculosis and Diabetes Mellitus."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Tuberculosis (TB) and diabetes mellitus (DM) frequently coexist and mutually exacerbate immune dysregulation and metabolic disturbance. However, diagnostic biomarkers specifically associated with TB-DM comorbidity remain insufficiently defined. This study aimed to identify candidate shared immune-related biomarkers associated with TB and DM and to explore their expression patterns and potential immunoregulatory relevance. METHODS: Gene expression profiles from the Gene Expression Omnibus (GEO) were analyzed using differentially expression gene (DEGs) and functional enrichment. Immune-related genes (IRGs) overlapping with shared DEGs were screened. The LASSO and SVM-RFE models were utilized to identify candidate biomarkers. Diagnostic performance was evaluated using nomograms, calibration curves, decision curve analysis (DCA), and receiver operating characteristic (ROC) curves in the training cohorts. External GEO datasets and Quantitative real-time PCR (qPCR) were used to examine expression trends. Single-cell RNA sequencing (scRNA-seq) datasets were analyzed separately for DM and TB to characterize cell-type-specific expression. A lncRNA-miRNAs-mRNAs,-transcription factors (TF) regulatory network was constructed based on predicted interactions. RESULTS: A total of 68 shared DEGs were identified between DM and TB datasets. Machine learning models integrating 14 IRGs identified FCN1, CTSD, ELANE, and FCGR1A as candidate biomarkers. These genes were significantly upregulated in disease groups across multiple datasets, although FCN1 showed inconsistent expression and was excluded. In the training cohorts, the diagnostic model yielded AUC values exceeding 0.9 for DM and TB separately. qPCR validation in clinical samples confirmed that CTSD, ELANE, and FCGR1A were elevated in TB, DM, and especially TB-DM groups. scRNA-seq analysis showed cell-type-specific expression in macrophages, CD14+ monocytes, alveolar macrophages, and monocytes. The constructed lncRNA-miRNA-mRNA-TF network was predictive and requires experimental validation. CONCLUSION: CTSD, ELANE, and FCGR1A were identified as candidate shared biomarkers associated with TB and DM and showed elevated expression in an experimentally evaluated TB-DM cohort. However, the diagnostic model was derived mainly from separate TB and DM training cohorts, and the current findings do not establish a validated TB-DM-specific diagnostic test or causal mechanisms. Independent prospective, multicenter TB-DM-specific cohorts studies and functional experiments are required before clinical translation.",
+    "keywords": [
+      "biomarker",
+      "core immune-related gene",
+      "diabetes mellitus",
+      "transcriptional signature",
+      "tuberculosis"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhen, Junfeng",
+        "Zhang, Peize",
+        "Lin, Jingyan",
+        "Yan, Yaru",
+        "Yang, Qianting",
+        "Deng, Guofang"
+      ],
+      "short_names": [
+        "Zhen J",
+        "Zhang P",
+        "Lin J",
+        "Yan Y",
+        "Yang Q",
+        "Deng G"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-4023-0228",
+        "ORCID: 0000-0003-2479-3327"
+      ],
+      "affiliations": [
+        "Department of Pulmonary Medicine and Tuberculosis, National Clinical Research Center for Infectious and Communicable Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China.",
+        "Department of Pulmonary Medicine and Tuberculosis, National Clinical Research Center for Infectious and Communicable Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China.",
+        "Institute for Hepatology, National Clinical Research Center for Infectious Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China.",
+        "Department of Pulmonary Medicine and Tuberculosis, National Clinical Research Center for Infectious and Communicable Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China.",
+        "Institute for Hepatology, National Clinical Research Center for Infectious Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China.",
+        "Department of Pulmonary Medicine and Tuberculosis, National Clinical Research Center for Infectious and Communicable Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhen, Junfeng",
+        "short_name": "Zhen J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pulmonary Medicine and Tuberculosis, National Clinical Research Center for Infectious and Communicable Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Peize",
+        "short_name": "Zhang P",
+        "identifiers": [
+          "0000-0002-4023-0228"
+        ],
+        "affiliations": [
+          "Department of Pulmonary Medicine and Tuberculosis, National Clinical Research Center for Infectious and Communicable Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China."
+        ]
+      },
+      {
+        "full_name": "Lin, Jingyan",
+        "short_name": "Lin J",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Hepatology, National Clinical Research Center for Infectious Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China."
+        ]
+      },
+      {
+        "full_name": "Yan, Yaru",
+        "short_name": "Yan Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pulmonary Medicine and Tuberculosis, National Clinical Research Center for Infectious and Communicable Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China."
+        ]
+      },
+      {
+        "full_name": "Yang, Qianting",
+        "short_name": "Yang Q",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Hepatology, National Clinical Research Center for Infectious Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China."
+        ]
+      },
+      {
+        "full_name": "Deng, Guofang",
+        "short_name": "Deng G",
+        "identifiers": [
+          "0000-0003-2479-3327"
+        ],
+        "affiliations": [
+          "Department of Pulmonary Medicine and Tuberculosis, National Clinical Research Center for Infectious and Communicable Disease, Shenzhen Third People's Hospital, Shenzhen, Guangdong Province, 518112, People's Republic of China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of inflammation research"
+    ],
+    "journal_abbrev": [
+      "J Inflamm Res"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/02 11:33",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43121932",
+      "42431430",
+      "42024670",
+      "41102315",
+      "41388523",
+      "42708302",
+      "41872824",
+      "41665627",
+      "42326009",
+      "41836445",
+      "42706545",
+      "41405396",
+      "42642681",
+      "38166541",
+      "40969769",
+      "42871134",
+      "42981373",
+      "39375405",
+      "42974441",
+      "40284755",
+      "42741539",
+      "40374840",
+      "39509434",
+      "41044520",
+      "39923303",
+      "41200172",
+      "42564306",
+      "43080818",
+      "42938378",
+      "42292364",
+      "42088521",
+      "42123445",
+      "41583468",
+      "41858783",
+      "42429909",
+      "39142001",
+      "42269031",
+      "41219826",
+      "41611834",
+      "39697326",
+      "41706232",
+      "42246038",
+      "42329418",
+      "41291841",
+      "42873341",
+      "42836580",
+      "40830558",
+      "41080564",
+      "42856839",
+      "42579704",
+      "41052072",
+      "42004467",
+      "42352882",
+      "40936758",
+      "43115242",
+      "42099592",
+      "39840076",
+      "42059276",
+      "43054912",
+      "43037860",
+      "41233664",
+      "41367897",
+      "41787525",
+      "40276515",
+      "42634547",
+      "41220724",
+      "40328901",
+      "40524207",
+      "43088543",
+      "42123756",
+      "42558367",
+      "42292668",
+      "42313235",
+      "41816342",
+      "38169604",
+      "37732314",
+      "41424060",
+      "39054612",
+      "41081092",
+      "42351682",
+      "40374866",
+      "37205113",
+      "42568110",
+      "41480144",
+      "42327749",
+      "42985952",
+      "42530267",
+      "42949442",
+      "41415264",
+      "39072329",
+      "41637423",
+      "42502801",
+      "41988156",
+      "41432483",
+      "42434863",
+      "40350654",
+      "41432807",
+      "41583295",
+      "39559355",
+      "42736823"
+    ],
+    "review": [
+      "43121932",
+      "41665627"
+    ],
+    "pmc": [
+      "13821115"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43121932/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD14-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-486",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.2147/JIR.S634051",
+        "provider": "Dove Medical Press",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

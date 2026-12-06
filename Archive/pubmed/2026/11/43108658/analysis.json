@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43108658",
+  "title": "Integrated Multi-Omics Combined With Machine Learning Analysis Identifies SRGN, LITAF, CXCR4, and PSMB9 as Key Biomarkers for Rheumatoid Arthritis Diagnosis.",
+  "authors": "Sun, Qidi; Liang, Huiming; Yang, Lu; Zhou, Haiyan; Zhang, Lingyu; Peng, Mingming; Liu, Zhigang; Shang, Ziyun; Li, Ji; Sun, Sipeng; Liu, Guangning; Du, Haifang",
+  "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+  "published_date": "2026-11-30",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 0,
+  "one_liner_zh": "该研究利用多组学与机器学习筛选类风湿关节炎诊断生物标志物，核心是疾病基因表达与遗传因果分析，不涉及蛋白质-DNA互作或TF-DNA结合建模，与本课题无关。",
+  "abstract": "Rheumatoid arthritis (RA) is a complex autoimmune disease with persistent synovial inflammation and significant genetic heritability, yet its pathogenesis remains incompletely understood. This study integrated single-cell RNA sequencing (scRNA-seq), bulk transcriptomics, machine learning (ML), and Mendelian randomization (MR) to identify key biomarkers and elucidate RA mechanisms from both transcriptional and genetic perspectives. Four bulk transcriptomic datasets (259 RA, 40 controls) and scRNA-seq data from synovial tissues (3 RA, 3 osteoarthritis) were integrated. Differential expression, ssGSEA, WGCNA, 12 ML algorithm combinations, SHAP analysis, and consensus clustering were sequentially performed. Two-sample MR analyses using cis-eQTL data from eQTLGen and RA genome-wide association studies (GWAS) summary statistics validated causal relationships between key genes and RA. In vivo validation employed immunohistochemistry, ELISA, and Micro-CT in collagen-induced arthritis (CIA) mice. scRNA-seq identified 26 subclusters (9 cell types), with T cells and macrophages markedly increased in RA. Fifty core candidate genes were screened; the RF-XGBoost model (AUC = 1.000 training, 0.899 validation) with SHAP identified SRGN, LITAF, CXCR4, and PSMB9 as key genes. MR confirmed significant causal associations between genetically predicted expression of these genes and RA susceptibility, with no heterogeneity or horizontal pleiotropy. Consensus clustering stratified patients into two molecular subtypes (C1 and C2) with distinct immune infiltration, C1 showing more active infiltration. In CIA mice, all four proteins were significantly upregulated and correlated with joint inflammation and bone destruction. SRGN, LITAF, CXCR4, PSMB9 are novel diagnostic targets. By combining a multi-omics strategy with two-sample Mendelian Randomization analyses based on eQTL SNPs, our approach clarifies RA heterogeneity and immune remodeling from the dual dimensions of transcriptomic relevance and genetic causality, providing a basis for personalized treatment and genetically-informed precision intervention.",
+  "abstract_zh": "类风湿关节炎（rheumatoid arthritis, RA）是一种复杂的自身免疫性疾病，以持续性滑膜炎症和显著遗传易感性为特征，但其发病机制尚未完全阐明。本研究整合了单细胞RNA测序（single-cell RNA sequencing, scRNA-seq）、批量转录组学、机器学习（machine learning, ML）和孟德尔随机化（Mendelian randomization, MR），从转录和遗传两个角度识别关键生物标志物并阐明RA机制。整合了四个批量转录组数据集（259例RA，40例对照）和滑膜组织的scRNA-seq数据（3例RA，3例骨关节炎）。依次进行了差异表达分析、ssGSEA、WGCNA、12种ML算法组合、SHAP分析和共识聚类。利用eQTLGen的cis-eQTL数据和RA全基因组关联研究（genome-wide association studies, GWAS）汇总统计进行双样本MR分析，验证了关键基因与RA之间的因果关系。体内验证采用胶原诱导关节炎（collagen-induced arthritis, CIA）小鼠模型中的免疫组化、ELISA和Micro-CT。scRNA-seq识别出26个亚簇（9种细胞类型），其中T细胞和巨噬细胞在RA中显著增加。筛选出50个核心候选基因；RF-XGBoost模型（训练集AUC = 1.000，验证集AUC = 0.899）结合SHAP识别出SRGN、LITAF、CXCR4和PSMB9为关键基因。MR证实这些基因的遗传预测表达与RA易感性之间存在显著因果关联，且无异质性或水平多效性。共识聚类将患者分为两个分子亚型（C1和C2），具有不同的免疫浸润特征，C1显示更活跃的浸润。在CIA小鼠中，所有四种蛋白均显著上调，并与关节炎症和骨破坏相关。SRGN、LITAF、CXCR4、PSMB9是新型诊断靶点。通过将多组学策略与基于eQTL SNP的双样本孟德尔随机化分析相结合，我们的方法从转录组相关性和遗传因果性的双重维度阐明了RA异质性和免疫重塑，为个性化治疗和基于遗传信息的精准干预提供了基础。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43108658/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108658/",
+  "paper_page_path": "papers/pubmed/43108658/index.html"
+}

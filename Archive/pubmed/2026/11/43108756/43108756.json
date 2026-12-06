@@ -1,0 +1,226 @@
+{
+  "identity": {
+    "pmid": "43108756",
+    "doi": "10.1093/bioinformatics/btag892",
+    "title": "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings."
+  },
+  "content": {
+    "abstract": "MOTIVATION: The human genome is partitioned into topologically associating domains (TADs), whose boundary disruption is associated with cancer, neurological, and developmental disorders. Current methods for TAD boundary detection from Hi-C contact maps are limited to 1 kb-10 kb resolution, whereas epigenomic profiling technologies such as ChIP-seq capture functional DNA loci at 100-200 bp. We hypothesize that the patterns of epigenomic signals associated with regions in proximity to TAD boundaries can serve as embeddings for these genomic regions, defining their similarity. These embeddings, along with their positional relationships, can be effectively modeled using deep learning to achieve more precise boundary prediction. RESULTS: We present EpiTADformer, a Transformer-based model that takes as input the transcriptional and histone modification signals of neighboring regions centered around TAD boundaries. We demonstrate that EpiTADformer outperforms feed-forward neural network, convolutional neural network (CNN), bidirectional long short-term memory (BiLSTM) network architectures, and established TAD calling methods. We prioritized transcription factors most attentive to TAD boundaries and determined Zinc Finger (Zf), the E26 transformation-specific (ETS), and the Basic Leucine Zipper (bZIP) motifs as defining boundary features. We uncovered previously unrecognized roles for ZZZ3 and UBTF in establishing TAD boundaries. These findings highlight epigenomic region embeddings and their positional relationships as a powerful framework for refining the epigenomic language of TAD domains and 3D genome organization. AVAILABILITY AND IMPLEMENTATION: Code and data are available at https://github.com/dozmorovlab/EpiTADformer and Zenodo https://doi.org/10.5281/zenodo.20439670. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Nguyen, My",
+        "Tang, Shaojun",
+        "McClay, Joseph L",
+        "Harrell, J Chuck",
+        "Dozmorov, Mikhail G"
+      ],
+      "short_names": [
+        "Nguyen M",
+        "Tang S",
+        "McClay JL",
+        "Harrell JC",
+        "Dozmorov MG"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Biostatistics, Virginia Commonwealth University, Richmond, VA, 23298, USA.",
+        "Department of Biostatistics, Virginia Commonwealth University, Richmond, VA, 23298, USA.",
+        "Department of Pharmacotherapy and Outcomes Science, Virginia Commonwealth University, Richmond, VA, 23298, USA.",
+        "Department of Pathology, Virginia Commonwealth University, Richmond, VA, 23284, USA.",
+        "Massey Comprehensive Cancer Center, Virginia Commonwealth University, Richmond, VA 23298, USA.",
+        "Department of Biostatistics, Virginia Commonwealth University, Richmond, VA, 23298, USA.",
+        "Department of Pathology, Virginia Commonwealth University, Richmond, VA, 23284, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Nguyen, My",
+        "short_name": "Nguyen M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biostatistics, Virginia Commonwealth University, Richmond, VA, 23298, USA."
+        ]
+      },
+      {
+        "full_name": "Tang, Shaojun",
+        "short_name": "Tang S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biostatistics, Virginia Commonwealth University, Richmond, VA, 23298, USA."
+        ]
+      },
+      {
+        "full_name": "McClay, Joseph L",
+        "short_name": "McClay JL",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacotherapy and Outcomes Science, Virginia Commonwealth University, Richmond, VA, 23298, USA."
+        ]
+      },
+      {
+        "full_name": "Harrell, J Chuck",
+        "short_name": "Harrell JC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pathology, Virginia Commonwealth University, Richmond, VA, 23284, USA.",
+          "Massey Comprehensive Cancer Center, Virginia Commonwealth University, Richmond, VA 23298, USA."
+        ]
+      },
+      {
+        "full_name": "Dozmorov, Mikhail G",
+        "short_name": "Dozmorov MG",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biostatistics, Virginia Commonwealth University, Richmond, VA, 23298, USA.",
+          "Department of Pathology, Virginia Commonwealth University, Richmond, VA, 23284, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics (Oxford, England)"
+    ],
+    "journal_abbrev": [
+      "Bioinformatics"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/30 05:32",
+    "fetched_at": "2026-12-06 12:50:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43108756",
+      "40131313",
+      "42106409",
+      "42969852",
+      "31881832",
+      "34741515",
+      "31049567",
+      "33545030",
+      "35413815",
+      "41579554",
+      "33866359",
+      "34415530",
+      "34093998",
+      "42475469",
+      "40063813",
+      "38449288",
+      "29137603",
+      "41446082",
+      "42602395",
+      "39457417",
+      "39999165",
+      "32689928",
+      "35104223",
+      "35741810",
+      "28742097",
+      "41366351",
+      "36482308",
+      "26315910",
+      "38935071",
+      "41983545",
+      "42990398",
+      "42805324",
+      "37139561",
+      "37822562",
+      "40235997",
+      "40796890",
+      "38062027",
+      "36894325",
+      "33284803",
+      "36945527",
+      "38495565",
+      "35181793",
+      "36531953",
+      "28060558",
+      "39093600",
+      "41803713",
+      "37081156",
+      "36609218",
+      "39545685",
+      "41875404",
+      "43060517",
+      "31742318",
+      "39724385",
+      "41415375",
+      "37280678",
+      "36003143",
+      "28977568",
+      "34252966",
+      "32252545",
+      "39283464",
+      "39727192",
+      "33381833",
+      "27706140",
+      "34311045",
+      "39394698",
+      "35328034",
+      "37279476",
+      "27318199",
+      "35867573",
+      "30535005",
+      "42602397",
+      "42468531",
+      "38213897",
+      "36534827",
+      "29273679",
+      "39222712",
+      "32782014",
+      "29048467",
+      "41726976",
+      "40764590",
+      "34252960",
+      "40662815",
+      "29416042",
+      "40866611",
+      "43108472",
+      "42893948",
+      "40845158",
+      "35274679",
+      "35236295",
+      "27307607",
+      "32000688",
+      "37084258",
+      "42068378",
+      "40390127",
+      "35929807",
+      "36147659",
+      "40097199",
+      "38932542",
+      "36650052",
+      "37890420"
+    ],
+    "review": [
+      "43108756",
+      "28060558"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btag892",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43137294",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+  "authors": "Robertson, Abigail; Jones, Brianna; Sen, Arko",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "published_date": "2026-12-04",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 5,
+  "one_liner_zh": "该文利用单细胞多组学与深度学习模型预测非编码变异对染色质可及性和转录因子结合的影响，虽聚焦阿尔茨海默病调控机制，但涉及TF-DNA结合预测，方法可迁移至TF-DNA互作研究。",
+  "abstract": "BACKGROUND: Genome-wide association studies (GWAS) have identified dozens of Alzheimer's disease (AD) risk loci, the majority of which reside in non-coding regions of the genome. These findings implicate gene regulation as a central driver of AD pathogenesis; however, the mechanisms by which non-coding variants alter gene expression, cell-type-specific pathways, and downstream disease phenotypes remain poorly understood. Additionally, GWAS alone are underpowered to detect rare or context-specific regulatory effects and typically do not identify causal variants or their target genes. These limitations represent a major barrier to translating genetic discoveries into mechanistic insight and therapeutic strategies. METHODS: To overcome these limitations, we will analyze single-nucleus ATAC-seq and RNA-seq datasets from ROSMAP patients showing AD, mild cognitive impairment, and no cognitive impairment, identifying regulatory region-gene pairs that are cell-type- and disease-state-specific. To prioritize pathological relevance, we will evaluate their association with clinical outcomes-amyloid-beta plaque burden, neurofibrillary tangle accumulation, and cognition scores-using a multivariate regression model. We will then map non-coding variants to prioritized regions and predict allele-specific effects on chromatin accessibility, histone marks, transcription factor binding, and gene regulation using sequence-to-chromatin deep learning models such as Basenji. Finally, we will validate top non-coding variants by introducing alternate alleles into their native genomic loci using prime editing in APP-mutant hNPC-derived 3D cultures to determine allele-specific effects. RESULTS: We have executed this pipeline for GWAS risk genes using a small, preliminary set of single-cell multiomic data. For the CASP7 gene, we identified 12 regulatory regions present across 6 cell types, most prevalently in astrocytes. Of the 22 variants found in these regulatory regions, 6 significantly altered chromatin accessibility and all 22 disrupted TF binding, particularly within the AD-implicated FOX and POU families. CONCLUSION: These results will provide key insights into the role non-coding regulatory elements play in AD progression. Our candidate regulatory region-gene pairs will establish a critical foundation for future study, through which we plan to map known GWAS risk loci and rare non-coding variants to understand their allele-specific impact on tau, Abeta, and neuroinflammatory pathologies.",
+  "abstract_zh": "背景：全基因组关联研究（GWAS）已识别出数十个阿尔茨海默病（AD）风险位点，其中大多数位于基因组的非编码区域。这些发现表明基因调控是AD发病机制的核心驱动因素；然而，非编码变异如何改变基因表达、细胞类型特异性通路及下游疾病表型的机制仍知之甚少。此外，仅靠GWAS在检测罕见或情境特异性调控效应方面效力不足，且通常无法识别因果变异或其靶基因。这些局限性构成了将遗传发现转化为机制洞见和治疗策略的主要障碍。方法：为克服这些局限性，我们将分析来自ROSMAP患者的单核ATAC-seq和RNA-seq数据集，这些患者表现为AD、轻度认知障碍和无认知障碍，从而识别细胞类型和疾病状态特异性的调控区域-基因对。为优先考虑病理相关性，我们将使用多元回归模型评估其与临床结局——淀粉样蛋白-β斑块负荷、神经原纤维缠结积累和认知评分——的关联。随后，我们将非编码变异映射到优先区域，并使用序列到染色质深度学习模型（如Basenji）预测等位基因特异性效应，涉及染色质可及性、组蛋白标记、转录因子结合和基因调控。最后，我们将通过在APP突变hNPC来源的3D培养物中使用prime editing将替代等位基因引入其天然基因组位点，验证顶级非编码变异，以确定等位基因特异性效应。结果：我们已使用一小部分初步的单细胞多组学数据，对GWAS风险基因执行了此流程。对于CASP7基因，我们在6种细胞类型中识别出12个调控区域，最普遍存在于星形胶质细胞中。在这些调控区域中发现的22个变异中，6个显著改变了染色质可及性，且所有22个均破坏了转录因子结合，特别是在AD相关的FOX和POU家族中。结论：这些结果将为非编码调控元件在AD进展中的作用提供关键洞见。我们的候选调控区域-基因对将为未来研究奠定关键基础，通过该基础，我们计划映射已知的GWAS风险位点和罕见非编码变异，以理解其对tau、Abeta和神经炎症病理的等位基因特异性影响。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43137294/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43137294/",
+  "paper_page_path": "papers/pubmed/43137294/index.html"
+}

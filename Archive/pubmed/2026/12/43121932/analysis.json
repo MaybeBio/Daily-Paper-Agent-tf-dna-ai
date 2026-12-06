@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43121932",
+  "title": "Single-Cell RNA Sequencing Integrated with Machine Learning Identifies CTSD, ELANE, and FCGR1A as Experimentally Validated Candidate Shared Biomarkers Associated with Tuberculosis and Diabetes Mellitus.",
+  "authors": "Zhen, Junfeng; Zhang, Peize; Lin, Jingyan; Yan, Yaru; Yang, Qianting; Deng, Guofang",
+  "journal": "Journal of inflammation research",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 0,
+  "one_liner_zh": "该研究通过单细胞RNA测序和机器学习识别结核病与糖尿病共病的共享生物标志物，虽构建了TF调控网络，但核心是疾病诊断标志物而非蛋白质-DNA互作机制，且无AI/物理模拟方法用于结合建模，与本课题无关。",
+  "abstract": "BACKGROUND: Tuberculosis (TB) and diabetes mellitus (DM) frequently coexist and mutually exacerbate immune dysregulation and metabolic disturbance. However, diagnostic biomarkers specifically associated with TB-DM comorbidity remain insufficiently defined. This study aimed to identify candidate shared immune-related biomarkers associated with TB and DM and to explore their expression patterns and potential immunoregulatory relevance. METHODS: Gene expression profiles from the Gene Expression Omnibus (GEO) were analyzed using differentially expression gene (DEGs) and functional enrichment. Immune-related genes (IRGs) overlapping with shared DEGs were screened. The LASSO and SVM-RFE models were utilized to identify candidate biomarkers. Diagnostic performance was evaluated using nomograms, calibration curves, decision curve analysis (DCA), and receiver operating characteristic (ROC) curves in the training cohorts. External GEO datasets and Quantitative real-time PCR (qPCR) were used to examine expression trends. Single-cell RNA sequencing (scRNA-seq) datasets were analyzed separately for DM and TB to characterize cell-type-specific expression. A lncRNA-miRNAs-mRNAs,-transcription factors (TF) regulatory network was constructed based on predicted interactions. RESULTS: A total of 68 shared DEGs were identified between DM and TB datasets. Machine learning models integrating 14 IRGs identified FCN1, CTSD, ELANE, and FCGR1A as candidate biomarkers. These genes were significantly upregulated in disease groups across multiple datasets, although FCN1 showed inconsistent expression and was excluded. In the training cohorts, the diagnostic model yielded AUC values exceeding 0.9 for DM and TB separately. qPCR validation in clinical samples confirmed that CTSD, ELANE, and FCGR1A were elevated in TB, DM, and especially TB-DM groups. scRNA-seq analysis showed cell-type-specific expression in macrophages, CD14+ monocytes, alveolar macrophages, and monocytes. The constructed lncRNA-miRNA-mRNA-TF network was predictive and requires experimental validation. CONCLUSION: CTSD, ELANE, and FCGR1A were identified as candidate shared biomarkers associated with TB and DM and showed elevated expression in an experimentally evaluated TB-DM cohort. However, the diagnostic model was derived mainly from separate TB and DM training cohorts, and the current findings do not establish a validated TB-DM-specific diagnostic test or causal mechanisms. Independent prospective, multicenter TB-DM-specific cohorts studies and functional experiments are required before clinical translation.",
+  "abstract_zh": "背景：结核病（Tuberculosis, TB）与糖尿病（diabetes mellitus, DM）常共存，并相互加剧免疫失调与代谢紊乱。然而，与TB-DM共病特异性相关的诊断生物标志物仍定义不足。本研究旨在识别与TB和DM相关的候选共享免疫相关生物标志物，并探讨其表达模式及潜在的免疫调节相关性。方法：利用基因表达综合数据库（Gene Expression Omnibus, GEO）中的基因表达谱，通过差异表达基因（differentially expressed genes, DEGs）和功能富集进行分析。筛选与共享DEGs重叠的免疫相关基因（immune-related genes, IRGs）。采用LASSO和SVM-RFE模型识别候选生物标志物。在训练队列中，通过列线图、校准曲线、决策曲线分析（decision curve analysis, DCA）和受试者工作特征（receiver operating characteristic, ROC）曲线评估诊断性能。使用外部GEO数据集和实时定量PCR（Quantitative real-time PCR, qPCR）检验表达趋势。分别对DM和TB的单细胞RNA测序（single-cell RNA sequencing, scRNA-seq）数据集进行分析，以表征细胞类型特异性表达。基于预测的相互作用构建了lncRNA-miRNA-mRNA-转录因子（transcription factors, TF）调控网络。结果：在DM和TB数据集之间共鉴定出68个共享DEGs。整合14个IRGs的机器学习模型将FCN1、CTSD、ELANE和FCGR1A识别为候选生物标志物。这些基因在多个数据集中的疾病组显著上调，但FCN1表达不一致，故被排除。在训练队列中，诊断模型对DM和TB分别产生AUC值超过0.9。临床样本中的qPCR验证确认，CTSD、ELANE和FCGR1A在TB、DM，尤其是TB-DM组中表达升高。scRNA-seq分析显示在巨噬细胞、CD14+单核细胞、肺泡巨噬细胞和单核细胞中具有细胞类型特异性表达。构建的lncRNA-miRNA-mRNA-TF网络具有预测性，需实验验证。结论：CTSD、ELANE和FCGR1A被识别为与TB和DM相关的候选共享生物标志物，并在实验评估的TB-DM队列中显示表达升高。然而，诊断模型主要来源于单独的TB和DM训练队列，当前发现并未建立经过验证的TB-DM特异性诊断测试或因果机制。在临床转化之前，需要独立的前瞻性、多中心TB-DM特异性队列研究和功能实验。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121932/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43121932/",
+  "paper_page_path": "papers/pubmed/43121932/index.html"
+}

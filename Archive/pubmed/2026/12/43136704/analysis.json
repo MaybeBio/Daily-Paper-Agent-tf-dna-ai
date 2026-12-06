@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43136704",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+  "authors": "Zheng, Charles; Zhai, Tianhua; Kan, Mengyuan; Shen, Li",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "published_date": "2026-12-04",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 3,
+  "one_liner_zh": "该文通过多组学分析推断阿尔茨海默病小胶质细胞状态转变中的转录因子活性，但缺乏蛋白质-DNA互作建模或AI/物理模拟方法，仅属边缘相关。",
+  "abstract": "BACKGROUND: Microglia undergo pronounced state transitions in Alzheimer's disease (AD), shifting from homeostatic programs toward disease-associated phenotypes that contribute to neuroinflammation, lipid dysregulation, and neuronal injury. Pivotal work by Sun et al. (Cell 2023) defined transcriptionally and epigenetically distinct human microglial states associated with AD pathology. However, how transcription factors coordinate these state transitions across regulatory layers remains incompletely understood. Integrative multi-omic analyses are therefore needed to systematically link regulatory programs to disease-relevant microglial dysfunction in AD. METHODS: We analyzed two independent human postmortem brain datasets, GSE174367 (referred to as old) and GSE214979 (referred to as new), the latter containing paired snRNA-seq and snATAC-seq profiles. Microglial states were annotated by label transfer from the Sun et al. atlas using Seurat's FindTransferAnchors. Pseudobulk differential expression was performed within donors to reduce single-cell noise, followed by regulon-based transcription factor activity inference using msVIPER and DoRothEA. Chromatin accessibility analyses were conducted on snATAC-seq data and cross-validated with transcriptional signatures from snRNA-seq. RESULTS: The MG0-12 labels were transferred from the reference snRNA atlas onto our two snRNA datasets with a stacked barplot showing microglial state composition by donor (Figure 1). TF activity heatmaps showed pronounced context dependence, with rows representing enriched TFs in at least one contrast and columns representing eight microglial state and disease contrasts; activation patterns varied by state, AD status, and dataset (Figure 2). Using cross-contrast and cross-dataset reproducibility, TFs were consolidated into three panels capturing consistent state-associated, dataset-reproducible, and convergent RNA-chromatin regulatory programs (Figure 3). We found both TFs proven to be involved in AD by previous work such as NFAT, FOXP1, and MEF2 as well as TFs that may be novel in the AD context, including E2F6, ZNF217, BATF, KLF3, and ZBTB7A. CONCLUSION: This study defines reproducible, multi-omic transcriptional regulatory programs underlying microglial state transitions in Alzheimer's disease. By integrating TF activity inference with chromatin accessibility, we identify context-specific regulators that are consistent across disease, state, and regulatory layers. These TF panels may be useful for extensions to proteomic and blood-based measurements and for developing blood-based, AD diagnosis machine learning models, paving the way for clinically actionable applications.",
+  "abstract_zh": "背景：在阿尔茨海默病（Alzheimer's disease, AD）中，小胶质细胞经历显著的状态转变，从稳态程序转向与疾病相关的表型，这些表型促进神经炎症、脂质失调和神经元损伤。Sun等人（Cell 2023）的关键工作定义了与AD病理相关的转录和表观遗传上不同的人类小胶质细胞状态。然而，转录因子如何跨调控层协调这些状态转变仍不完全清楚。因此，需要整合性多组学分析来系统地将调控程序与AD中疾病相关的小胶质细胞功能障碍联系起来。方法：我们分析了两套独立的人类死后脑数据集，GSE174367（称为旧数据集）和GSE214979（称为新数据集），后者包含配对的snRNA-seq和snATAC-seq图谱。小胶质细胞状态通过从Sun等人图谱使用Seurat的FindTransferAnchors进行标签转移来注释。在供体内进行伪批量差异表达以减少单细胞噪声，随后使用msVIPER和DoRothEA进行基于调控子的转录因子活性推断。对snATAC-seq数据进行染色质可及性分析，并与snRNA-seq的转录特征进行交叉验证。结果：MG0-12标签从参考snRNA图谱转移到我们的两个snRNA数据集，堆叠条形图显示按供体划分的小胶质细胞状态组成（图1）。TF活性热图显示显著的背景依赖性，行代表至少一个对比中富集的TF，列代表八个小胶质细胞状态和疾病对比；激活模式因状态、AD状态和数据集而异（图2）。通过跨对比和跨数据集的可重复性，TF被整合为三个面板，捕捉一致的状态相关、数据集可重复和RNA-染色质趋同的调控程序（图3）。我们发现了先前工作已证明参与AD的TF，如NFAT、FOXP1和MEF2，以及可能在AD背景下新颖的TF，包括E2F6、ZNF217、BATF、KLF3和ZBTB7A。结论：本研究定义了阿尔茨海默病中小胶质细胞状态转变的可重复、多组学转录调控程序。通过将TF活性推断与染色质可及性整合，我们识别出在疾病、状态和调控层间一致的背景特异性调控因子。这些TF面板可能有助于扩展到蛋白质组和血液基测量，并用于开发基于血液的AD诊断机器学习模型，为临床可应用方案铺平道路。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43136704/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43136704/",
+  "paper_page_path": "papers/pubmed/43136704/index.html"
+}

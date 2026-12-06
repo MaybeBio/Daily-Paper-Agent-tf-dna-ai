@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43127049",
+  "title": "Expanding the lexicon of composite elements in the gene regulatory code.",
+  "authors": "Fan, Jingyu; Chaudhri, Virendra K; Bisht, Deepa; Pease, Nicholas A; Keshari, Swapnil; Gerges, Peter; Hall, David Reed; Yi, Vivian Fang; Kales, Susan; Ho, Ching-Huang; Das, Jishnu; Ray, John P; Tewhey, Ryan; Meyer, Clifford A; Sahni, Nidhi; Singh, Harinder",
+  "journal": "Nature",
+  "published_date": "2026-12-03",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 7,
+  "one_liner_zh": "该文通过计算发现与深度学习模型GRACE系统解析顺式调控序列中复合元件（CE）的词汇，聚焦TF基序组合与DNA-蛋白互作特异性，虽非直接建模TF-DNA三维结构，但方法可迁移至TF-DNA结合位点预测与互作机制研究。",
+  "abstract": "Cis-regulatory sequences in metazoan genomes contain elaborate combinations of transcription factor (TF) motifs, and DNA binding by sequence-specific TFs initiates the decoding of regulatory information to enable control of gene expression(1-5). Simple TF motifs have been extensively catalogued(3,6), yet promoters and enhancers contain context-dependent motif combinations whose regulatory syntax remains challenging to decipher(2,5). Stereospecific arrangements of simple motifs constitute composite elements (CEs) that enhance DNA-protein interaction specificity and enable combinatorial regulatory logic(7-12), but their prevalence and functional diversity remain underexplored(12,13). Here, by integrating genome-scale computational discovery (CEseek) with customized massively parallel reporter assays(14), we show that CEs comprise an extensive, cell-type-specific higher-order lexicon of the gene regulatory code, including activating, repressing and configuration-dependent elements corroborated by coincident and/or cooperative TF binding in vivo and in vitro. A deep learning model, genome regulatory analysis of simple and composite transcriptional elements (GRACE), trained on massively parallel reporter assay data at single-nucleotide resolution, learns the CE lexicon and predicts activities of variants and alternative stereospecific CE configurations that were not included in the experimental design. Comparative analysis with other sequence-to-function models trained on orthogonal modalities(15,16) demonstrates convergence within the CE lexicon while resolving how individual motifs contribute to transcription versus chromatin accessibility. The expanded lexicon enables CE-aware predictions and mechanistic interpretation of disease-associated non-coding variants, moving regulatory annotation beyond isolated motifs towards a higher-order grammar of gene regulation.",
+  "abstract_zh": "后生动物基因组中的顺式调控序列包含转录因子（TF）基序的复杂组合，而序列特异性TF的DNA结合启动调控信息的解码，从而实现对基因表达的调控(1-5)。简单TF基序已被广泛编目(3,6)，然而启动子和增强子包含依赖于上下文的基序组合，其调控语法仍难以解读(2,5)。简单基序的立体特异性排列构成复合元件（CEs），这些元件增强DNA-蛋白质相互作用的特异性并实现组合调控逻辑(7-12)，但其普遍性和功能多样性仍未得到充分探索(12,13)。在此，通过将基因组规模的计算发现（CEseek）与定制的大规模平行报告基因分析(14)相结合，我们表明CEs构成了基因调控代码的广泛、细胞类型特异性的高阶词汇表，包括激活、抑制和构象依赖性元件，这些元件在体内和体外均通过共时和/或协同TF结合得到证实。一个深度学习模型——简单和复合转录元件的基因组调控分析（GRACE），在单核苷酸分辨率下基于大规模平行报告基因分析数据进行训练，学习CE词汇表并预测实验设计中未包含的变体和替代立体特异性CE构象的活性。与其他基于正交模态训练的序列-功能模型的比较分析(15,16)表明，在CE词汇表内存在收敛性，同时解析了单个基序如何分别贡献于转录与染色质可及性。扩展的词汇表使得CE感知的预测和疾病相关非编码变体的机制解释成为可能，将调控注释从孤立基序推进到基因调控的高阶语法。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43127049/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43127049/",
+  "paper_page_path": "papers/pubmed/43127049/index.html"
+}

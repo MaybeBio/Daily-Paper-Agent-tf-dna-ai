@@ -1,0 +1,77 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full manuscript, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors report the design and identification of D11, a nitazoxanide-derived cinnamamide, as a potent inhibitor of prostate cancer bone metastasis. D11 is claimed to inhibit PCa cell invasion, migration, and tumor-induced osteoclast differentiation in vitro, reduce tumor burden and osteolytic bone destruction in vivo, and show 33.3% oral bioavailability in rats. Mechanistically, D11 is associated with reduced Ac-KLF5-dependent transcription, decreased KLF5(K369Q) occupancy at the MYBL2 promoter, and downregulation of MYBL2-associated signaling. Molecular dynamics simulations suggest D11 induces more compact Ac-KLF5 conformations, with Q434 and L448 potentially contributing to this effect.
+- **Visible evidence base** Abstract text only; no experimental details, statistical methods, compound characterization data, or simulation parameters provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, experimental protocols, statistical analysis details, compound synthesis and characterization data, in vivo study design (animal model, sample sizes, dosing schedule), molecular dynamics simulation parameters, and any supplementary information
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting medicinal chemistry and cancer biology study, with a clear translational rationale and a plausible mechanism linking D11 to Ac-KLF5 modulation. However, the evidence base available for review is limited to the abstract, which precludes verification of key quantitative claims, experimental rigor, and the strength of the mechanistic and computational conclusions. The compound's improved potency over NTZ and the in vivo efficacy data are encouraging, but several claims require additional experimental support and clarification before the case is fully established.
+- **Who would be interested in the results, and why** Researchers in medicinal chemistry, particularly those focused on drug repurposing and structure-guided design of anti-metastatic agents; cancer biologists studying transcription factor regulation, KLF5 signaling, and bone metastasis biology; and translational investigators interested in prostate cancer therapeutics. The potential for modulating flexible transcription factors through small molecules may also attract a broader structural biology audience.
+- **Major strengths** The study addresses an unmet clinical need in prostate cancer bone metastasis. The design rationale, building on NTZ repurposing and targeting Ac-KLF5, is logical and clinically relevant. The abstract reports a clear potency improvement of D11 over NTZ in multiple in vitro assays and in vivo efficacy, with a plausible mechanistic link to Ac-KLF5-dependent transcription and MYBL2 signaling. The inclusion of molecular dynamics simulations adds a structure-based dimension to the work.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "At 0.1 muM, D11 significantly inhibited PCa cell invasion relative to NTZ (71.8% +/- 5.9 vs 45.7% +/- 3.3)"
+  - **Evidence pointer** Abstract, in vitro invasion data; location not provided
+  - **Concern** The abstract reports a single concentration (0.1 muM) for invasion and migration assays, with no dose-response data, no information on the number of independent replicates, and no statistical test or p-value reported. The comparison to NTZ is presented as a single pair of values with standard deviations, which is insufficient to establish significance or potency ranking.
+  - **Why it matters** The central claim of D11 being a "potent inhibitor" relative to NTZ rests on this comparison. Without dose-response curves, appropriate statistical analysis, and replicate information, the potency advantage cannot be rigorously assessed. This is a foundational claim for the entire study.
+  - **Resolution test** Provide full dose-response data for invasion and migration assays, including at least three independent experiments, with appropriate statistical tests (e.g., ANOVA with post-hoc comparisons) and explicit p-values. Show that the potency difference is consistent across multiple concentrations and not a single-point artifact.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "In vivo, D11 at 10 mg/kg more effectively reduced tumor burden and osteolytic bone destruction than NTZ"
+  - **Evidence pointer** Abstract, in vivo efficacy; location not provided
+  - **Concern** The abstract provides no details on the animal model (e.g., intratibial vs intracardiac injection, cell line used), sample size, dosing schedule, route of administration, or statistical analysis. The magnitude of the effect and the comparison to NTZ are not quantified. Without these details, the in vivo claim cannot be evaluated for robustness or clinical relevance.
+  - **Why it matters** In vivo efficacy is a key translational claim. Lack of experimental detail prevents assessment of whether the study was adequately powered, whether the model is appropriate for bone metastasis, and whether the effect size is meaningful. This is essential for judging the therapeutic potential of D11.
+  - **Resolution test** Provide full in vivo experimental details, including animal model, sample sizes, dosing regimen, and quantitative results for tumor burden and bone destruction (e.g., bioluminescence, micro-CT analysis) with statistical comparisons between D11, NTZ, and vehicle groups.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Our data indicate an association between D11 treatment, reduced Ac-KLF5-dependent transcription, decreased KLF5(K369Q) occupancy at the MYBL2 promoter, and downregulation of MYBL2-associated signaling"
+  - **Evidence pointer** Abstract, mechanistic studies; location not provided
+  - **Concern** The abstract uses the word "association" but does not provide any experimental evidence for the mechanistic claims. No data are shown for Ac-KLF5-dependent transcription assays, chromatin immunoprecipitation (ChIP) for KLF5(K369Q) occupancy, or MYBL2 signaling readouts. The causal relationship between D11 binding and these downstream effects is not established.
+  - **Why it matters** The mechanistic claims are central to the study's novelty and to the proposed structure-guided modulation of Ac-KLF5. Without direct experimental evidence, the mechanism remains speculative. The use of "association" language further weakens the claim, as it does not demonstrate causality.
+  - **Resolution test** Provide experimental data for each mechanistic step, including transcription reporter assays, ChIP-qPCR for KLF5 occupancy at the MYBL2 promoter, and Western blot or qPCR for MYBL2 and downstream targets. Show that D11 treatment leads to these changes in a dose-dependent manner and that the effects are dependent on Ac-KLF5.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Technical soundness
+  - **Claim pointer** "Molecular dynamics simulations further suggest that D11 is linked to more compact Ac-KLF5 conformations, with Q434 and L448 potentially contributing to this conformational preference"
+  - **Evidence pointer** Abstract, molecular dynamics simulations; location not provided
+  - **Concern** The abstract provides no details on the simulation methodology, including force field, simulation length, system setup, or how the "compact conformations" were defined and quantified. The claim that Q434 and L448 "potentially contribute" is vague and not supported by mutational or experimental validation.
+  - **Why it matters** The computational claim is presented as supporting evidence for the mechanism, but without methodological details and validation, it cannot be assessed for reliability. The "potentially" language indicates uncertainty, and the contribution of specific residues is not experimentally tested.
+  - **Resolution test** Provide full simulation parameters, convergence analysis, and a clear definition of "compactness" with quantitative metrics. Validate the role of Q434 and L448 through mutagenesis experiments or at least through additional computational analyses (e.g., free energy calculations, alanine scanning).
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract, terminology
+  - **Evidence pointer** Abstract, "Ac-KLF5" and "KLF5(K369Q)"
+  - **Issue** The abstract uses specialized terminology (Ac-KLF5, KLF5(K369Q)) without defining these terms or explaining their significance for a broader readership.
+  - **Required correction** Briefly define Ac-KLF5 (acetylated Kruppel-like factor 5) and KLF5(K369Q) (a constitutively acetylated mutant) in the abstract to improve accessibility.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Abstract, pharmacokinetic data
+  - **Evidence pointer** Abstract, "oral bioavailability of D11 in SD rats was 33.3%"
+  - **Issue** The oral bioavailability value is reported as a single number without any measure of variability (e.g., standard deviation) or the number of animals used.
+  - **Required correction** Report the bioavailability as mean +/- SD with the number of animals, and specify the dose and formulation used.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Abstract, compound characterization
+  - **Evidence pointer** Abstract, "designed a series of NTZ-derived cinnamamides and identified D11"
+  - **Issue** The abstract does not mention any characterization of D11 (e.g., purity, stability, solubility) or the criteria used to select D11 from the series.
+  - **Required correction** Briefly state the key physicochemical properties of D11 and the selection criteria, or refer to the full manuscript for these details.
+
+## Risk / unsupported claims
+- The claim that D11 is a "potent inhibitor" of bone metastasis is not fully supported by the abstract alone, as the in vitro data are presented at a single concentration without statistical analysis, and the in vivo data lack experimental detail.
+- The mechanistic claims linking D11 to reduced Ac-KLF5-dependent transcription, decreased KLF5(K369Q) occupancy at the MYBL2 promoter, and downregulation of MYBL2-associated signaling are unsupported by any presented experimental evidence and are described only as an "association."
+- The molecular dynamics simulation claim regarding compact Ac-KLF5 conformations and the contribution of Q434 and L448 is not verifiable from the abstract, as no methodological details or validation are provided.
+- The oral bioavailability value of 33.3% is reported without variability or experimental context, making it unverifiable.
+- The overall therapeutic potential of D11 for prostate cancer bone metastasis cannot be assessed from the abstract alone, as key efficacy, safety, and pharmacokinetic data are missing.

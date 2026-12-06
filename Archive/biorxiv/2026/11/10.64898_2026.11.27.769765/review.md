@@ -1,0 +1,80 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract, without access to full methods, figures, or supplementary data
+- **Shared manuscript claim summary** The authors use AlphaFold3 to predict complexes between the full-length human sweet taste receptor TAS1R2/TAS1R3 and nineteen ligands, including four sweet proteins and fifteen non-sweet controls, with three seeds per ligand. They report that monellin predictions are self-consistent and match existing mutagenesis data, that replacing TAS1R2 with TAS1R1 abolishes this consistency, and that thaumatin and brazzein predictions are not distinguishable from controls. They conclude that the monellin complex prediction may be sufficiently accurate for further experimental design, while other complexes and general sweet versus non-sweet discriminative features remain elusive.
+- **Visible evidence base** Abstract text only. No figures, tables, methods, or supplementary materials were provided.
+- **Missing materials affecting confidence** Full methods, model confidence metrics, interface residue details, mutagenesis comparison tables, control protein list, seed-to-seed variability measures, and any statistical analyses. Without these, the quantitative basis for "consistent," "not substantially different," and "sufficiently close to reality" cannot be evaluated.
+
+## Reviewer
+- **Overall assessment** The abstract presents a focused and potentially valuable application of AlphaFold3 to a challenging and biologically important problem. The use of non-sweet controls and a cross-receptor specificity check is a thoughtful design. However, the conclusions rest on qualitative descriptors of model consistency and agreement with mutagenesis that are not substantiated in the abstract. The claim that monellin predictions are "sufficiently close to reality" is a strong inference that requires quantitative evidence, including confidence metrics and explicit comparison to experimental data. The negative results for thaumatin and brazzein are plausible but under-specified. The manuscript may be of interest to structural biologists and taste researchers, but the current abstract does not provide enough evidence to establish the central case.
+- **Who would be interested in the results, and why** Structural biologists interested in the limits and reliability of protein-protein complex prediction, particularly for membrane receptors and their extracellular ligands. Taste researchers studying sweet taste receptor activation mechanisms and seeking testable hypotheses for mutagenesis or engineering studies. Computational biologists developing or benchmarking co-folding methods for challenging targets.
+- **Major strengths** The study addresses a genuine gap, as no experimental complex structure exists for sweet proteins with TAS1R2/TAS1R3. The inclusion of fifteen non-sweet controls is a strong design element for assessing specificity. The cross-receptor control using TAS1R1 provides an internal validation of the method's discriminative power. The focus on a medically and industrially relevant receptor-ligand system increases the potential impact.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "the predicted interfaces were consistent with extant mutagenesis data"
+  - **Evidence pointer** Abstract only, location not provided
+  - **Concern** The abstract states that predicted interfaces match mutagenesis data but provides no details on which residues, how many contacts, or what fraction of known functional residues are recapitulated. No quantitative measure of agreement is given.
+  - **Why it matters** This is the central positive result. Without a clear definition of "consistent" and a demonstration that the agreement exceeds chance, the claim cannot be assessed. Mutagenesis data are often sparse and may not uniquely define an interface.
+  - **Resolution test** Provide a table or figure comparing predicted interface residues to experimentally implicated residues, with a statistical measure of overlap (e.g., enrichment test). State the criteria for "consistent" before presenting the comparison.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "the predicted complex structures were quite similar to one another"
+  - **Evidence pointer** Abstract only, location not provided
+  - **Concern** The abstract reports that monellin predictions are self-consistent across seeds but gives no metric, such as interface RMSD, contact map similarity, or binding site overlap. Without a quantitative threshold, "quite similar" is subjective.
+  - **Why it matters** Self-consistency is a necessary but not sufficient condition for accuracy. The reader cannot judge whether the variability is within an acceptable range or whether the similarity is trivial (e.g., all models bury the same hydrophobic patch).
+  - **Resolution test** Report pairwise or ensemble metrics for interface residues, such as mean and standard deviation of interface RMSD, and compare these to the same metrics for control proteins to show a clear separation.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "the characteristics of the family of predicted structures were not substantially different from those for the control proteins"
+  - **Evidence pointer** Abstract only, location not provided
+  - **Concern** The negative result for thaumatin and brazzein is stated without any supporting metric. It is unclear what "characteristics" were compared, how the comparison was made, and whether any statistical test was applied.
+  - **Why it matters** This negative result is used to argue that the monellin result is specific. Without a defined comparison, the reader cannot determine whether the lack of difference reflects a true failure of prediction or an insensitive metric.
+  - **Resolution test** Define the characteristics (e.g., interface size, buried surface area, contact density, model confidence) and show distributions for sweet proteins versus controls, with a statistical test for separation.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim overreach
+  - **Claim pointer** "the predicted structures of the monellin-sweet receptor complex may be sufficiently close to reality to serve as the basis for further analysis and experimental design"
+  - **Evidence pointer** Abstract only, location not provided
+  - **Concern** This conclusion goes beyond the evidence described. Agreement with limited mutagenesis data and self-consistency across seeds does not establish that the predicted complex is "sufficiently close to reality" for experimental design. The abstract provides no validation against any independent structural or functional data.
+  - **Why it matters** This is the main take-home message. Overstating the reliability of a prediction could mislead experimentalists into designing costly studies based on an unvalidated model.
+  - **Resolution test** Soften the claim to state that the predictions provide testable hypotheses, or provide additional validation, such as cross-validation with known binding determinants or blind prediction benchmarks.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Control ligand description
+  - **Evidence pointer** Abstract, "Fifteen of the ligands have no reported sweet taste activity"
+  - **Issue** It is unclear whether these fifteen ligands are proteins or small molecules, and whether they are structurally similar to sweet proteins. This affects the interpretation of the control comparison.
+  - **Required correction** Specify the nature of the control ligands and their structural relationship to the sweet proteins.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Model generation details
+  - **Evidence pointer** Abstract, "three independent seeds each"
+  - **Issue** The abstract does not state whether the three seeds produced diverse or nearly identical models for any ligand, nor how the final representative model was chosen for analysis.
+  - **Required correction** Briefly describe how the ensemble was summarized and whether any filtering or ranking was applied.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Negative control interpretation
+  - **Evidence pointer** Abstract, "did not yield consistent predicted structures"
+  - **Issue** The abstract does not mention whether the lack of consistency for thaumatin and brazzein might be due to technical factors, such as poor AlphaFold3 performance on these specific proteins, rather than biological absence of a stable interface.
+  - **Required correction** Acknowledge this alternative explanation or provide evidence that the method performs adequately on similar proteins.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3, R1-M4. The abstract lacks quantitative evidence for the central claims of consistency, agreement with mutagenesis, and distinction from controls. Without these, the case for a reliable monellin complex prediction is not established.
+- **Assessment against Nature-style criteria** Originality is high, as this is a novel application to an unresolved complex. Scientific importance is substantial given the biological and industrial relevance of sweet taste receptors. Interdisciplinary readership is plausible, spanning structural biology, computational biology, and sensory science. Technical soundness cannot be fully assessed from the abstract, but the design is reasonable; the lack of quantitative metrics is a concern. Readability for nonspecialists is adequate, though terms like "co-folding prediction" and "seeds" may need brief explanation in the full text.
+- **Recommendation posture** Supportive if technical concerns are resolved. The study addresses an important problem with a sensible design, but the abstract does not provide sufficient evidence to support the central claims. The authors should add quantitative metrics for model consistency, interface agreement with mutagenesis, and control comparisons, and temper the conclusion about "sufficiently close to reality" unless additional validation is provided.
+
+## Risk / unsupported claims
+- The claim that monellin predicted interfaces are "consistent with extant mutagenesis data" is unsupported without a defined comparison and statistical measure.
+- The claim that monellin predictions are "quite similar" across seeds is unsupported without quantitative variability metrics.
+- The claim that thaumatin and brazzein predictions are "not substantially different" from controls is unsupported without defined characteristics and statistical testing.
+- The conclusion that the monellin complex prediction is "sufficiently close to reality" for experimental design is an overreach based on the evidence described in the abstract.
+- The implicit assumption that the fifteen control ligands are appropriate negative controls is not verifiable from the abstract.
