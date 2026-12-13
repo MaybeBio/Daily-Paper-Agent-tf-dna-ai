@@ -1,0 +1,24 @@
+{
+  "source": "arxiv",
+  "id": "2612.17236v1",
+  "title": "oxDNA3: Introducing sequence-dependent curvature and elasticity into a coarse-grained DNA model",
+  "authors": "Andrea Bonato; Thomas E. Ouldridge; Ard A. Louis; Jonathan P. K. Doye; Lorenzo Rovigatti; Michael Matthies; Oliver Henrich",
+  "journal": "",
+  "published_date": "2026-12-10",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 7,
+  "one_liner_zh": "该文开发了序列依赖的粗粒度DNA模型oxDNA3，捕捉DNA形状与弹性变化，虽非直接TF-DNA互作建模，但为蛋白-DNA互作模拟提供了关键序列依赖结构力学基础，方法可迁移至TF-DNA体系。",
+  "abstract": "DNA sequence encodes not only genetic information but also structural and mechanical information through sequence-dependent variations in duplex geometry and elasticity. These variations give rise to intrinsic curvature, heterogeneous flexibility and sequence-specific responses to mechanical stress that play important roles in genome organisation, protein-DNA interactions and DNA nanotechnology. Existing coarse-grained DNA models generally capture thermodynamics and large-scale mechanics well, but are rarely explicitly designed to reproduce the sequence dependence of DNA shape and elasticity. Here we introduce oxDNA3, a coarse-grained DNA model that incorporates sequence-dependent structure and mechanics into the oxDNA framework. Guided by atomistically informed predictions from cgNA+, experimental measurements and nearest-neighbour thermodynamics, we introduce physically motivated sequence-dependent interactions that generate variations in local geometry and elasticity without imposing target structures through external restraints. The resulting model reproduces sequence-dependent roll, tilt, twist and rise, captures sequence-specific intrinsic curvature and elastic heterogeneity, and yields persistence lengths consistent with experimental measurements while largely retaining the thermodynamic accuracy and computational efficiency of previous oxDNA models. oxDNA3 provides a unified description of DNA thermodynamics, structure and mechanics across multiple length scales, extending the applicability of coarse-grained simulations to problems where sequence-dependent DNA shape and elasticity are central.",
+  "abstract_zh": "DNA序列不仅编码遗传信息，还通过双链几何结构和弹性的序列依赖性变化编码结构和力学信息。这些变化产生内在弯曲、异质柔性和对机械应力的序列特异性响应，在基因组组织、蛋白质-DNA相互作用和DNA纳米技术中发挥重要作用。现有的粗粒化DNA模型通常能很好地捕捉热力学和大尺度力学特性，但很少被明确设计用于重现DNA形状和弹性的序列依赖性。在此，我们引入oxDNA3，一种将序列依赖性结构和力学特性纳入oxDNA框架的粗粒化DNA模型。在来自cgNA+的原子级信息预测、实验测量和最近邻热力学的指导下，我们引入物理动机明确的序列依赖性相互作用，在不通过外部约束施加目标结构的情况下生成局部几何和弹性的变化。所得模型重现了序列依赖性的roll、tilt、twist和rise，捕捉了序列特异性的内在弯曲和弹性异质性，并产生与实验测量一致的持久长度，同时大体保留了先前oxDNA模型的热力学精度和计算效率。oxDNA3提供了跨多个长度尺度的DNA热力学、结构和力学的统一描述，将粗粒化模拟的适用性扩展到序列依赖性DNA形状和弹性为核心的问题。",
+  "has_fulltext": true,
+  "fulltext_source": "ar5iv",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://arxiv.org/abs/2612.17236v1",
+  "source_url": "https://arxiv.org/abs/2612.17236v1",
+  "paper_page_path": "papers/arxiv/2612.17236v1/index.html"
+}

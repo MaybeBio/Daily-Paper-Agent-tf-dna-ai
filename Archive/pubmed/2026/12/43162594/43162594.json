@@ -1,0 +1,246 @@
+{
+  "identity": {
+    "pmid": "43162594",
+    "doi": "10.3389/fmolb.2026.2011835",
+    "title": "KHDC4, an oncogenic regulator, drives colon cancer progression via promoting nuclear export of E2F3 mRNA."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Colorectal cancer (CRC) ranks as the third most common malignancy and the second leading cause of cancer-related mortality globally, while colon cancer (CC) accounts for approximately two-thirds of CRC cases. Late diagnosis at initial presentation, together with a scarcity of cancer-specific therapeutic targets, markedly restricts the efficacy of current clinical interventions. Biomarkers harboring both prognostic significance and therapeutic potential for CC remain extremely limited. The identification of promising CC-specific therapeutic targets has become an urgent priority. METHODS: Single-cell RNA-sequencing (scRNA-seq) datasets were analyzed to identify differentially expressed genes between malignant and normal colonic epithelial cells. Multimodal machine learning was used to screen prognosis-associated genes in the TCGA COAD cohort. Immunohistochemical (IHC) staining was performed in 50 paired colon cancer tissues to validate KH domain containing 4 (KHDC4) expression and its correlation with clinicopathological features. Functional roles of KHDC4 were further characterized using in vitro and in vivo assays. The regulation mechanisms between KHDC4 and E2F transcription factor 3 (E2F3) were analyzed by bioinformatics analysis, RIP assay, and nucleocytoplasmic fractionation PCR. RESULTS: scRNA-seq combined with multiple machine learning approaches identified KHDC4, a gene preferentially upregulated in malignant epithelial cells of CC tissues, as a key prognostic risk factor. KHDC4 exhibited marked upregulation in CC specimens and cell lines relative to paracancerous tissues and normal control cell line. High KHDC4 expression correlated with lymph node metastasis, advanced clinical stage, and poor pathological grade. KHDC4 knockdown inhibited CC cell proliferation and metastasis in vitro and in vivo. Mechanistically, KHDC4 directly bind with E2F3 mRNA, increased its nuclear export and expression, while E2F3 knockdown abrogated KHDC4-mediated oncogenic effects. CONCLUSION: KHDC4 is a potential oncogenic regulator that drives tumor progression via promoting nuclear export of E2F3 mRNA and serves as a promising survival indicator and feasible therapeutic candidate for CC precision therapy.",
+    "keywords": [
+      "E2F3",
+      "KHDC4",
+      "colon cancer",
+      "metastasis",
+      "proliferation"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ke, Yun",
+        "Li, Hangyi",
+        "Tian, Xianghan",
+        "Huang, Fei",
+        "Lu, Min",
+        "Tian, Qianting",
+        "Luo-Gong, Ruiyan",
+        "Yuan, Zile",
+        "Gan, Zhitong",
+        "Pan, Xingde",
+        "Wang, Jin",
+        "Li, Dahuan",
+        "Zhen, Yunhuan"
+      ],
+      "short_names": [
+        "Ke Y",
+        "Li H",
+        "Tian X",
+        "Huang F",
+        "Lu M",
+        "Tian Q",
+        "Luo-Gong R",
+        "Yuan Z",
+        "Gan Z",
+        "Pan X",
+        "Wang J",
+        "Li D",
+        "Zhen Y"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Gastrointestinal Surgery, The Affiliated Cancer Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Department of Gastroenterology, Zhujiang Hospital, Southern Medical University, Guangzhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Guizhou Institute of Precision Medicine, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Digestive Endoscopy Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+        "Guizhou Provincial Key Laboratory for Digestive System Diseases (ZSYS (2025)021), The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ke, Yun",
+        "short_name": "Ke Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastrointestinal Surgery, The Affiliated Cancer Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+          "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Li, Hangyi",
+        "short_name": "Li H",
+        "identifiers": [],
+        "affiliations": [
+          "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Tian, Xianghan",
+        "short_name": "Tian X",
+        "identifiers": [],
+        "affiliations": [
+          "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Fei",
+        "short_name": "Huang F",
+        "identifiers": [],
+        "affiliations": [
+          "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Lu, Min",
+        "short_name": "Lu M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Gastroenterology, Zhujiang Hospital, Southern Medical University, Guangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Tian, Qianting",
+        "short_name": "Tian Q",
+        "identifiers": [],
+        "affiliations": [
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+          "Guizhou Institute of Precision Medicine, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Luo-Gong, Ruiyan",
+        "short_name": "Luo-Gong R",
+        "identifiers": [],
+        "affiliations": [
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Yuan, Zile",
+        "short_name": "Yuan Z",
+        "identifiers": [],
+        "affiliations": [
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Gan, Zhitong",
+        "short_name": "Gan Z",
+        "identifiers": [],
+        "affiliations": [
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Pan, Xingde",
+        "short_name": "Pan X",
+        "identifiers": [],
+        "affiliations": [
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jin",
+        "short_name": "Wang J",
+        "identifiers": [],
+        "affiliations": [
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Li, Dahuan",
+        "short_name": "Li D",
+        "identifiers": [],
+        "affiliations": [
+          "Engineering Research Center of Chronic Disease Diagnosis and Treatment, School of Basic Medicine, Guizhou Medical University, Guiyang, Guizhou, China.",
+          "Digestive Endoscopy Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      },
+      {
+        "full_name": "Zhen, Yunhuan",
+        "short_name": "Zhen Y",
+        "identifiers": [],
+        "affiliations": [
+          "Colorectal Neoplasm Center, The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China.",
+          "Guizhou Provincial Key Laboratory for Digestive System Diseases (ZSYS (2025)021), The Affiliated Hospital of Guizhou Medical University, Guiyang, Guizhou, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in molecular biosciences"
+    ],
+    "journal_abbrev": [
+      "Front Mol Biosci"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/10 11:32",
+    "fetched_at": "2026-12-13 18:46:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43162594"
+    ],
+    "review": [
+      "43162594"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43162594/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-900",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fmolb.2026.2011835",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

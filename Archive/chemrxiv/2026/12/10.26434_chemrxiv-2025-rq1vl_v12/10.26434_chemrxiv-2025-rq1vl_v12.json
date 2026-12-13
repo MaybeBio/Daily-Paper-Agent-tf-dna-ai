@@ -1,0 +1,146 @@
+{
+  "source": "chemrxiv",
+  "source_id": "10.26434/chemrxiv-2025-rq1vl/v12",
+  "title": "Large-Scale Virtual Screening Prioritizes Candidate Allosteric Modulators of TIMP2: Computational Identification and Structural Characterization of a Cryptic Binding Site",
+  "doi": "10.26434/chemrxiv-2025-rq1vl/v12",
+  "abstract": "Background: Tissue Inhibitor of Metalloproteinase-2 (TIMP2) has emerged as a critical regulator of synaptic plasticity and cognitive function through its role in extracellular matrix (ECM) remodeling. Recent evidence suggests that enhancing TIMP2 function, rather than inhibiting it, may offer therapeutic benefits for cognitive enhancement and neuroplasticity. However, TIMP2 has historically been considered \"undruggable\" due to its protein-protein interaction mechanism and lack of traditional binding pockets. Methods: We performed a large-scale virtual screening campaign using a CNS-filtered subset of the ZINC20 database. Starting from ~1 billion molecules, we applied strict CNS drug-likeness filters (MW: 250-430 Da, TPSA ≤70 Å², HBD ≤1, cLogP: 2.0-3.5), resulting in 13.6 million candidates distributed across 136 chunks. Using AutoDock Vina with an adaptive parallelization strategy, we screened six strategically selected representative chunks totaling ~600,000 molecules against TIMP2 (PDB: 1BR9), targeting both canonical and potential cryptic binding sites. Prioritized compounds were advanced to explicit-solvent molecular dynamics. All ligand-pocket distance metrics reported here were recomputed under a corrected periodic-imaging protocol; see Conclusions and the Methods section for the scope of this correction. Results: Virtual screening of six completed chunks returned 568,012 compounds with complete docking results at both sites and identified a cryptic allosteric site involving residues Val6, Leu100, and Phe103 in TIMP2's N-terminal domain. Comprehensive ADMET profiling using ADMET-AI v2.1 returned 178 compounds achieving Tier 1 safety classification, 0.031% of successfully scored ligands. Orthogonal toxicity assessment using ProTox-III stratified this set by integrated risk band into 154 highest-confidence candidates (Tier 1A, GREEN band, 86.5%), 22 compounds requiring enhanced monitoring (Tier 1B, YELLOW, 12.4%), and 2 compounds deprioritized on severe acute-toxicity flags (Tier 1C, RED, 1.1%). Tier membership follows the integrated risk band directly and reproduces the published assignment for all 178 compounds. Chunk-level survival varied 31-fold, from 0.0031% (strict_0055) to 0.095% (strict_0028), with strict_0028 contributing 52% of all Tier 1 compounds; survival rates of 0.3-9.3% quoted in earlier versions of this preprint were computed against an unidentified denominator and are superseded. Tier 1 compounds span 262-429 Da. Halogenation is common (41.6% of Tier 1 compounds) but not universal, with strict_0028 demonstrating that non-halogenated compounds also achieve favorable ADMET profiles. The best-scoring Tier 1A compound (ZINC000870248439_1, -9.0 kcal/mol, strict_0120) and the largest chemical family (93 compounds from strict_0028, spanning chlorinated and non-halogenated scaffolds) combined predicted CNS penetration (BBB >0.9) with clean safety profiles. Conclusions : This work represents the first systematic computational prioritization of candidate small-molecule TIMP2 modulators and characterizes a previously undescribed binding site that accommodates diverse chemical scaffolds. Structural validation against the AlphaFold v6 predicted structure reproduced the pocket with sub-angstrom accuracy (mean Cα deviation = 0.30 Å; all Site 1 residues pLDDT >92, triad mean 96), and cross-species conservation analysis found 100% pocket identity in mouse TIMP2, the primary translational model. A 100 ns apo simulation showed the pocket to be stable and slightly wider in solution than in the crystal: triad triangle area 32.84 ± 3.41 Å² against a crystallographic 30.95 Å², a signed deviation of +6.1% (CV 10.4%), with sub-angstrom per-residue fluctuations (triad RMSF 0.84 Å) and triad distances converging to within 0.14-0.43 Å of crystallographic values. We report signed deviation rather than the unsigned \"area preservation\" score used in earlier versions, because that score assigns the same value to pocket expansion and pocket collapse and is therefore uninformative about direction. Ligand-bound MD of seven representative compounds was reanalyzed under a corrected periodic-imaging protocol. The analysis underlying earlier versions of this preprint evaluated ligand-pocket separation without re-imaging the ligand into the primary cell, which inflated center-of-mass distances and produced apparent dissociation and reassociation events. No such event survives correction: every ligand-bound trajectory remains in continuous van der Waals contact, with heavy-atom contact occupancy of at least 97.7% in all runs and at least 99.8% in all four trajectories extended to 100 ns. The reported dissociation of a six-membered thioether compound is withdrawn, and the structure-activity relationship previously built on binding duration is replaced by one based on hydrogen-bond persistence, which spans a 30-fold range across the 100 ns set. ZINC001228612316 (268 Da, cyclopropane-constrained) holds a ligand-pocket hydrogen bond in 54.4% of frames and maintains 99.95% contact while preserving near-crystal pocket geometry (31.2 Å², 5.1% below the apo ensemble); it is the only trajectory that does not enlarge the pocket. ZINC000583127796 (304 Da, thiolane-constrained) maintains 100.0% contact through a predominantly Phe103-anchored mode with the pocket opened to 36.4 Å², 10.9% above apo. Eight of nine ligand-bound trajectories expand the pocket significantly relative to the apo ensemble, by up to 46.5%, which we report as direct evidence that the site is accessible and enlarges on ligand binding. Ensemble re-docking across nine apo MD conformations spanning the trajectory found Site 1 ligand-compatible in every conformation, arguing against a single-conformation artifact. Together these results indicate that the pocket supports stable small-molecule binding through more than one binding mode, and support a preliminary pharmacophore hypothesis - benzamide-mediated Phe103 anchoring together with geometric constraint in the appendage - for experimental optimization. These findings support TIMP2 as a potentially tractable target and provide 154 computationally prioritized chemical starting points for experimental follow-up. No compound reported here has been tested experimentally; all conclusions are computational.",
+  "authors": [
+    "Joshua Curry"
+  ],
+  "published_date": "2026-12-06",
+  "updated_date": "2026-12-07T04:20:32Z",
+  "journal": "ChemRxiv",
+  "category": "",
+  "landing_url": "https://doi.org/10.26434/chemrxiv-2025-rq1vl/v12",
+  "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2025-rq1vl/v12",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "12",
+  "keywords": [],
+  "extra": {
+    "publisher": "American Chemical Society (ACS)",
+    "prefix": "10.26434",
+    "type": "posted-content",
+    "group_title": "",
+    "raw_record": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "date-time": "2026-12-07T05:01:38Z",
+        "timestamp": 1796619698871,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            6
+          ]
+        ]
+      },
+      "reference-count": 0,
+      "publisher": "American Chemical Society (ACS)",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "abstract": "<jats:p>\n                  <jats:bold>Background:</jats:bold>\n                  Tissue Inhibitor of Metalloproteinase-2 (TIMP2) has emerged as a critical regulator of synaptic plasticity and cognitive function through its role in extracellular matrix (ECM) remodeling. Recent evidence suggests that enhancing TIMP2 function, rather than inhibiting it, may offer therapeutic benefits for cognitive enhancement and neuroplasticity. However, TIMP2 has historically been considered \"undruggable\" due to its protein-protein interaction mechanism and lack of traditional binding pockets.\n                </jats:p>\n                <jats:p>\n                  <jats:bold>Methods:</jats:bold>\n                  We performed a large-scale virtual screening campaign using a CNS-filtered subset of the ZINC20 database. Starting from ~1 billion molecules, we applied strict CNS drug-likeness filters (MW: 250-430 Da, TPSA ≤70 Å², HBD ≤1, cLogP: 2.0-3.5), resulting in 13.6 million candidates distributed across 136 chunks. Using AutoDock Vina with an adaptive parallelization strategy, we screened six strategically selected representative chunks totaling ~600,000 molecules against TIMP2 (PDB: 1BR9), targeting both canonical and potential cryptic binding sites. Prioritized compounds were advanced to explicit-solvent molecular dynamics. All ligand-pocket distance metrics reported here were recomputed under a corrected periodic-imaging protocol; see Conclusions and the Methods section for the scope of this correction.\n                </jats:p>\n                <jats:p>\n                  <jats:bold>Results:</jats:bold>\n                  Virtual screening of six completed chunks returned 568,012 compounds with complete docking results at both sites and identified a cryptic allosteric site involving residues Val6, Leu100, and Phe103 in TIMP2's N-terminal domain. Comprehensive ADMET profiling using ADMET-AI v2.1 returned 178 compounds achieving Tier 1 safety classification, 0.031% of successfully scored ligands. Orthogonal toxicity assessment using ProTox-III stratified this set by integrated risk band into 154 highest-confidence candidates (Tier 1A, GREEN band, 86.5%), 22 compounds requiring enhanced monitoring (Tier 1B, YELLOW, 12.4%), and 2 compounds deprioritized on severe acute-toxicity flags (Tier 1C, RED, 1.1%). Tier membership follows the integrated risk band directly and reproduces the published assignment for all 178 compounds. Chunk-level survival varied 31-fold, from 0.0031% (strict_0055) to 0.095% (strict_0028), with strict_0028 contributing 52% of all Tier 1 compounds; survival rates of 0.3-9.3% quoted in earlier versions of this preprint were computed against an unidentified denominator and are superseded. Tier 1 compounds span 262-429 Da. Halogenation is common (41.6% of Tier 1 compounds) but not universal, with strict_0028 demonstrating that non-halogenated compounds also achieve favorable ADMET profiles. The best-scoring Tier 1A compound (ZINC000870248439_1, -9.0 kcal/mol, strict_0120) and the largest chemical family (93 compounds from strict_0028, spanning chlorinated and non-halogenated scaffolds) combined predicted CNS penetration (BBB &gt;0.9) with clean safety profiles.\n                </jats:p>\n                <jats:p>\n                  <jats:bold>Conclusions</jats:bold>\n                  : This work represents the first systematic computational prioritization of candidate small-molecule TIMP2 modulators and characterizes a previously undescribed binding site that accommodates diverse chemical scaffolds. Structural validation against the AlphaFold v6 predicted structure reproduced the pocket with sub-angstrom accuracy (mean Cα deviation = 0.30 Å; all Site 1 residues pLDDT &gt;92, triad mean 96), and cross-species conservation analysis found 100% pocket identity in mouse TIMP2, the primary translational model. A 100 ns apo simulation showed the pocket to be stable and slightly wider in solution than in the crystal: triad triangle area 32.84 ± 3.41 Å² against a crystallographic 30.95 Å², a signed deviation of +6.1% (CV 10.4%), with sub-angstrom per-residue fluctuations (triad RMSF 0.84 Å) and triad distances converging to within 0.14-0.43 Å of crystallographic values. We report signed deviation rather than the unsigned \"area preservation\" score used in earlier versions, because that score assigns the same value to pocket expansion and pocket collapse and is therefore uninformative about direction.\n                </jats:p>\n                <jats:p>Ligand-bound MD of seven representative compounds was reanalyzed under a corrected periodic-imaging protocol. The analysis underlying earlier versions of this preprint evaluated ligand-pocket separation without re-imaging the ligand into the primary cell, which inflated center-of-mass distances and produced apparent dissociation and reassociation events. No such event survives correction: every ligand-bound trajectory remains in continuous van der Waals contact, with heavy-atom contact occupancy of at least 97.7% in all runs and at least 99.8% in all four trajectories extended to 100 ns. The reported dissociation of a six-membered thioether compound is withdrawn, and the structure-activity relationship previously built on binding duration is replaced by one based on hydrogen-bond persistence, which spans a 30-fold range across the 100 ns set. ZINC001228612316 (268 Da, cyclopropane-constrained) holds a ligand-pocket hydrogen bond in 54.4% of frames and maintains 99.95% contact while preserving near-crystal pocket geometry (31.2 Å², 5.1% below the apo ensemble); it is the only trajectory that does not enlarge the pocket. ZINC000583127796 (304 Da, thiolane-constrained) maintains 100.0% contact through a predominantly Phe103-anchored mode with the pocket opened to 36.4 Å², 10.9% above apo. Eight of nine ligand-bound trajectories expand the pocket significantly relative to the apo ensemble, by up to 46.5%, which we report as direct evidence that the site is accessible and enlarges on ligand binding. Ensemble re-docking across nine apo MD conformations spanning the trajectory found Site 1 ligand-compatible in every conformation, arguing against a single-conformation artifact. Together these results indicate that the pocket supports stable small-molecule binding through more than one binding mode, and support a preliminary pharmacophore hypothesis - benzamide-mediated Phe103 anchoring together with geometric constraint in the appendage - for experimental optimization.</jats:p>\n                <jats:p>These findings support TIMP2 as a potentially tractable target and provide 154 computationally prioritized chemical starting points for experimental follow-up. No compound reported here has been tested experimentally; all conclusions are computational.</jats:p>",
+      "DOI": "10.26434/chemrxiv-2025-rq1vl/v12",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "date-time": "2026-12-07T04:20:32Z",
+        "timestamp": 1796617232000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Large-Scale Virtual Screening Prioritizes Candidate Allosteric Modulators of TIMP2: Computational Identification and Structural Characterization of a Cryptic Binding Site"
+      ],
+      "prefix": "10.26434",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0006-5096-4424",
+          "authenticated-orcid": true,
+          "given": "Joshua",
+          "family": "Curry",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Pierce College",
+              "place": [
+                "United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "link": [
+        {
+          "URL": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2025-rq1vl/v12",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            7
+          ]
+        ],
+        "date-time": "2026-12-07T04:20:32Z",
+        "timestamp": 1796617232000
+      },
+      "score": 103.90216,
+      "resource": {
+        "primary": {
+          "URL": "https://chemrxiv.org/doi/full/10.26434/chemrxiv-2025-rq1vl/v12"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            6
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.26434/chemrxiv-2025-rq1vl/v12",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            6
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

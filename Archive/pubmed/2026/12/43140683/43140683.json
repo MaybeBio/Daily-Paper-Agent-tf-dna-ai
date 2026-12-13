@@ -1,0 +1,233 @@
+{
+  "identity": {
+    "pmid": "43140683",
+    "doi": "10.1177/11769351261492004",
+    "title": "A Hypoxia and ER Stress-Related Gene Signature for Prognostic Prediction in Glioblastoma: An Integrated Machine Learning Approach."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Glioblastoma (GBM) is among the most aggressive primary brain tumors and carries a dismal prognosis. Hypoxia and endoplasmic reticulum (ER) stress have been proven to promote the development of GBM, but their combined role in the prognosis of GBM has yet to be clarified. OBJECTIVE: The goal of the present study was to characterize the molecular signature arising from the interplay of hypoxia and ER stress in GBM and to evaluate its prognostic value. METHODS: Differentially expressed genes (DEGs) between GBM and normal tissues were identified from the GSE116520 dataset using the limma package. Hypoxia- and ER stress-related DEGs were intersected to obtain a focused gene set. A prognostic model was constructed using LASSO Cox regression in the TCGA-GBM cohort. Weighted gene co-expression network analysis (WGCNA) was performed to identify key modules, and hub genes were further selected using Support Vector Machine (SVM) and Random Forest (RF) algorithms. The hub genes were validated through transcription factor analysis, methylation profiling, immune infiltration assessment, and single-cell RNA-seq analysis. RESULTS: A total of 265 HEDEGs were identified. A four-gene prognostic model comprising SPP1, CYGB, PLAUR, and HSPB1 stratified patients into groups with different overall survival outcomes in the training and internal validation datasets. Consensus clustering identified two molecular subtypes with distinct immune characteristics and survival outcomes. Integrated WGCNA and machine-learning analyses identified KCNMA1, ANGPT2, and XBP1 as candidate hub genes. Higher ANGPT2 and XBP1 expression was associated with poorer overall survival, whereas higher KCNMA1 expression was associated with better survival. Single-cell analysis revealed distinct cell-type-specific expression patterns of these genes within the GBM microenvironment. CONCLUSION: This study developed a four-gene prognostic model and identified three candidate hub genes associated with hypoxia and ER stress in GBM. These findings provide a basis for further investigation of stress-related molecular heterogeneity and prognostic stratification, although independent external validation and experimental confirmation are required.",
+    "keywords": [
+      "ER Stress",
+      "Glioblastoma (GBM)",
+      "Hypoxia",
+      "Machine learning",
+      "prognostic biomarkers"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Qian, Jingyu",
+        "Ji, Shiliang",
+        "Jin, Fang"
+      ],
+      "short_names": [
+        "Qian J",
+        "Ji S",
+        "Jin F"
+      ],
+      "auids": [
+        "ORCID: 0000-0001-6309-6511"
+      ],
+      "affiliations": [
+        "Laboratory Center, Beijing Children's Hospital, Capital Medical University, National Center for Children's Health, Beijing, China.",
+        "Department of Pharmacy, Suzhou Hospital, Affiliated Hospital of Medical School, Nanjing University, Suzhou, China. RINGGOLD: 12581",
+        "Laboratory Center, Beijing Children's Hospital, Capital Medical University, National Center for Children's Health, Beijing, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Qian, Jingyu",
+        "short_name": "Qian J",
+        "identifiers": [
+          "0000-0001-6309-6511"
+        ],
+        "affiliations": [
+          "Laboratory Center, Beijing Children's Hospital, Capital Medical University, National Center for Children's Health, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Ji, Shiliang",
+        "short_name": "Ji S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Pharmacy, Suzhou Hospital, Affiliated Hospital of Medical School, Nanjing University, Suzhou, China."
+        ]
+      },
+      {
+        "full_name": "Jin, Fang",
+        "short_name": "Jin F",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory Center, Beijing Children's Hospital, Capital Medical University, National Center for Children's Health, Beijing, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cancer informatics"
+    ],
+    "journal_abbrev": [
+      "Cancer Inform"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/06 00:00",
+    "fetched_at": "2026-12-13 18:46:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43140683",
+      "41208987",
+      "43073779",
+      "38339384",
+      "42983362",
+      "42120472",
+      "41613945",
+      "42992195",
+      "37650991",
+      "39697704",
+      "38725627",
+      "42284987",
+      "40830558",
+      "42192326",
+      "40473799",
+      "41310468",
+      "42244292",
+      "40842996",
+      "42656193",
+      "36505280",
+      "42792820",
+      "40225293",
+      "39697698",
+      "42576525",
+      "42774450",
+      "41089329",
+      "41566326",
+      "41815152",
+      "37346073",
+      "35413821",
+      "41944918",
+      "36474171",
+      "42742779",
+      "34471502",
+      "40405297",
+      "41233664",
+      "41388523",
+      "42321658",
+      "37565732",
+      "40618698",
+      "40328901",
+      "41716413",
+      "43089348",
+      "43060454",
+      "32296458",
+      "42274933",
+      "35429411",
+      "42186940",
+      "42642681",
+      "42953621",
+      "37969372",
+      "42179790",
+      "40460484",
+      "32572951",
+      "40823088",
+      "42422066",
+      "42774276",
+      "40725410",
+      "41393259",
+      "42331202",
+      "42391245",
+      "42715252",
+      "36230961",
+      "42464188",
+      "36203606",
+      "43141131",
+      "42643961",
+      "42367122",
+      "40967560",
+      "42981373",
+      "41436831",
+      "40766337",
+      "43069822",
+      "41614933",
+      "35982954",
+      "41049291",
+      "37993598",
+      "40375702",
+      "40777122",
+      "37539935",
+      "39630160",
+      "41425595",
+      "41310846",
+      "43064956",
+      "41966662",
+      "41208974",
+      "38323183",
+      "40973872",
+      "41944114",
+      "31130992",
+      "36973787",
+      "41601657",
+      "42968014",
+      "42792990",
+      "42972374",
+      "42888438",
+      "42584769",
+      "41432483",
+      "42326009",
+      "40302809"
+    ],
+    "review": [
+      "43140683",
+      "40375702"
+    ],
+    "pmc": [
+      "13834335"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/11769351261492004?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43140683/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-HSPB1-6",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3592",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,75 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract, without access to full methods, figures, or statistical details
+- **Shared manuscript claim summary** The authors propose that a shared interface on Ku80, specifically an acidic patch within the von Willebrand A domain, serves as a multifunctional platform that engages distinct partners (histone H3, DNA ligase IV, RAP1) in a context-dependent manner to promote or impede NHEJ progression, with the L4-BRCT1/Ku80 interaction being essential for NHEJ.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials provided
+- **Missing materials affecting confidence** Full manuscript, cryo-EM structural details, mutagenesis data, functional assays, statistical analyses, and any in vivo or cellular validation
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially significant advance in understanding the non-catalytic structural roles of DNA ligase IV in NHEJ, with a compelling model of a shared Ku80 interface acting as a context-dependent interaction hub. However, the evidence base is limited to the abstract, and several key claims require detailed experimental validation that cannot be assessed from the provided material. The conceptual framework is interesting and would appeal to a specialized audience, but the strength of the conclusions cannot be fully evaluated without access to the underlying data.
+- **Who would be interested in the results, and why** Researchers in DNA repair, particularly those studying NHEJ mechanisms, structural biologists interested in multiprotein complex assembly, and scientists working on telomere biology and genome stability. The proposed "gatekeeper" role of RAP1 at telomeres and the context-dependent switching of Ku80 interactions would also interest those studying chromosome fusion pathologies and cancer biology.
+- **Major strengths** The abstract addresses a clear gap in understanding L4's non-catalytic functions. The identification of a specific interface (L4-BRCT1 with Ku80 acidic patch) and the proposal of a shared platform with context-dependent partners is conceptually elegant and testable. The inclusion of cryo-EM-derived interfaces adds structural credibility. The potential dual role in promoting repair and preventing toxic fusions at telomeres provides broad biological relevance.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The claim that the Ku80 interface interacts with histone H3, L4, and RAP1 in a context-dependent manner, and that this is essential for NHEJ.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract asserts multiple specific protein-protein interactions and their functional consequences, but no experimental data (e.g., mutagenesis, binding assays, structural overlays, or functional rescue experiments) are presented to support these claims. The "context-dependent" nature of the interactions is stated but not demonstrated.
+  - **Why it matters** The central thesis of the manuscript rests on the specificity and functional relevance of these interactions. Without direct evidence that each interaction occurs in the proposed context and that disruption of each has the predicted phenotypic outcome, the model remains speculative.
+  - **Resolution test** Provide data showing that mutations in the Ku80 acidic patch or L4-BRCT1 abolish the specific interaction and impair NHEJ, and that RAP1 competition with L4 for the same site is demonstrated in vitro and in cellular or in vivo models.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim substantiation
+  - **Claim pointer** The claim that the L4-BRCT1/Ku80 interaction is "essential for NHEJ."
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The term "essential" implies a complete loss of NHEJ function upon disruption. The abstract does not specify the assays used (e.g., plasmid-based end joining, chromosomal break repair, cell survival) or the degree of impairment observed. Partial reduction versus complete abrogation would lead to different conclusions.
+  - **Why it matters** Overstating the essentiality of an interaction without quantitative functional data could mislead the field and affect the interpretation of the proposed mechanism.
+  - **Resolution test** Show quantitative NHEJ activity data (e.g., repair efficiency, end-joining product analysis) in cells or extracts with and without the interaction, and clarify the threshold for "essential."
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Generalizability
+  - **Claim pointer** The claim that the Ku80 interface acts as a "gatekeeper" at telomeric ends to block L4 docking and prevent toxic NHEJ-mediated chromosome fusions.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract implies a physiological role at telomeres, but no data on telomere-specific assays (e.g., telomere fusion rates, RAP1 localization, or L4 recruitment in telomeric contexts) are presented. The extrapolation from in vitro or structural observations to a telomeric function is a significant leap.
+  - **Why it matters** The telomeric "gatekeeper" model is a distinctive and potentially high-impact claim. If not supported by direct experimental evidence, it could be perceived as overreach and weaken the overall credibility of the manuscript.
+  - **Resolution test** Provide data from telomere-focused experiments, such as chromosome fusion assays in RAP1-deficient or Ku80-mutant cells, and demonstrate that RAP1 competes with L4 for the Ku80 interface in a telomere-relevant context.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract
+  - **Issue** The term "shared interfaces" in the title is somewhat ambiguous, as it could refer to shared between different complexes or shared between different partners. The abstract clarifies this, but the title alone may confuse readers.
+  - **Required correction** Consider rephrasing the title to specify "shared Ku80 interface" or "multifunctional Ku80 interface" for precision.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Mechanistic detail
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract mentions "several distinct interfaces" observed in cryo-EM studies but only details one (L4-BRCT1/Ku80). The others are not described, leaving the reader with an incomplete picture of the structural findings.
+  - **Required correction** Briefly list or summarize the other interfaces in the abstract, or state that they are described in the full manuscript, to set appropriate expectations.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Context
+  - **Affected element** Literature integration
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract does not explicitly state how these findings extend or challenge the existing two-stage synaptic model beyond what is already known about L4's structural role.
+  - **Required correction** Add a sentence in the discussion or abstract clarifying the novel contribution relative to prior work on LRC-to-SRC transition.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the core claims of essentiality and context-dependent partner switching are not substantiated by the abstract-level evidence. R1-M3 is non-blocking but requires additional data to support the telomeric extrapolation.
+- **Assessment against Nature-style criteria** 
+  - Originality: The concept of a shared Ku80 interface with context-dependent partners is novel and extends current understanding of NHEJ regulation. However, the abstract does not fully demonstrate how this differs from prior descriptions of Ku80 as a scaffold.
+  - Scientific importance: If fully validated, the findings would have significant implications for DNA repair, telomere biology, and genome stability. The potential to explain how NHEJ is promoted at breaks but suppressed at telomeres is conceptually important.
+  - Interdisciplinary readership: The topic is of interest to structural biologists, DNA repair specialists, and cancer biologists, but the abstract is written in a way that is accessible to these groups. Broader appeal beyond these fields is limited.
+  - Technical soundness: Cannot be assessed from the abstract alone. The reliance on cryo-EM and functional assays is appropriate, but the absence of data prevents evaluation.
+  - Readability for nonspecialists: The abstract is reasonably clear but uses field-specific terms (e.g., LRC, SRC, BRCT domain) without definition, which may hinder nonspecialist comprehension.
+- **Recommendation posture** Supportive if technical concerns are resolved. The conceptual framework is promising and the proposed mechanism is testable, but the current abstract-level evidence is insufficient to establish the central claims. Full manuscript review would be required to assess the data quality and rigor.
+
+## Risk / unsupported claims
+- The claim that the Ku80 interface interacts with histone H3, L4, and RAP1 in a context-dependent manner is unsupported by the abstract-level evidence.
+- The claim that the L4-BRCT1/Ku80 interaction is "essential for NHEJ" is unsupported without quantitative functional data.
+- The telomeric "gatekeeper" role of RAP1 is an extrapolation that is not supported by any presented data.
+- The existence and functional relevance of "several distinct interfaces" beyond the L4-BRCT1/Ku80 interaction are mentioned but not described or evidenced.

@@ -1,0 +1,181 @@
+{
+  "identity": {
+    "pmid": "43156405",
+    "doi": "10.3389/fendo.2026.1953190",
+    "title": "Peripheral blood transcriptomics and machine learning reveal immune-metabolic dysregulation and candidate biomarkers in type 2 diabetes-associated dry eye disease."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Type 2 diabetes-associated dry eye disease (DbDE) is a common yet understudied ocular complication with incompletely defined molecular mechanisms and limited diagnostic biomarkers. This study aimed to profile the transcriptomic landscape of DbDE and identify candidate biomarkers. METHODS: Peripheral blood transcriptomic profiles from patients with DbDE (DbDE, n = 19), dry eye disease without diabetes (DE, n = 20), diabetes without dry eye disease (Db, n = 5), and healthy controls (n = 5) were analyzed. Differential expression analysis, gene set enrichment analysis (GSEA), and weighted gene co-expression network analysis (WGCNA) were performed to identify DbDE-related signatures. Machine learning algorithms and receiver operating characteristic analysis were used to prioritize and evaluate candidate biomarkers, which were validated by RT-qPCR in an independent sample set. Clinical association analyses, immune infiltration analysis, transcription factor (TF)-gene network construction, and gene-compound association analysis were subsequently conducted. RESULTS: We identified 353 candidate differentially expressed genes (DEGs) in DbDE, indicating enhanced inflammatory activity and metabolic dysregulation. GSEA revealed activation of interferon-related pathways and suppression of Notch and Wnt/beta-catenin signaling. Integrated analysis of DEGs and WGCNA identified 70 overlapping genes associated with the DbDE versus-control screen and pathway activity. Machine learning prioritized eight feature genes, among which MUC1, PF4V1, CRYBB1, and OLFM1 were significantly upregulated and validated RT-qPCR in an independent sample set. Immune analysis showed reduced CD56dim NK cells and gammadelta T-cell transcriptomic signatures, with OLFM1 positively correlated with gammadelta T-cell abundance signatures (r = 0.44, p.adj = 0.03). Gene-compound association analysis based on a toxicogenomic database identified candidate chemicals that perturb the candidate biomarkers. CONCLUSION: DbDE is characterized by interferon-driven inflammation, metabolic dysregulation, and immune alterations detectable in peripheral blood. MUC1, PF4V1, CRYBB1, and OLFM1 may serve as candidate blood- based biomarkers requiring validation in larger independent cohorts; the gene-compound associations are hypothesis-generating only.",
+    "keywords": [
+      "biomarkers",
+      "immune dysregulation",
+      "machine learning",
+      "transcriptomics",
+      "type 2 diabetes-associated dry eye disease"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Diabetes Mellitus, Type 2/complications/genetics/immunology/metabolism",
+      "*Dry Eye Syndromes/etiology/genetics/immunology/metabolism/blood",
+      "*Biomarkers/blood",
+      "Female",
+      "*Machine Learning",
+      "*Transcriptome",
+      "Male",
+      "Gene Expression Profiling",
+      "Middle Aged",
+      "Gene Regulatory Networks",
+      "Case-Control Studies",
+      "Aged"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Ou, Liling",
+        "Wang, Xuefei",
+        "Qin, Man",
+        "He, Dongqiong",
+        "Yang, Xiaochun",
+        "Duan, Wenhua"
+      ],
+      "short_names": [
+        "Ou L",
+        "Wang X",
+        "Qin M",
+        "He D",
+        "Yang X",
+        "Duan W"
+      ],
+      "auids": [],
+      "affiliations": [
+        "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China.",
+        "Medical School, Kunming University of Science and Technology, Kunming, Yunnan, China.",
+        "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China.",
+        "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China.",
+        "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China.",
+        "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Ou, Liling",
+        "short_name": "Ou L",
+        "identifiers": [],
+        "affiliations": [
+          "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Xuefei",
+        "short_name": "Wang X",
+        "identifiers": [],
+        "affiliations": [
+          "Medical School, Kunming University of Science and Technology, Kunming, Yunnan, China."
+        ]
+      },
+      {
+        "full_name": "Qin, Man",
+        "short_name": "Qin M",
+        "identifiers": [],
+        "affiliations": [
+          "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China."
+        ]
+      },
+      {
+        "full_name": "He, Dongqiong",
+        "short_name": "He D",
+        "identifiers": [],
+        "affiliations": [
+          "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China."
+        ]
+      },
+      {
+        "full_name": "Yang, Xiaochun",
+        "short_name": "Yang X",
+        "identifiers": [],
+        "affiliations": [
+          "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China."
+        ]
+      },
+      {
+        "full_name": "Duan, Wenhua",
+        "short_name": "Duan W",
+        "identifiers": [],
+        "affiliations": [
+          "The First People's Hospital of Yunnan Province (The Affiliated Hospital of Kunming University of Science and Technology), Kunming, Yunnan, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in endocrinology"
+    ],
+    "journal_abbrev": [
+      "Front Endocrinol (Lausanne)"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 05:33",
+    "fetched_at": "2026-12-13 18:46:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43156405"
+    ],
+    "review": [
+      "43156405"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/diabetestype2.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Diabetes Type 2"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43156405/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-MUC1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fendo.2026.1953190",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

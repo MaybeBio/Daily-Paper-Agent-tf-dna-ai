@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.05.771562",
+  "title": "Prediction of DNA-binding specificity from transcription factor sequences",
+  "authors": "Junchen Luo; Yunzhi Lang; Zhi Wang; Xiaoliang Sunney Xie; Mingchen Chen",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-08",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 9,
+  "one_liner_zh": "该文提出Seq2PWM深度学习框架，直接从TF DNA结合域序列预测PWM，无需蛋白-DNA复合物结构，并利用注意力定位物理互作界面，高度契合TF-DNA结合特异性预测与互作机制建模课题。",
+  "abstract": "Sequence-specific transcription factors (TFs) recognize cis-regulatory DNA through characteristic binding motifs, yet experimentally determined profiles remain unavailable for a vast portion of the TF repertoire. Here, we introduce Seq2PWM, an end-to-end deep-learning framework that predicts position weight matrices (PWMs) directly from TF DNA-binding domain sequences, completely bypassing the need for resolved protein–DNA complex structures. By translating pretrained protein language-model representations directly into nucleotide preferences, Seq2PWM successfully accommodates both individual TFs and heterodimeric complexes. Through rigorous homology-controlled evaluations, Seq2PWM accurately reconstructed experimental motifs, significantly out-performing homology-based motif transfer and the structure-based DeepPBS model. Furthermore, model-derived attention scores reliably localized to physical protein–DNA interfaces, providing structural and biophysical insight without requiring geometric inputs. These results demonstrate that protein sequence alone can drive highly scalable TF motif prediction, structural residue prioritization, and the comparative analysis of DNA-recognition specificities across evolutionary lineages.",
+  "abstract_zh": "序列特异性转录因子（TFs）通过特征性结合基序识别顺式调控DNA，然而，对于大部分转录因子库，实验确定的谱图仍然不可用。在此，我们介绍Seq2PWM，一种端到端的深度学习框架，可直接从TF DNA结合域序列预测位置权重矩阵（PWMs），完全绕过了对已解析蛋白质-DNA复合物结构的需求。通过将预训练的蛋白质语言模型表示直接转化为核苷酸偏好，Seq2PWM成功适应了单个TFs和异二聚体复合物。通过严格的同源控制评估，Seq2PWM准确重建了实验基序，显著优于基于同源性的基序转移和基于结构的DeepPBS模型。此外，模型衍生的注意力分数可靠地定位于物理蛋白质-DNA界面，无需几何输入即可提供结构和生物物理见解。这些结果表明，仅凭蛋白质序列即可驱动高度可扩展的TF基序预测、结构残基优先级排序以及跨进化谱系的DNA识别特异性比较分析。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771562",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771562",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.05.771562/index.html"
+}

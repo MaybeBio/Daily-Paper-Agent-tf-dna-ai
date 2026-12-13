@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the supplied abstract; no methods, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors introduce Seq2PWM, an end-to-end deep-learning framework that predicts position weight matrices (PWMs) directly from transcription factor (TF) DNA-binding domain sequences, without requiring protein–DNA complex structures. The framework is claimed to handle both individual TFs and heterodimeric complexes, outperform homology-based motif transfer and the structure-based DeepPBS model in homology-controlled evaluations, and produce attention scores that localize to physical protein–DNA interfaces. The authors further claim that protein sequence alone enables scalable TF motif prediction, structural residue prioritization, and comparative analysis of DNA-recognition specificities across evolutionary lineages.
+- **Visible evidence base** Abstract text only; no quantitative results, benchmark details, dataset descriptions, or methodological specifications are provided
+- **Missing materials affecting confidence** Full manuscript, methods section, all figures and tables, benchmark definitions, dataset compositions, statistical analyses, and code or model availability statements
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially valuable and timely contribution to the field of transcription factor motif prediction. The core idea of predicting PWMs directly from protein sequences using pretrained language models is conceptually appealing and could address a real gap in coverage of the TF repertoire. However, the abstract provides insufficient quantitative and methodological detail to assess the validity, robustness, and generalizability of the claimed results. Several claims, particularly regarding performance superiority and structural interpretability, cannot be evaluated from the supplied material. The work is promising but currently not established from the provided evidence.
+- **Who would be interested in the results, and why** Computational biologists and bioinformaticians working on gene regulation, transcription factor binding site prediction, and protein language model applications would be the primary audience. Additionally, experimental molecular biologists studying TF–DNA recognition and cis-regulatory element function may find the framework useful for generating hypotheses about uncharacterized TFs. The potential for cross-species comparative analysis could also attract evolutionary genomics researchers.
+- **Major strengths** The conceptual advance of bypassing structural inputs for PWM prediction is significant and could substantially expand the scope of TF motif prediction. The claimed ability to handle heterodimeric complexes is a notable extension beyond most existing methods. The proposed link between attention scores and physical protein–DNA interfaces, if validated, would provide interpretability that is often lacking in deep-learning approaches.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Seq2PWM accurately reconstructed experimental motifs, significantly out-performing homology-based motif transfer and the structure-based DeepPBS model"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims superior performance over two baseline methods but provides no quantitative metrics, no description of the evaluation dataset, no definition of "homology-controlled" conditions, and no statistical significance measures. Without these details, the claim of "significantly out-performing" cannot be assessed.
+  - **Why it matters** Performance claims are central to the paper's contribution. If the evaluation is not rigorously designed or the improvements are marginal, the practical utility of Seq2PWM would be substantially diminished. The lack of transparency in evaluation methodology prevents readers from judging whether the comparison is fair and whether the results are reproducible.
+  - **Resolution test** Provide benchmark datasets, evaluation metrics (e.g., Pearson correlation, AUC, or motif similarity scores), baseline configurations, and statistical tests with effect sizes and confidence intervals. Describe the homology-controlled splitting procedure in detail and show that results are robust across different sequence identity thresholds.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "model-derived attention scores reliably localized to physical protein–DNA interfaces, providing structural and biophysical insight without requiring geometric inputs"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim that attention scores localize to physical protein–DNA interfaces is a strong interpretability claim. The abstract provides no information on how this localization was measured, what structural data were used for validation, how many complexes were tested, or what threshold defined "reliable" localization. Attention-based interpretability is known to be fragile and requires careful validation.
+  - **Why it matters** If the interpretability claim is not rigorously supported, it could mislead users into over-trusting attention weights as structural indicators. This would undermine the biophysical insight claim and could lead to incorrect biological conclusions in downstream applications.
+  - **Resolution test** Provide quantitative comparison between attention scores and experimentally determined protein–DNA contacts (e.g., from crystal structures or cryo-EM), including correlation coefficients, precision-recall curves, and a clear definition of contact residues. Show that the localization is consistent across diverse TF families and complex types.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Generalizability and scope
+  - **Claim pointer** "Seq2PWM successfully accommodates both individual TFs and heterodimeric complexes"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not specify the range of TF families, the number of heterodimeric complexes tested, or the diversity of DNA-binding domain architectures covered. It is unclear whether the method generalizes beyond well-represented families or whether it fails on underrepresented or structurally unusual TFs.
+  - **Why it matters** The stated goal of addressing the "vast portion of the TF repertoire" for which experimental profiles are unavailable depends critically on generalization. If the method only works for a narrow set of TF families, its practical impact would be limited.
+  - **Resolution test** Report performance stratified by TF family, DNA-binding domain class, and sequence identity to training data. Include a clear description of the training and test set compositions, and demonstrate performance on held-out families that are phylogenetically distant from training examples.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity and completeness
+  - **Affected element** Method description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not describe the input representation, the architecture of Seq2PWM, or how heterodimeric inputs are encoded. The phrase "translating pretrained protein language-model representations directly into nucleotide preferences" is vague.
+  - **Required correction** Provide a brief but concrete description of the model architecture, input encoding (e.g., concatenation of monomer embeddings for heterodimers), and output layer design in the abstract or main text.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Resource availability
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** No mention of code availability, model weights, or access to the trained framework is made in the abstract.
+  - **Required correction** State clearly whether code and model weights will be made publicly available, and if so, under what license and at what repository.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Comparative analysis
+  - **Affected element** Baseline selection
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** Only two baselines are mentioned (homology-based motif transfer and DeepPBS). It is unclear whether other sequence-based deep-learning methods for motif prediction were considered.
+  - **Required correction** Justify the choice of baselines and, if applicable, include comparisons with other relevant sequence-based predictors to position the method within the current landscape.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Scope of claims
+  - **Affected element** Evolutionary analysis claim
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The claim that the method enables "comparative analysis of DNA-recognition specificities across evolutionary lineages" is presented without any example or validation.
+  - **Required correction** Provide at least one illustrative example of a cross-species comparative analysis, or temper the claim to reflect what is demonstrated in the manuscript.
+
+## Risk / unsupported claims
+- The claim of significant outperformance over homology-based motif transfer and DeepPBS is unsupported due to the absence of quantitative results and evaluation details.
+- The claim that attention scores "reliably localized" to protein–DNA interfaces is unsupported without validation metrics and structural comparison data.
+- The claim that the method "successfully accommodates" heterodimeric complexes is unverifiable without details on the number and diversity of complexes tested.
+- The claim that protein sequence alone enables "structural residue prioritization" is not substantiated in the abstract.
+- The claim of enabling "comparative analysis of DNA-recognition specificities across evolutionary lineages" is presented as a capability but not demonstrated.
+- The generalizability of the method to the "vast portion of the TF repertoire" is not assessable without information on training data coverage and family-wise performance.

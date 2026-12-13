@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to figures, tables, methods, or supplementary materials
+- **Shared manuscript claim summary** The authors integrated single-cell expression QTLs, bulk chromatin accessibility QTLs, and deep learning predicted variant effects to interpret regulatory architectures at immune-related GWAS loci in CD4+ T lymphocytes. They report that predicted variant effects correlate with molecular QTLs but capture only a small fraction of empirically detected molQTLs, and that molQTLs, especially chromatin effects, nominate potential drivers for 39.1% of immune-related GWAS loci, with deep learning contributing insights for 14.3% of loci.
+- **Visible evidence base** Abstract text only; no quantitative details, statistical measures, or methodological specifics are provided
+- **Missing materials affecting confidence** Full manuscript, methods, figures, tables, supplementary data, and any validation or sensitivity analyses
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially valuable integrative framework for interpreting regulatory variants at immune-related GWAS loci. The central message, that empirical multi-omic QTLs outperform predictive models in nominating causal variants, is timely and of interest to the functional genomics community. However, the abstract lacks sufficient quantitative detail to evaluate the robustness of the claims, and several statements are ambiguous regarding the analytical pipeline and the definition of key metrics. The work appears promising but the case is not fully established from the abstract alone.
+- **Who would be interested in the results, and why** Researchers in functional genomics, statistical genetics, and immunogenomics would be interested. The work addresses a central challenge in post-GWAS interpretation, namely prioritizing causal variants and linking them to molecular mechanisms. The comparison of empirical QTLs with deep learning predictions is directly relevant to those developing or applying variant effect predictors. The focus on CD4+ T lymphocytes and immune-related traits also targets investigators studying autoimmune and inflammatory diseases.
+- **Major strengths** The integration of multiple molecular layers (expression, chromatin accessibility, predicted transcription factor binding) is a strength, as is the explicit comparison between empirical and predictive approaches. The focus on a clinically relevant cell type and trait class enhances translational relevance. The reported finding that predictive models capture only a small fraction of empirical molQTLs is an important cautionary message for the field.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that "predicted variant effects correlated with molecular QTLs" and that "only a small fraction of empirically detected molQTLs was discovered by predictive models."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not report the magnitude of the correlation, the definition of "discovered," or the thresholds used to call a molQTL as predicted. Without these details, the reader cannot assess whether the correlation is biologically meaningful or whether the "small fraction" reflects a stringent threshold, a mismatch in variant representation, or a genuine limitation of the predictive model.
+  - **Why it matters** The central comparative claim of the paper rests on this quantitative relationship. If the correlation is weak or the discovery fraction is threshold-dependent, the conclusions could change substantially. The lack of specificity prevents evaluation of the robustness and generalizability of the finding.
+  - **Resolution test** Provide the correlation coefficient and its confidence interval, define the prediction calling threshold, and report the discovery fraction across a range of thresholds. Show that the result is not an artifact of variant annotation or LD structure.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors state that "molQTLs, primarily those affecting chromatin, indicated potential molecular drivers for 39.1% of immune-related GWAS loci, with the deep learning approach providing insights into 14.3% of GWAS loci."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not define what constitutes a "potential molecular driver" or what "providing insights" means. It is unclear whether these percentages refer to loci with at least one colocalized QTL, loci with a credible set variant overlapping a QTL, or loci where a causal gene was nominated. The overlap between the 39.1% and 14.3% is also not stated, making it impossible to assess the incremental value of the deep learning approach.
+  - **Why it matters** These percentages are the headline quantitative results. Without clear definitions and an indication of overlap, the reader cannot interpret the contribution of each approach or the combined yield. The claim of "insights" from deep learning is especially vague and could be interpreted as either additive or redundant.
+  - **Resolution test** Define the criteria for "potential molecular driver" and "insights" explicitly. Report the number of loci identified by each approach separately and jointly, and provide a Venn-style breakdown or equivalent contingency table.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Reproducibility and data availability
+  - **Claim pointer** The authors describe "inferred directional relationships between accessibility and transcription."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not describe the method used to infer directionality, nor the statistical support for these inferences. Directional claims are notoriously difficult to establish from observational QTL data, and the abstract gives no indication of how confounding by LD, pleiotropy, or shared regulatory elements was addressed.
+  - **Why it matters** If the directional inferences are not rigorously supported, they could mislead downstream interpretation. The claim is presented as a finding, but the abstract provides no basis for evaluating its validity.
+  - **Resolution test** Describe the inference method, report the number of loci with directional calls, and provide sensitivity analyses or validation (e.g., mediation analysis, fine-mapping, or experimental perturbation) supporting the directionality claims.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity and precision
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "regulatory architectures" is used in the title and abstract but is not defined. It is unclear whether this refers to the set of variants, genes, and regulatory elements at a locus, or to a specific statistical model of regulation.
+  - **Required correction** Define "regulatory architectures" explicitly in the introduction or methods, and use the term consistently throughout.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Clarity and precision
+  - **Affected element** Reporting of cell type and data types
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract mentions "single-cell expression and bulk chromatin accessibility profiles" but does not specify the number of donors, cells, or the exact assay types (e.g., scRNA-seq, ATAC-seq). This limits the reader's ability to gauge the scale and power of the study.
+  - **Required correction** Include the number of donors and cells, and specify the assay types in the abstract or at least in the results section.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Clarity and precision
+  - **Affected element** Statistical reporting
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not report any measures of uncertainty or significance for the key percentages (39.1% and 14.3%). It is unclear whether these are point estimates or whether confidence intervals were computed.
+  - **Required correction** Report confidence intervals or bootstrap estimates for the key percentages, and state the significance thresholds used for QTL discovery and colocalization.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the central quantitative claims cannot be evaluated without definitions and statistical detail. R1-M3 is important but not necessarily blocking if the directional inference is presented as exploratory.
+- **Assessment against Nature-style criteria** Originality: The integration of single-cell expression QTLs with bulk chromatin QTLs and deep learning predictions is a novel combination, though each component is established. Scientific importance: The question of how to prioritize variants at GWAS loci is of high importance, and the comparative finding is potentially influential. Interdisciplinary readership: The work bridges statistical genetics, functional genomics, and immunology, and should appeal to a broad audience. Technical soundness: Cannot be fully assessed from the abstract; the lack of quantitative detail is a concern. Readability for nonspecialists: The abstract is generally clear but uses field-specific terms without definition, which may limit accessibility.
+- **Recommendation posture** Supportive if technical concerns are resolved. The conceptual framework and the comparative message are valuable, but the abstract does not provide sufficient evidence to establish the quantitative claims. A revised version with explicit definitions, statistical detail, and sensitivity analyses would strengthen the case considerably.
+
+## Risk / unsupported claims
+- The claim that "predicted variant effects correlated with molecular QTLs" is unsupported without reporting the correlation coefficient and its significance.
+- The claim that "only a small fraction of empirically detected molQTLs was discovered by predictive models" is unsupported without defining the discovery threshold and reporting the fraction with confidence intervals.
+- The percentages 39.1% and 14.3% for GWAS loci are unsupported without definitions of "potential molecular driver" and "insights," and without reporting the overlap between the two sets.
+- The "inferred directional relationships between accessibility and transcription" are unsupported without describing the inference method and its statistical basis.
+- The statement that "molQTLs, primarily those affecting chromatin, indicated potential molecular drivers" is ambiguous and cannot be evaluated without a clear definition of "driver" and the criteria for nomination.

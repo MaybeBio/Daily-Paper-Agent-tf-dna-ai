@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no methods, figures, tables, or supplementary material provided
+- **Shared manuscript claim summary** The authors introduce NA-MPNN, a message-passing neural network using a shared geometric graph framework for proteins, DNA, and RNA. They claim it outperforms previous methods on RNA pseudoknot sequence design and fixed-dock protein-DNA specificity prediction from predicted geometries, enables sequence design of DNA and protein-bound nucleic acids, and should be useful for de novo design and structure-based specificity assessment.
+- **Visible evidence base** Abstract text only; no quantitative results, benchmark details, dataset descriptions, or statistical analyses are provided
+- **Missing materials affecting confidence** Full manuscript, methods section, all figures and tables, benchmark definitions, training and test data splits, baseline comparisons, hyperparameters, code availability, and any statistical significance testing
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially valuable contribution to the field of nucleic acid inverse folding by proposing a unified model for proteins, DNA, and RNA. The conceptual framing is clear and the claimed applications are of interest. However, the abstract alone provides no quantitative evidence, no benchmark specifications, and no methodological detail. The core claims of performance improvement and broad applicability cannot be evaluated from the supplied material. The work may be significant, but the case is not established at this stage.
+- **Who would be interested in the results, and why** Researchers in computational protein and nucleic acid design, structural biology, and synthetic biology would be interested. Those working on RNA design, DNA-binding protein specificity prediction, and de novo nucleic acid design would find a unified model potentially useful for reducing task-specific tool fragmentation and improving generalization across nucleic acid types.
+- **Major strengths** The conceptual unification of protein, DNA, and RNA inverse folding within a single geometric graph framework is a clear and potentially impactful idea. The abstract identifies a genuine gap in the field, namely the absence of a unified deep learning model for nucleic acid inverse folding. The claimed extension to protein-bound nucleic acids and DNA sequence design suggests a broader scope than existing task-specific tools.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "NA-MPNN outperforms previous methods on RNA pseudoknot sequence design and fixed-dock protein-DNA specificity prediction from predicted geometries"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract states that NA-MPNN outperforms previous methods but provides no quantitative results, no named baselines, no metrics, and no statistical significance. Without these, the performance claim is unverifiable.
+  - **Why it matters** The central claim of the work is superiority over existing methods. If this is not supported with concrete numbers and appropriate comparisons, the contribution cannot be assessed relative to the state of the art.
+  - **Resolution test** Provide benchmark results with named baselines, evaluation metrics, and confidence intervals or significance tests for both RNA pseudoknot design and protein-DNA specificity prediction tasks.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** "a message-passing neural network that represents proteins, DNA and RNA within a shared geometric graph framework"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract describes the model architecture at a high level but provides no detail on graph construction, node and edge features, training procedure, or how the shared framework handles the distinct chemical and structural properties of proteins versus nucleic acids.
+  - **Why it matters** Without methodological detail, the novelty and technical soundness of the approach cannot be evaluated. The claim of a "shared" framework is central, but it is unclear whether this is a trivial extension of existing protein MPNNs or a substantive new design.
+  - **Resolution test** Describe the graph representation, feature sets, and training protocol in the methods section, and clarify how the model accounts for nucleic acid-specific interactions such as base pairing and stacking.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scope validation
+  - **Claim pointer** "enabling sequence design of DNA and protein-bound nucleic acids"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract claims that NA-MPNN enables DNA and protein-bound nucleic acid design, but no results are shown for these tasks. It is unclear whether these are demonstrated capabilities or speculative extensions.
+  - **Why it matters** The broader applicability claim is a key differentiator from existing tools. If these capabilities are not demonstrated with results, the claim is unsupported and may overstate the model's utility.
+  - **Resolution test** Include results for DNA sequence design and protein-bound nucleic acid design tasks, with appropriate benchmarks and comparisons to relevant baselines.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "fixed-dock" is used without definition. It is unclear whether this refers to a specific docking protocol or a general assumption of fixed protein geometry.
+  - **Required correction** Define "fixed-dock" in the abstract or methods, or rephrase to avoid ambiguity.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Resource availability
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** No mention of code or model availability. For a method paper, reproducibility is a key expectation.
+  - **Required correction** State in the abstract or methods whether code and trained models will be made publicly available.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scope clarity
+  - **Affected element** Claim of utility
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "should be useful for de novo design of nucleic acids and structure-based assessment of DNA-binding specificity" is speculative and not tied to any demonstrated result.
+  - **Required correction** Either provide evidence for these applications or rephrase as a forward-looking statement clearly separated from demonstrated results.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative results, methodological detail, and demonstrated scope for DNA and protein-bound nucleic acid design means the core claims are not currently supported.
+- **Assessment against Nature-style criteria** Originality is potentially high, as a unified model for nucleic acid inverse folding appears to be a novel contribution. Scientific importance is potentially significant given the fragmented nature of existing tools and the broad applicability of a unified approach. Interdisciplinary readership is plausible, spanning computational biology, structural biology, and synthetic biology. Technical soundness cannot be assessed from the abstract alone. Readability for nonspecialists is adequate, with clear framing of the problem and approach, though some terms such as "fixed-dock" and "message-passing neural network" may require elaboration for a broader audience.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual contribution is promising, but the abstract lacks the quantitative and methodological support needed to evaluate the claims. A full manuscript with detailed methods, benchmark results, and demonstrated scope would be required to assess whether the case can be made.
+
+## Risk / unsupported claims
+- The claim of outperforming previous methods on RNA pseudoknot design and protein-DNA specificity prediction is unsupported without quantitative results.
+- The claim of enabling DNA and protein-bound nucleic acid design is unsupported without demonstrated results for these tasks.
+- The statement that the model "should be useful" for de novo design and specificity assessment is speculative and not tied to evidence.
+- The novelty of the shared geometric graph framework cannot be evaluated without methodological detail and comparison to existing approaches.

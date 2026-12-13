@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.05.771559",
+  "title": "SNPeBoT2: Structure-Based Learning Enables Proteome-Wide Prediction of SNP Effects on Transcription Factor Binding and Links Regulatory Variants to Disease",
+  "authors": "Patrick Gohl; Baldomero Oliva",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-08",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 8,
+  "one_liner_zh": "该文提出基于结构的深度学习模型SNPeBoT2，实现全蛋白质组范围内预测SNP对转录因子结合的影响，并关联疾病变异，核心聚焦TF-DNA互作与结合位点预测，方法为AI建模，高度匹配本课题。",
+  "abstract": "Motivation Identifying the functional impact of non-coding genetic variants remains a major challenge in human genetics. A substantial fraction of disease-associated SNPs are thought to exert their effects by altering transcription factor (TF) binding and consequently gene regulation. Although numerous computational methods have been developed to predict these effects, their accuracy and applicability remain limited. Previously we have published a model predicting effects of SNPs on TF-DNA binding, however, its applicability depended on the availability of Protein Binding Microarray (PBM) data, restricting its use to a subset of TFs. Here, we present SNPeBoT2, a new framework designed to overcome this limitation and enable genome-wide assessment of regulatory variants across virtually all TFs. Beyond predicting TF-binding alterations, SNPeBoT2 provides a direct framework for linking regulatory variants to disease-associated mechanisms, substantially expanding the scope and translational relevance of the original method. Results The SNPeBoT2 baseline model compares favorably with benchmark tools tested in terms of Allele Specific Binding (ASB) recall rate while maintaining a competitive, if not the best, accuracy. Our family specific models were able to improve upon the baseline model when tested on holdout data, and provide an estimate of the amount of extra training data necessary for desirable performance in transfer learning applications. Additionally we show how SNPeBoT2 is used to filter out predicted disease relevant SNPs from an example set of 15. Availability and Implementation Web server located at https://snpebot2.upf.edu and a standalone locally installable package freely available at https://github.com/structuralbioinformatics/SNPeBoT2 Zenodo: doi:10.5281/zenodo.20719064 Contact: baldo.oliva@upf.edu",
+  "abstract_zh": "动机 识别非编码遗传变异的功能影响仍然是人类遗传学中的重大挑战。相当一部分疾病相关SNP被认为通过改变转录因子（TF）结合及随之而来的基因调控来发挥其作用。尽管已开发出众多计算方法来预测这些效应，但其准确性和适用性仍有限。此前，我们发布了一个预测SNP对TF-DNA结合影响的模型，然而其适用性依赖于蛋白质结合微阵列（PBM）数据的可用性，从而限制了其对TF子集的使用。在此，我们提出SNPeBoT2，这是一个新框架，旨在克服这一限制，并实现对几乎所有TF的调控变异进行全基因组评估。除了预测TF结合改变外，SNPeBoT2还提供了一个直接框架，将调控变异与疾病相关机制联系起来，大幅扩展了原始方法的范围和转化相关性。结果 SNPeBoT2基线模型在等位基因特异性结合（ASB）召回率方面与基准工具相比表现优异，同时保持了具有竞争力（若非最佳）的准确性。我们的家族特异性模型在保留数据测试时能够优于基线模型，并提供了在迁移学习应用中达到理想性能所需的额外训练数据量的估计。此外，我们展示了如何使用SNPeBoT2从示例集15中筛选出预测的疾病相关SNP。可用性与实现 网络服务器位于https://snpebot2.upf.edu，独立本地安装包可在https://github.com/structuralbioinformatics/SNPeBoT2免费获取，Zenodo: doi:10.5281/zenodo.20719064。联系方式：baldo.oliva@upf.edu",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771559",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771559",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.05.771559/index.html"
+}

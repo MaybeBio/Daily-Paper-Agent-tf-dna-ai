@@ -1,0 +1,80 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors report that HvWRKY33, a salt-responsive WRKY transcription factor in barley, negatively regulates salt tolerance. CRISPR/Cas9 loss-of-function mutants show enhanced salt tolerance under 4-week salt treatment, with higher shoot K(+)/Na(+) ratio. The protein is a nuclear-localised transcriptional activator. RNA-seq and DAP-seq integration identified 14 downstream candidate genes, with HvAATP1 and HvFAR5 verified as direct targets via multiple assays. Three haplotypes from two nonsynonymous mutations were found among 305 barley accessions. The authors propose HvWRKY33 as a novel gene-editing target for salt-tolerant barley breeding.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary data provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, RNA-seq and DAP-seq datasets, statistical details, mutant generation and validation data, haplotype analysis methodology, and any supplementary information
+
+## Reviewer
+- **Overall assessment** The abstract presents a coherent and potentially interesting story linking a WRKY transcription factor to salt tolerance in barley, with a plausible mechanistic chain from phenotype to molecular targets to natural variation. However, the abstract alone provides insufficient detail to evaluate the robustness of the experimental design, the quality of the data, or the strength of the conclusions. Several claims, particularly those involving integrative genomics and direct target validation, require careful scrutiny of the underlying data. The work is likely of interest to the plant abiotic stress and crop breeding communities, but the case is not fully established from the supplied material.
+- **Who would be interested in the results, and why** Researchers studying plant transcription factors in abiotic stress responses, particularly salt tolerance mechanisms in cereals. Barley breeders and geneticists interested in natural allelic variation and CRISPR-based improvement strategies would also find the haplotype analysis and proposed gene-editing target relevant. The work may also appeal to those working on WRKY family functional diversification across species.
+- **Major strengths** The study combines phenotypic analysis of CRISPR mutants with transcriptomic and DNA-binding data to identify direct targets, which is a rigorous approach. The use of multiple independent assays (RT-qPCR, LUC, Y1H, AlphaFold3) to validate promoter interactions strengthens the target identification. The inclusion of natural variation data across 305 accessions adds translational relevance. The negative regulator phenotype is clearly defined with a physiological metric (K(+)/Na(+) ratio).
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "the wrky33 mutants showed enhanced salt tolerance compared to the WT seedlings, as reflected by a higher K(+)/Na(+) ratio in shoots"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract reports a single physiological parameter (shoot K(+)/Na(+) ratio) as the basis for the salt tolerance phenotype. It is unclear whether other key parameters such as biomass, survival rate, chlorophyll content, or root length were measured. A single ion ratio, while informative, may not fully capture the complexity of salt tolerance, and the magnitude of the difference and statistical power are not reported.
+  - **Why it matters** Salt tolerance is a multigenic and physiologically complex trait. Over-reliance on one parameter could overstate the phenotypic effect. Without additional physiological or growth-based metrics, the claim of "enhanced salt tolerance" is not fully supported.
+  - **Resolution test** Provide data on multiple independent physiological parameters (e.g., fresh weight, survival rate, root length) with statistical analysis, and show that the K(+)/Na(+) phenotype is consistent with these additional metrics.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Integrative analysis on RNA-seq and DAP-seq finally identified 14 downstream candidate genes regulated by HvWRKY33"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract does not describe the criteria used to integrate RNA-seq and DAP-seq data to arrive at 14 candidate genes. It is unclear whether these genes were selected based on binding proximity, expression change direction, statistical thresholds, or a combination. The overlap between salt-responsive DEGs and DAP-seq peaks is not quantified.
+  - **Why it matters** The identification of direct targets is central to the mechanistic claim. Without transparent and rigorous integration criteria, the 14-gene list could be arbitrary or biased, and the subsequent validation of only two genes may not be representative.
+  - **Resolution test** Describe the exact bioinformatic pipeline, including thresholds for differential expression, peak calling, and gene assignment. Show the overlap statistics and provide a full list of the 14 candidates with supporting evidence for each.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "RT-qPCR, luciferase (LUC), AlphaFold3 prediction and yeast one-hybrid (Y1H) assays verified that HvWRKY33 interacts with the promoters of AAA-ATPase 1 (HvAATP1) and fatty acid reductase 5 (HvFAR5)"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract lists four assays as verification of promoter interaction, but does not specify which assay was used for which gene, nor the nature of the results. AlphaFold3 prediction is a computational tool and is not a functional validation; its inclusion alongside experimental assays as "verification" is methodologically questionable. The direction of regulation (activation or repression) for each target is not stated.
+  - **Why it matters** Direct target validation is the cornerstone of the proposed mechanism. If the experimental evidence is not clearly separated from computational prediction, the strength of the claim is diluted. The regulatory direction is essential for understanding how HvWRKY33 negatively regulates salt tolerance.
+  - **Resolution test** Clearly state which experimental assay supports each gene, provide quantitative results (e.g., fold-change in LUC activity, Y1H growth dilution), and separate AlphaFold3 predictions from experimental validation. Specify whether HvWRKY33 activates or represses each target.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scientific importance
+  - **Claim pointer** "This study reveals a novel strategy of HvWRKY33 in regulating salt tolerance in barley, which may provide novel gene-editing target for crop breeding with high salt tolerance"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract does not explain how the identified downstream genes (HvAATP1 and HvFAR5) functionally connect to the salt tolerance phenotype. The physiological relevance of these targets is not described, and the "novel strategy" is not articulated beyond the identification of a negative regulator.
+  - **Why it matters** For the work to have broad impact, the mechanistic link from HvWRKY33 to the phenotype via its targets must be at least outlined. Without this, the claim of a "novel strategy" is not substantiated, and the breeding relevance is speculative.
+  - **Resolution test** Provide functional evidence or a clear model linking HvAATP1 and HvFAR5 to ion homeostasis or salt tolerance, and articulate how the regulatory module constitutes a novel strategy compared to known mechanisms.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract uses "K(+)/Na(+) ratio" without defining the physiological significance for readers outside the salt stress field.
+  - **Required correction** Add a brief clause explaining why this ratio is a key indicator of salt tolerance, e.g., "a higher K(+)/Na(+) ratio, a critical determinant of ion homeostasis under salt stress."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Mutant description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states "three loss-of-function mutants" but does not specify whether these are independent alleles or the same allele in different lines, nor the nature of the mutations (frameshift, early stop, deletion).
+  - **Required correction** Specify the number of independent alleles and the mutation type for each, as this affects the confidence in the phenotype being due to HvWRKY33 loss of function.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Haplotype analysis
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract reports "two nonsynonymous mutations composing three haplotypes" but does not state whether these mutations affect protein function or are associated with salt tolerance variation in the 305 accessions.
+  - **Required correction** Clarify whether the haplotypes correlate with phenotypic variation in salt tolerance, or state that this is not yet tested.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (phenotype based on single parameter), R1-M2 (integration criteria for target identification not described), R1-M3 (conflation of computational prediction with experimental validation; regulatory direction not specified)
+- **Assessment against Nature-style criteria** Originality: The identification of a WRKY negative regulator in barley salt tolerance with direct targets is a useful contribution, though WRKY involvement in salt stress is not unprecedented. Scientific importance: The work has potential relevance for barley breeding, but the physiological link from targets to phenotype is not established in the abstract. Interdisciplinary readership: The abstract is accessible to plant molecular biologists and breeders, but the narrow focus on one crop and one pathway may limit broader appeal. Technical soundness: The multi-assay approach is commendable, but the abstract lacks sufficient detail to assess rigor, particularly in the genomics integration and target validation. Readability for nonspecialists: The abstract is generally clear but uses field-specific terms without explanation.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a plausible and potentially valuable study, but the lack of methodological detail and the identified technical concerns prevent a supportive recommendation. The authors should provide the full manuscript with detailed methods and results to allow proper evaluation.
+
+## Risk / unsupported claims
+- The claim of "enhanced salt tolerance" is not fully supported by a single physiological parameter (K(+)/Na(+) ratio) without additional growth or survival data.
+- The "novel strategy" claim is not substantiated without a functional model linking HvAATP1 and HvFAR5 to the phenotype.
+- The use of AlphaFold3 prediction as "verification" of promoter interaction is not appropriate; computational predictions are not experimental validation.
+- The haplotype analysis is reported without any indication of functional or phenotypic association, making its relevance to breeding speculative.
+- The regulatory direction (activation vs. repression) of HvWRKY33 on its targets is not stated, which is essential for the mechanistic model.

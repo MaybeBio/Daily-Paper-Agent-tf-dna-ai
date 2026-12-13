@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, or data are available for evaluation
+- **Shared manuscript claim summary** The authors report that Dps, a stationary-phase nucleoid-associated protein, binds to both free and cell-surface lipopolysaccharide and forms liquid-liquid phase separated condensates with LPS, analogous to previously reported behavior of HU-A and HU-B. They further suggest that eDNA, LPS, HU-A, HU-B, and Dps can co-exist in the extracellular matrix of biofilms in variegated LLPS states.
+- **Visible evidence base** Abstract text only; no experimental details, quantitative data, or methodological information provided
+- **Missing materials affecting confidence** Full manuscript, methods section, all figures and tables, statistical analyses, experimental replicates, and any control experiments
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting extension of prior work on nucleoid-associated proteins and lipopolysaccharide interactions in biofilm-mimetic systems. However, the claims are stated without any supporting experimental detail, and the central assertion regarding coexistence of multiple components in variegated LLPS states is speculative. The work cannot be evaluated for technical soundness from the supplied material.
+- **Who would be interested in the results, and why** Researchers studying bacterial biofilm formation, nucleoid-associated proteins, phase separation in biological systems, and the biophysical properties of the extracellular matrix. The potential link between stationary-phase proteins and biofilm architecture could interest microbiologists and biophysicists working at the interface of these fields.
+- **Major strengths** The conceptual framing builds logically on prior published work regarding HU-A and HU-B interactions with LPS. The hypothesis that Dps may play a role analogous to growth-phase NAPs in biofilm contexts is biologically plausible and worth testing.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that Dps binds to both f-LPS and c-LPS and forms LLPS condensates.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No experimental data, methods, or quantitative results are presented to support the binding and phase separation claims. The abstract provides no information on how binding was assayed, what concentrations were used, how phase separation was characterized, or what controls were performed.
+  - **Why it matters** The central claims of the manuscript rest entirely on experimental evidence that is not visible in the supplied material. Without this information, the claims cannot be verified or reproduced.
+  - **Resolution test** Provide the full methods and results sections demonstrating binding assays (e.g., pull-down, fluorescence, or surface plasmon resonance) and phase separation characterization (e.g., microscopy, turbidity, or rheology) with appropriate controls.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim scope
+  - **Claim pointer** The authors state that eDNA, LPS, HU-A, HU-B, and Dps can co-exist in the extracellular matrix of a bacterial biofilm in variegated LLPS states.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** This claim extends beyond the reported data. The abstract describes experiments with Dps and LPS only, yet the conclusion asserts coexistence of five components in a native biofilm context. No evidence is presented for simultaneous presence, interaction, or phase behavior of all components together.
+  - **Why it matters** The statement implies a biological conclusion about native biofilms that is not supported by the described experiments. Overreach in the abstract could mislead readers about the scope of the findings.
+  - **Resolution test** Either restrict the claim to the in vitro system studied or provide direct evidence from biofilm samples demonstrating co-localization and phase behavior of all five components.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Contextual novelty
+  - **Claim pointer** The authors frame the work as an extension of prior findings on HU-A and HU-B binding to LPS.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not clarify what is conceptually new beyond the prior work on HU-A and HU-B. If Dps behaves similarly to HU-A and HU-B, the incremental advance may be limited unless the authors identify distinct features of Dps behavior or functional consequences.
+  - **Why it matters** For a broad-interest venue, the novelty must be explicit. The abstract currently reads as a confirmatory study of a known phenomenon with a different protein.
+  - **Resolution test** Clearly articulate what is mechanistically or functionally distinct about Dps-LPS interactions compared to HU-A and HU-B, or what new insight into biofilm biology is provided.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "variegated LLPS states" is used without definition or explanation. It is unclear whether this refers to distinct condensate compositions, morphologies, or physical properties.
+  - **Required correction** Define the term explicitly or replace with more precise language describing the observed phase behavior.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Experimental conditions
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** No information is given about buffer conditions, ionic strength, pH, or protein and LPS concentrations used in the experiments. These parameters are critical for phase separation studies.
+  - **Required correction** Include key experimental conditions in the abstract or ensure they are prominently presented in the main text.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Referencing
+  - **Affected element** Prior work
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract references prior work on HU-A and HU-B but does not provide citations. Readers cannot locate the original studies.
+  - **Required correction** Add appropriate citations for the prior work on HU-A and HU-B binding to LPS and biofilm simulacrum studies.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking. The absence of any experimental detail prevents assessment of the core claims, and the overreach in the coexistence statement must be corrected or substantiated.
+- **Assessment against Nature-style criteria** Originality: The concept is a reasonable extension of prior work but the incremental novelty is not yet clear. Scientific importance: Potentially relevant to biofilm biology and NAP function, but the significance is not established from the abstract alone. Interdisciplinary readership: The topic could appeal to microbiologists, biophysicists, and soft matter scientists, but the abstract does not frame the work accessibly for nonspecialists. Technical soundness: Cannot be assessed due to missing methods and data. Readability for nonspecialists: The abstract is concise but uses field-specific terminology without sufficient context.
+- **Recommendation posture** Currently not established from the provided evidence. The claims are plausible but unsupported in the supplied material. A full manuscript with experimental details is required for proper evaluation.
+
+## Risk / unsupported claims
+- The claim that Dps binds to f-LPS and c-LPS is unsupported by any visible data.
+- The claim that Dps forms LLPS condensates with LPS is unsupported by any visible data.
+- The claim that eDNA, LPS, HU-A, HU-B, and Dps co-exist in variegated LLPS states in native biofilms is unsupported and extends beyond the described experiments.
+- The relevance of the findings to actual biofilms, as opposed to in vitro simulacrums, is not established.

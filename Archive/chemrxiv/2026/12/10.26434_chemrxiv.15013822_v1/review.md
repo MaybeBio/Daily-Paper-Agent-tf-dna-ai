@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the supplied abstract; no full text, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors use DFT and MD simulations to show that UNA uridine modifications at T3 or T12 in the thrombin binding aptamer disrupt the TBA–thrombin interface, while modification at T7 elongates the TGT loop and strengthens interfacial contacts, thereby rationalizing experimentally observed affinity changes without invoking an alternative binding mode
+- **Visible evidence base** Abstract text only; no quantitative data, simulation protocols, or experimental references are visible
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, simulation parameters, force field details, convergence criteria, experimental affinity data, and structural coordinates
+
+## Reviewer
+- **Overall assessment** The abstract presents a mechanistically plausible and potentially valuable computational study linking position-dependent UNA modifications to aptamer binding outcomes. However, the supplied material is insufficient to evaluate the technical rigor of the simulations, the statistical significance of the observed conformational changes, or the strength of the correlation with experimental data. The central claims are scientifically interesting but currently rest on assertions that cannot be verified from the abstract alone
+- **Who would be interested in the results, and why** Researchers in aptamer engineering, nucleic acid therapeutics, and computational biophysics would find these results relevant. The work addresses a practical problem in rational aptamer design, namely predicting how backbone modifications affect target binding, and could inform experimental strategies for stabilizing aptamer–ligand complexes. The proposed mechanism, where distal modifications tune loop dynamics, may also interest those studying allosteric effects in nucleic acid structures
+- **Major strengths** The study targets a clinically relevant aptamer and a modification class with known experimental effects, providing a clear motivation. The claim that affinity changes can be explained within established binding orientations, without invoking alternative modes, is a useful conceptual contribution. The distinction between disruptive modifications at T3/T12 and beneficial modification at T7 offers a testable design principle
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract states that uU at T7 elongates the TGT loop by up to approximately 1.6 Å and that this permits adjustments strengthening key contacts at the thrombin binding interface
+  - **Evidence pointer** Location not provided
+  - **Concern** The abstract provides no information on how the 1.6 Å elongation was measured, the statistical uncertainty of this value, the number of independent simulations, or the convergence of the MD trajectories. Without these details, it is impossible to assess whether this conformational change is robust or an artifact of limited sampling
+  - **Why it matters** The central mechanistic claim depends on a specific structural change that is presented as a single number. If the elongation is not statistically significant or is force field dependent, the proposed explanation for enhanced binding at T7 would be undermined
+  - **Resolution test** Provide the distribution of TGT loop lengths across replicate simulations, convergence metrics, and a comparison of results from at least two independent force fields or simulation protocols
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence quality
+  - **Claim pointer** The abstract claims that the simulations rationalize experimentally measured decreases in thrombin affinity for TBA upon uU substitution at T3 or T12, but enhancement at T7
+  - **Evidence pointer** Location not provided
+  - **Concern** No experimental affinity values, binding assay conditions, or quantitative comparisons between simulated and measured changes are provided. The abstract asserts a correlation but does not show how the simulation results map onto the experimental data, such as changes in binding free energy or dissociation constants
+  - **Why it matters** The claim of rationalization requires a quantitative or at least semi quantitative link between simulation observables and experimental outcomes. Without this link, the agreement could be coincidental or based on qualitative trends that do not hold under closer scrutiny
+  - **Resolution test** Present a table or figure comparing experimental binding affinities for unmodified and uU modified TBA variants with simulation derived metrics, such as contact persistence or interaction energies, and discuss the degree of agreement
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility
+  - **Claim pointer** The abstract states that DFT and MD simulations were used, but no methodological details are given
+  - **Evidence pointer** Location not provided
+  - **Concern** The abstract does not specify the DFT functional, basis set, MD force field, water model, salt concentration, simulation length, temperature, or pressure coupling scheme. These parameters are essential for reproducing the work and for assessing whether the chosen methods are appropriate for studying flexible nucleic acid modifications
+  - **Why it matters** Computational results in this field are highly sensitive to methodological choices. Without this information, the technical soundness of the study cannot be evaluated, and other groups cannot build on the work
+  - **Resolution test** Include a methods summary in the abstract or ensure the full manuscript provides complete simulation parameters and validation against experimental structures or known TBA behavior
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract text
+  - **Issue** The phrase "unlocked nucleic acid (UNA) uridine nucleotides (uU)" is redundant, as UNA already refers to the modification class and uU specifies the nucleobase. This could confuse readers unfamiliar with the nomenclature
+  - **Required correction** Define UNA once and then use "uU" consistently, or clarify that uU denotes the UNA modified uridine
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Interpretability
+  - **Affected element** Structural description
+  - **Evidence pointer** Abstract text
+  - **Issue** The statement that uU at T7 "permits adjustments to the TT loop conformation" is vague. It is unclear whether this adjustment is a direct consequence of the TGT loop elongation or an indirect effect through allosteric coupling
+  - **Required correction** Specify the proposed causal pathway, such as whether the TGT loop elongation changes the spatial relationship between loops or alters the flexibility of the TT loop
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Generalizability
+  - **Affected element** Scope of conclusions
+  - **Evidence pointer** Abstract text
+  - **Issue** The abstract claims to "help redefine the rules for aptamer design" based on a single aptamer and a single modification type. This overgeneralizes from a case study
+  - **Required correction** Soften the language to indicate that the findings provide a proof of concept for this design strategy, pending validation in other aptamer systems
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3
+- **Assessment against Nature-style criteria** 
+  - Originality: The concept of position dependent effects of flexible backbone modifications on aptamer dynamics is not entirely new, but the specific focus on UNA in TBA and the proposed mechanism of distal modulation is a fresh angle. The originality is moderate and would be strengthened by novel mechanistic insight beyond what is already known about TBA modifications
+  - Scientific importance: The work addresses a practical problem in aptamer design, which is relevant to therapeutic and biosensor development. However, the importance is limited by the narrow scope of a single aptamer and modification type. The broader impact would depend on whether the findings generalize
+  - Interdisciplinary readership: The topic bridges nucleic acid chemistry, structural biology, and computational biophysics. The abstract is written in a way that is accessible to these communities, but the lack of methodological detail may limit its appeal to experimentalists who cannot assess the simulation quality
+  - Technical soundness: Cannot be evaluated from the abstract. The absence of simulation parameters, convergence data, and statistical analysis is a critical gap. The technical soundness is currently unverified
+  - Readability for nonspecialists: The abstract is generally clear and avoids excessive jargon, but terms like "TGT loop" and "Arg75/Arg77A interaction network" assume familiarity with TBA structure. The writing is acceptable for a specialist audience but would benefit from a brief structural context
+- **Recommendation posture** Currently not established from the provided evidence. The scientific premise is promising and the conclusions are plausible, but the abstract alone does not provide sufficient technical detail or quantitative support to assess the validity of the central claims. A full review of the manuscript would be required to determine whether the case is made
+
+## Risk / unsupported claims
+- The claim that uU at T7 strengthens key contacts at the thrombin binding interface is unsupported without quantitative interaction data
+- The claim that the simulations rationalize experimental affinity changes is unsupported without a direct comparison to experimental values
+- The claim that the observed effects do not require an alternative binding mode is unsupported without a systematic exploration of alternative binding poses
+- The general statement that the results "help redefine the rules for aptamer design" is overreaching given the single system studied
+- All quantitative claims, including the 1.6 Å elongation and the disruption of interactions with Tyr76, are unverifiable from the abstract

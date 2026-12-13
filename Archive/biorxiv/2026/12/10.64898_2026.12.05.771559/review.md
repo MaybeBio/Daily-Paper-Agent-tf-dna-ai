@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no full text, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors present SNPeBoT2, a structure-based learning framework that predicts the effects of single nucleotide polymorphisms (SNPs) on transcription factor (TF) binding across the proteome, without reliance on Protein Binding Microarray (PBM) data. The model is claimed to achieve favorable Allele Specific Binding (ASB) recall compared with benchmark tools, to improve performance via family-specific models on holdout data, and to enable filtering of disease-relevant SNPs from an example set of 15.
+- **Visible evidence base** Abstract text only; no quantitative results, benchmark details, dataset descriptions, or validation metrics are provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, benchmark definitions, training and holdout data descriptions, statistical analyses, and the example set of 15 SNPs
+
+## Reviewer
+- **Overall assessment** The abstract describes a potentially valuable extension of a prior method, addressing a clear limitation in the field by removing the dependency on PBM data. However, the abstract provides no quantitative evidence, no benchmark methodology, and no validation details. The central claims of improved recall, competitive accuracy, and utility for disease variant filtering cannot be assessed from the supplied material. The work may be of interest to the regulatory genomics and human genetics communities, but the current evidence base is insufficient to establish the case.
+- **Who would be interested in the results, and why** Researchers in regulatory genomics, computational genetics, and variant interpretation would be interested, as the method promises proteome-wide prediction of SNP effects on TF binding without PBM constraints. Clinically oriented groups working on non-coding variant prioritization in disease studies may also find the framework relevant, provided the claims are substantiated.
+- **Major strengths** The stated motivation is clear and addresses a recognized limitation in existing tools. The proposed extension to family-specific models and the explicit link to disease-relevant variant filtering suggest a translational orientation. The availability of a web server and standalone package is a practical strength for community adoption.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract claims that SNPeBoT2 "compares favorably with benchmark tools tested in terms of ASB recall rate while maintaining a competitive, if not the best, accuracy."
+  - **Evidence pointer** Abstract, Results section; location not provided
+  - **Concern** No quantitative results are presented. No recall rates, accuracy values, benchmark tool names, or statistical comparisons are given. The claim of favorable performance is unsupported by any visible data.
+  - **Why it matters** Without quantitative benchmarks and statistical context, the reader cannot evaluate whether the claimed performance is meaningful or reproducible. This is the core claim of the method's utility.
+  - **Resolution test** Provide a table or figure with ASB recall and accuracy metrics for SNPeBoT2 and all benchmark tools, including confidence intervals or significance tests, and describe the benchmark dataset and evaluation protocol.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract claims that "family specific models were able to improve upon the baseline model when tested on holdout data, and provide an estimate of the amount of extra training data necessary for desirable performance in transfer learning applications."
+  - **Evidence pointer** Abstract, Results section; location not provided
+  - **Concern** No details are provided on the family-specific models, the holdout data, the magnitude of improvement, or the method for estimating required training data. The claim is not assessable.
+  - **Why it matters** The improvement from family-specific models is a key methodological contribution. Without data on the improvement size and the estimation approach, the claim cannot be verified or compared with alternative methods.
+  - **Resolution test** Present the holdout performance metrics for baseline and family-specific models, describe the data split, and explain the estimation method for required training data with supporting results.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract claims that SNPeBoT2 "is used to filter out predicted disease relevant SNPs from an example set of 15."
+  - **Evidence pointer** Abstract, Results section; location not provided
+  - **Concern** The example set of 15 is mentioned without any description of the SNPs, the filtering criteria, the predicted outcomes, or any validation of disease relevance. The claim is anecdotal and not assessable.
+  - **Why it matters** The translational relevance of the method depends on demonstrating a credible use case. Without details on the example and any validation, the claim of disease relevance is unsupported.
+  - **Resolution test** Describe the 15 SNPs, the filtering process, the predicted effects, and any external validation or literature support for disease relevance.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract, Motivation section
+  - **Evidence pointer** Abstract, Motivation section; location not provided
+  - **Issue** The phrase "genome-wide assessment" is used, but the abstract also states "proteome-wide prediction" in the title. The scope of the method is unclear.
+  - **Required correction** Clarify whether the method operates at the genome level or the proteome level, and use consistent terminology throughout.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Abstract, Availability section
+  - **Evidence pointer** Abstract, Availability and Implementation section; location not provided
+  - **Issue** The Zenodo DOI is provided, but no version or access date is given. The standalone package is mentioned without installation or usage details.
+  - **Required correction** Provide a versioned DOI and a brief description of the package contents and dependencies.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract, Results section
+  - **Evidence pointer** Abstract, Results section; location not provided
+  - **Issue** The abstract does not state the number of TFs covered by the method, which is central to the "proteome-wide" claim.
+  - **Required correction** State the number of TFs for which predictions are possible and the basis for this coverage.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, and R1-M3 are blocking. The abstract provides no quantitative evidence for any of the three main claims. Without these data, the method's performance, improvement, and utility cannot be established.
+- **Assessment against Nature-style criteria** Originality: The extension beyond PBM dependence is a plausible incremental advance, but the abstract does not demonstrate novelty relative to existing methods. Scientific importance: The problem is important, but the abstract does not provide evidence that the method advances the field. Interdisciplinary readership: The topic is relevant to genetics and computational biology, but the abstract lacks the detail needed to engage a broad audience. Technical soundness: Not assessable from the abstract; no methods or validation are described. Readability for nonspecialists: The abstract is generally clear but uses jargon without definition, and the lack of results limits accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a potentially useful tool, but the absence of quantitative results and methodological detail prevents any assessment of validity. A revised submission with full results, benchmarks, and validation would be required for a supportive position.
+
+## Risk / unsupported claims
+- The claim of favorable ASB recall and competitive accuracy is unsupported by any data.
+- The claim of improvement from family-specific models is unsupported by any data.
+- The claim of filtering disease-relevant SNPs from an example set of 15 is unsupported by any data.
+- The "proteome-wide" and "genome-wide" scope claims are not substantiated with coverage numbers or definitions.

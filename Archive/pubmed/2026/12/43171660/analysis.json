@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43171660",
+  "title": "Identification of neutrophil extracellular trap related transcriptional signatures and candidate diagnostic genes in community acquired pneumonia using WGCNA.",
+  "authors": "Mao, Jiangnan",
+  "journal": "Revista do Instituto de Medicina Tropical de Sao Paulo",
+  "published_date": "2026-12-11",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 3,
+  "one_liner_zh": "该研究通过WGCNA和机器学习筛选社区获得性肺炎中NET相关诊断基因，虽构建了TF调控网络但核心是转录组诊断标志物，缺乏蛋白质-DNA互作建模或AI/物理模拟方法，与本课题关联较弱。",
+  "abstract": "Community-acquired pneumonia (CAP) is a prevalent and severe infectious disease with a complex pathogenesis in which immune dysregulation is pivotal. Neutrophil extracellular traps (NETs) are important defense mechanisms against pathogens but may contribute to CAP progression when excessively activated. This study aims to identify NET-related transcriptional signatures and candidate genes in CAP and evaluate their diagnostic value. Using CAP transcriptomic data from the training set GSE196399, NET-related candidate genes were screened by integrating CAP-associated differentially expressed genes, WGCNA module genes correlated with NET gene-set scores, and NET-related gene sets derived from the literature. Three machine-learning algorithms, including least absolute shrinkage and selection operator (LASSO) regression, support vector machine-recursive feature elimination (SVM-RFE), and random forest (RF), were applied to screen NET-related hub genes. Their diagnostic discriminative performance was assessed in both the training cohort and an independent validation cohort. Single-sample gene set enrichment analysis (ssGSEA) was used to calculate relative enrichment scores of immune cells in CAP samples, and associations between candidate hub genes and immune-related scores were analyzed. Regulatory networks involving miRNA and transcription factors (TF), as well as protein-protein interaction (PPI) networks, were constructed to explore functional pathways. A total of 54 NET-related candidate genes were obtained. Among these, P2RX1, ITGAM, and CD177 were identified as candidate NET-related hub genes and exhibited moderate diagnostic discriminative performance in both cohorts. Immune analyses revealed that the enrichment score for CD8+ T cells was significantly lower in the CAP group than in the control group, whereas the scores for neutrophils and Tregs were markedly higher, indicating distinct immune cell enrichment profiles between patients with CAP and healthy controls. The three hub genes were significantly correlated with enrichment scores of multiple immune cell subsets (e.g., Tregs and CD8+ T cells), suggesting potential associations between these candidate genes and immune-related transcriptional signatures in CAP. Regulatory network analyses and functional enrichment analyses underscored their potential involvement in neutrophil migration, leukocyte chemotaxis, and inflammatory pathways. In summary, this study identified three candidate NET-related genes (P2RX1, ITGAM, and CD177) with potential diagnostic discriminative value and characterized their expression patterns and immune correlations. These findings provide a basis for further investigations into NET-related transcriptional signatures and candidate diagnostic genes in CAP.",
+  "abstract_zh": "社区获得性肺炎（CAP）是一种常见且严重的感染性疾病，其发病机制复杂，其中免疫失调起关键作用。中性粒细胞胞外陷阱（NETs）是对抗病原体的重要防御机制，但过度激活时可能促进CAP进展。本研究旨在识别CAP中与NET相关的转录特征及候选基因，并评估其诊断价值。利用训练集GSE196399的CAP转录组数据，通过整合CAP相关差异表达基因、与NET基因集评分相关的WGCNA模块基因，以及文献来源的NET相关基因集，筛选NET相关候选基因。应用三种机器学习算法，包括最小绝对收缩和选择算子（LASSO）回归、支持向量机递归特征消除（SVM-RFE）和随机森林（RF），筛选NET相关核心基因。在训练队列和独立验证队列中评估其诊断区分性能。采用单样本基因集富集分析（ssGSEA）计算CAP样本中免疫细胞的相对富集分数，并分析候选核心基因与免疫相关评分之间的关联。构建涉及miRNA和转录因子（TF）的调控网络，以及蛋白质-蛋白质相互作用（PPI）网络，以探索功能通路。共获得54个NET相关候选基因。其中，P2RX1、ITGAM和CD177被确定为候选NET相关核心基因，并在两个队列中表现出中等诊断区分性能。免疫分析显示，CAP组中CD8+ T细胞的富集分数显著低于对照组，而中性粒细胞和Tregs的分数显著更高，表明CAP患者与健康对照之间存在不同的免疫细胞富集特征。三个核心基因与多种免疫细胞亚群（如Tregs和CD8+ T细胞）的富集分数显著相关，提示这些候选基因与CAP中免疫相关转录特征可能存在关联。调控网络分析和功能富集分析强调了它们在中性粒细胞迁移、白细胞趋化性和炎症通路中的潜在参与。总之，本研究识别了三个具有潜在诊断区分价值的NET相关候选基因（P2RX1、ITGAM和CD177），并表征了它们的表达模式和免疫相关性。这些发现为CAP中NET相关转录特征和候选诊断基因的进一步研究提供了基础。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43171660/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43171660/",
+  "paper_page_path": "papers/pubmed/43171660/index.html"
+}

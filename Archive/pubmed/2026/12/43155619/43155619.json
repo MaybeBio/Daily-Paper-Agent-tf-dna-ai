@@ -1,0 +1,194 @@
+{
+  "identity": {
+    "pmid": "43155619",
+    "doi": "10.1186/s12885-026-16977-1",
+    "title": "Integrating bioinformatics and experiments to identify neddylation-related prognostic features in prostate adenocarcinoma."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Targeting neddylation represents a promising treatment strategy for prostate adenocarcinoma (PRAD). This study integrated bioinformatics and experimental approaches to identify neddylation-related prognostic genes in PRAD, with the goal of providing new insights. METHODS: Public datasets were utilized for differential expression analysis, Cox regression, and machine learning algorithms to identify prognostic genes. A prognostic risk model was developed based on the biochemical recurrence (BCR) of patients and the identified prognostic genes. The tumor microenvironment, key cell populations, and causal relationships were explored using immune infiltration, single-cell RNA sequencing (scRNA-seq), and Mendelian randomization (MR). The expression of prognostic genes was subsequently validated through reverse transcription-quantitative PCR (RT-qPCR) in PRAD cell lines and a transgenic mouse model of PRAD. Additionally, pharmacological inhibition of neddylation with MLN4924 was conducted in PRAD cells to elucidate the regulatory effects of the neddylation pathway on these candidate genes. RESULTS: Four prognostic genes (TOP2A, SNRNP70, NFE2L2, and CAV1) were identified, with a prognostic risk model based on these genes effectively predicting PRAD BCR. Immune infiltration analysis demonstrated significant differences in five immune cell types, including M1 macrophages. Basal epithelial cells emerged as key populations, with SNRNP70, NFE2L2, and CAV1 exhibiting distinct expression patterns between PRAD and control samples. MR analysis indicated statistically significant associations of CAV1 (odds ratio [OR] = 0.275, P = 0.037, protective factor) and NFE2L2 (OR = 5.154, P = 0.007, risk factor) with benign prostatic neoplasm. Expression profiling revealed that TOP2A and SNRNP70 were significantly upregulated, whereas NFE2L2 and CAV1 were downregulated in both PRAD cell lines and TGMAP allograft tissues. Following MLN4924-mediated neddylation inhibition, transcriptional repression of TOP2A and SNRNP70 was observed, alongside induced expression of CAV1; however, NFE2L2 mRNA levels remained stable despite notable accumulation of its encoded NRF2 protein at the post-translational level. CONCLUSION: Four prognosis-related genes (TOP2A, SNRNP70, NFE2L2, and CAV1) were identified, and a risk model was constructed, providing valuable biomarkers and potential therapeutic targets for the management of PRAD.",
+    "keywords": [
+      "Mendelian randomization",
+      "Neddylation",
+      "Prognosis",
+      "Prostate adenocarcinoma",
+      "Single-cell RNA sequencing"
+    ],
+    "mesh_terms": [
+      "Male",
+      "*Prostatic Neoplasms/genetics/pathology/metabolism/mortality",
+      "Humans",
+      "Prognosis",
+      "Animals",
+      "*Adenocarcinoma/genetics/pathology/metabolism/mortality",
+      "Mice",
+      "*Computational Biology/methods",
+      "Gene Expression Regulation, Neoplastic",
+      "NEDD8 Protein/metabolism",
+      "Cyclopentanes/pharmacology",
+      "*Biomarkers, Tumor/genetics/metabolism",
+      "Pyrimidines/pharmacology",
+      "Cell Line, Tumor",
+      "Tumor Microenvironment/genetics",
+      "Caveolin 1/genetics",
+      "Mice, Transgenic",
+      "Gene Expression Profiling",
+      "NF-E2-Related Factor 2"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Hao-Long",
+        "Li, Na-Na",
+        "Deng, Qiong",
+        "Jin, Mei-Yu",
+        "Wang, Zhu",
+        "Liang, Hui"
+      ],
+      "short_names": [
+        "Li HL",
+        "Li NN",
+        "Deng Q",
+        "Jin MY",
+        "Wang Z",
+        "Liang H"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1460-8335"
+      ],
+      "affiliations": [
+        "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China.",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, 518055, China.",
+        "Medical Research Center, Sun Yat-Sen Memorial Hospital, Sun Yat-Sen University, Guangzhou, 510120, China.",
+        "Guangdong Provincial Key Laboratory of Malignant Tumor Epigenetics and Gene Regulation, Guangdong-Hong Kong Joint Laboratory for RNA Medicine, Sun Yat-Sen Memorial Hospital, Sun Yat-Sen University, Guangzhou, 510120, China.",
+        "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China.",
+        "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China.",
+        "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, 518055, China.",
+        "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China. wangzhu@smu.edu.cn.",
+        "Department of Urology, Surgical Building, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, No. 38 Jinglong Jianshe Road, Shenzhen, Guangdong, 518109, China. wangzhu@smu.edu.cn.",
+        "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China. lianghui8689@smu.edu.cn.",
+        "Department of Urology, Surgical Building, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, No. 38 Jinglong Jianshe Road, Shenzhen, Guangdong, 518109, China. lianghui8689@smu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Hao-Long",
+        "short_name": "Li HL",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China.",
+          "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, 518055, China."
+        ]
+      },
+      {
+        "full_name": "Li, Na-Na",
+        "short_name": "Li NN",
+        "identifiers": [],
+        "affiliations": [
+          "Medical Research Center, Sun Yat-Sen Memorial Hospital, Sun Yat-Sen University, Guangzhou, 510120, China.",
+          "Guangdong Provincial Key Laboratory of Malignant Tumor Epigenetics and Gene Regulation, Guangdong-Hong Kong Joint Laboratory for RNA Medicine, Sun Yat-Sen Memorial Hospital, Sun Yat-Sen University, Guangzhou, 510120, China."
+        ]
+      },
+      {
+        "full_name": "Deng, Qiong",
+        "short_name": "Deng Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China."
+        ]
+      },
+      {
+        "full_name": "Jin, Mei-Yu",
+        "short_name": "Jin MY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China.",
+          "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, 518055, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Zhu",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China. wangzhu@smu.edu.cn.",
+          "Department of Urology, Surgical Building, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, No. 38 Jinglong Jianshe Road, Shenzhen, Guangdong, 518109, China. wangzhu@smu.edu.cn."
+        ]
+      },
+      {
+        "full_name": "Liang, Hui",
+        "short_name": "Liang H",
+        "identifiers": [
+          "0000-0003-1460-8335"
+        ],
+        "affiliations": [
+          "Department of Urology, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, Shenzhen, 518109, China. lianghui8689@smu.edu.cn.",
+          "Department of Urology, Surgical Building, The Longhua Affiliated Hospital (People's Hospital of Longhua), School of Medicine, Southern University of Science and Technology, No. 38 Jinglong Jianshe Road, Shenzhen, Guangdong, 518109, China. lianghui8689@smu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC cancer"
+    ],
+    "journal_abbrev": [
+      "BMC Cancer"
+    ],
+    "pub_date": "2026 Sep 17",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 05:33",
+    "fetched_at": "2026-12-13 18:46:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43155619"
+    ],
+    "review": [
+      "43155619"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmccancer.biomedcentral.com/articles/10.1186/s12885-026-16977-1",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/prostatecancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Prostate Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43155619/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1007",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

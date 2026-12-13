@@ -1,0 +1,329 @@
+{
+  "identity": {
+    "pmid": "43163138",
+    "doi": "10.3389/fimmu.2026.1973642",
+    "title": "Spatially resolved multi-omics identifies an EndMT-like cell-enriched progression niche for prognostic and immunotherapeutic stratification in MIBC."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Muscle-invasive bladder cancer (MIBC) is a clinically aggressive and highly heterogeneous malignancy. The driving mechanisms remain incompletely defined, with a particular lack of systematic understanding of the spatial remodeling mechanisms within the tumor microenvironment (TME), especially those involving endothelial cells and their endothelial-to-mesenchymal transition (EndMT). METHODS: Using a cohort of 92 patients with MIBC who underwent radical cystectomy, we integrated imaging mass cytometry (IMC), spatial transcriptomics (ST), single-cell RNA sequencing (scRNA-seq), and bulk RNA sequencing (bulk RNA-seq) to characterize TME heterogeneity between the good-prognosis (GP) and poor-prognosis (PP) groups. Functional cellular niches were mapped in situ using DoRothEA-based transcription factor activity inference, cellular neighborhood analysis, and robust cell type decomposition (RCTD) spatial deconvolution. A niche-derived prognostic signature was subsequently developed by evaluating 117 machine-learning algorithm combinations and validated in independent bladder cancer and pan-cancer cohorts. RESULTS: The PP group exhibited greater activation of extracellular matrix (ECM) remodeling, angiogenesis, epithelial-mesenchymal transition (EMT), and integrin signaling. Spatial heterogeneity in collagen architecture was observed between the TME of the PP and GP tumors. Spatial omics analyses revealed enrichment of EndMT-like cells and immunosuppressive populations, including PD-1+ B cells, FoxP3+ macrophages, and PD-L1+ macrophages, in the PP group. Higher EndMT-like cell abundance was closely associated with poor prognosis. scRNA-seq analysis demonstrated that genes highly expressed in EndMT-like cells were significantly enriched in pathways related to ECM remodeling, cell migration, angiogenesis, and EMT, with the transcription factor serum response factor (SRF) implicated as a potential upstream regulator. IMC-based cellular neighborhood analysis identified an EndMT-like cell-enriched niche (CN12) that was more abundant in the PP tumors and associated with worse clinical outcomes in MIBC. Subsequent spatial transcriptomic analysis revealed increased expression of genes involved in ECM remodeling and angiogenesis within this niche. Finally, a gene signature derived from the niche showed prognostic value in MIBC, was associated with outcomes in an immunotherapy-treated cohort, and retained prognostic value across ten solid tumors (e.g., ACC, COAD, SKCM). CONCLUSIONS: This study delineates the spatial architecture of cellular niches within the TME of MIBC and identifies an EndMT-like cell-enriched niche associated with adverse outcomes. A gene signature derived from the niche shows potential for predicting poor prognosis and stratifying immunotherapy responses, thereby providing a candidate biomarker for precision postoperative management.",
+    "keywords": [
+      "EndMT-like cells",
+      "immunotherapy",
+      "muscle-invasive bladder cancer",
+      "spatial niche",
+      "spatial omics"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Urinary Bladder Neoplasms/therapy/immunology/pathology/genetics",
+      "*Endothelial-Mesenchymal Transition/genetics/immunology",
+      "*Tumor Microenvironment/immunology/genetics",
+      "Prognosis",
+      "Female",
+      "Epithelial-Mesenchymal Transition",
+      "Male",
+      "Immunotherapy/methods",
+      "Spatial Transcriptomics",
+      "Multiomics",
+      "Gene Expression Regulation, Neoplastic",
+      "Biomarkers, Tumor/genetics",
+      "Disease Progression"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Feng, Xin",
+        "Cao, Xuancheng",
+        "Wu, Shulin",
+        "Liang, Xingyu",
+        "Liu, Tao",
+        "Zheng, Youwen",
+        "Qin, Zezu",
+        "Wei, Fayun",
+        "Tao, Yuting",
+        "Tang, Shaomei",
+        "Wang, Qiuyan",
+        "Feng, Chao",
+        "Li, Tianyu"
+      ],
+      "short_names": [
+        "Feng X",
+        "Cao X",
+        "Wu S",
+        "Liang X",
+        "Liu T",
+        "Zheng Y",
+        "Qin Z",
+        "Wei F",
+        "Tao Y",
+        "Tang S",
+        "Wang Q",
+        "Feng C",
+        "Li T"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+        "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+        "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Feng, Xin",
+        "short_name": "Feng X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Cao, Xuancheng",
+        "short_name": "Cao X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Shulin",
+        "short_name": "Wu S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Liang, Xingyu",
+        "short_name": "Liang X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Tao",
+        "short_name": "Liu T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Zheng, Youwen",
+        "short_name": "Zheng Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Qin, Zezu",
+        "short_name": "Qin Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Fayun",
+        "short_name": "Wei F",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Tao, Yuting",
+        "short_name": "Tao Y",
+        "identifiers": [],
+        "affiliations": [
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Tang, Shaomei",
+        "short_name": "Tang S",
+        "identifiers": [],
+        "affiliations": [
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Qiuyan",
+        "short_name": "Wang Q",
+        "identifiers": [],
+        "affiliations": [
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Feng, Chao",
+        "short_name": "Feng C",
+        "identifiers": [],
+        "affiliations": [
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      },
+      {
+        "full_name": "Li, Tianyu",
+        "short_name": "Li T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "The Academician Workstation on Metabolism and Health, The First Affiliated Hospital of Guangxi Medical University, Nanning, Guangxi, China.",
+          "Guangxi Key Laboratory for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China.",
+          "Center for Genomic and Personalized Medicine, Guangxi Medical University, Nanning, Guangxi, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in immunology"
+    ],
+    "journal_abbrev": [
+      "Front Immunol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/10 11:32",
+    "fetched_at": "2026-12-13 18:46:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43163138"
+    ],
+    "review": [
+      "43163138"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://medlineplus.gov/bladdercancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Bladder Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43163138/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD274-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3340",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fimmu.2026.1973642",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

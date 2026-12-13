@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43145321",
+  "title": "Mutant TP53 physically sequesters FOXP3 to abrogate PD-L1 transcriptional regulation and drive immune evasion in lung adenocarcinoma: multi-scale computational evidence supporting a candidate interaction.",
+  "authors": "Venkatesan, Dev Sudersan",
+  "journal": "BMC bioinformatics",
+  "published_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 7,
+  "one_liner_zh": "该文通过AlphaFold3与AMBER MD等多尺度计算预测突变p53与FOXP3蛋白互作并影响PD-L1转录调控，虽非典型TF-DNA结合位点建模，但涉及蛋白-DNA转录调控机制且方法可迁移至TF-DNA研究。",
+  "abstract": "BACKGROUND: Immune checkpoint therapy (ICT) targeting PD-1/PD-L1 fails in nearly half of lung adenocarcinoma (LUAD) patients. Tumor-cell-intrinsic FOXP3 directly regulates CD274 (PD-L1) transcription. I hypothesized that gain-of-function (GOF) mutant p53 (mutp53) physically sequesters FOXP3, preventing CD274 promoter occupancy and enabling unchecked PD-L1 expression in a lineage-specific manner. METHODS: Six-layer multi-scale computational analysis: (1) clinical survival meta-analysis across three independent LUAD cohorts (TCGA PanCancer Atlas n = 510, OncoSG n = 181, CPTAC n = 110; N = 670); (2) FIMO transcription factor occupancy analysis (JASPAR 2024 MA0850.1) on the CD274 promoter; (3) ATAC-seq chromatin accessibility profiling across LUAD/HNSC lineages; (4) AlphaFold 3 mutp53-FOXP3 complex prediction with PAE analysis; (5) AMBER ff19SB/TIP3P molecular dynamics (2 ns NPT, 310 K, 0.15 M NaCl, A100 GPU); (6) pan-cancer transcriptomic analysis (8 TCGA cohorts, N = 4,205; DESeq2/Spearman) from preprint [36]. RESULTS: Disrupted FOXP3-PD-L1 axis significantly predicted inferior OS (log-rank p = 6 x 10(-4),N = 670; HR = 1.48, 95% CI: 1.12-1.95). FIMO identified 8 candidate FOXP3 consensus motif positions (GTAAACA; p = 7.93 x 10(-5)) on the CD274 promoter pending ChIP-seq confirmation. ATAC-seq revealed lineage-specific chromatin restriction at CD274 in LUAD but not HNSC. AlphaFold 3 predicted a stable mutp53-FOXP3 heterodimer (pLDDT > 70 at interface). AMBER MD demonstrated progressive complex compaction (Rg: 46.7-->43.9 A), significant inter-chain correlated motion, rigid interface geometry (RMSF 1-2 A, residues 150-300), and estimated interaction energy of - 55.33 kcal/mol. From preprint [36]: mutp53 upregulates CD274 (log(2)FC = 0.53, padj < 0.0001) without altering FOXP3 (log(2)FC = 0.014, padj = 0.889) in 517 TCGA-LUAD samples; 67% adenocarcinoma versus 0% non-adenocarcinoma FOXP3-checkpoint uncoupling (N = 4,205). CONCLUSIONS: Multi-scale computational evidence supports a candidate mutp53-FOXP3 sequestration interaction potentially abrogating FOXP3 occupancy at 8 candidate CD274 promoter positions, associated with PD-L1 overexpression and significantly inferior survival across 670 LUAD patients. Experimental validation via co-IP, ChIP-seq, and promoter reporter assays is required to confirm physical sequestration. This lineage-specific mechanism identifies the mutp53-FOXP3 interface as a high-priority candidate therapeutic target.",
+  "abstract_zh": "背景：靶向PD-1/PD-L1的免疫检查点治疗（ICT）在近半数肺腺癌（LUAD）患者中失败。肿瘤细胞内在的FOXP3直接调控CD274（PD-L1）转录。我假设功能获得性（GOF）突变型p53（mutp53）物理上隔离FOXP3，阻止CD274启动子占据，并以谱系特异性方式实现不受抑制的PD-L1表达。方法：六层多尺度计算分析：（1）三个独立LUAD队列（TCGA PanCancer Atlas n = 510，OncoSG n = 181，CPTAC n = 110；N = 670）的临床生存荟萃分析；（2）FIMO转录因子占据分析（JASPAR 2024 MA0850.1）在CD274启动子上；（3）跨LUAD/HNSC谱系的ATAC-seq染色质可及性分析；（4）AlphaFold 3 mutp53-FOXP3复合物预测及PAE分析；（5）AMBER ff19SB/TIP3P分子动力学（2 ns NPT，310 K，0.15 M NaCl，A100 GPU）；（6）来自预印本[36]的泛癌转录组分析（8个TCGA队列，N = 4,205；DESeq2/Spearman）。结果：FOXP3-PD-L1轴破坏显著预测较差的总生存期（log-rank p = 6 x 10(-4)，N = 670；HR = 1.48，95% CI：1.12-1.95）。FIMO在CD274启动子上识别出8个候选FOXP3共识基序位置（GTAAACA；p = 7.93 x 10(-5)），有待ChIP-seq确认。ATAC-seq显示LUAD中CD274处存在谱系特异性染色质限制，但HNSC中无此现象。AlphaFold 3预测了稳定的mutp53-FOXP3异二聚体（界面处pLDDT > 70）。AMBER MD显示复合物逐渐压缩（Rg：46.7-->43.9 Å），显著的链间相关运动，刚性界面几何（RMSF 1-2 Å，残基150-300），以及估计相互作用能为-55.33 kcal/mol。来自预印本[36]：在517个TCGA-LUAD样本中，mutp53上调CD274（log(2)FC = 0.53，padj < 0.0001）而不改变FOXP3（log(2)FC = 0.014，padj = 0.889）；67%腺癌对比0%非腺癌的FOXP3检查点解偶联（N = 4,205）。结论：多尺度计算证据支持候选mutp53-FOXP3隔离相互作用，可能消除FOXP3在8个候选CD274启动子位置的占据，与670例LUAD患者中PD-L1过表达和显著较差生存期相关。需要通过co-IP、ChIP-seq和启动子报告基因实验进行实验验证以确认物理隔离。这种谱系特异性机制将mutp53-FOXP3界面确定为高优先级候选治疗靶点。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145321/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145321/",
+  "paper_page_path": "papers/pubmed/43145321/index.html"
+}

@@ -1,0 +1,137 @@
+{
+  "identity": {
+    "pmid": "43151137",
+    "doi": "10.21037/tau-2026-0822",
+    "title": "Single-cell and spatial transcriptomics identify a PRG4(+) fibroblast subpopulation associated with predicted MIF pathway communication and prognosis in prostate cancer."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Prostate cancer-associated fibroblasts (CAFs) are functionally heterogeneous, but the specialization of individual CAF subsets and their specific modes of communication with malignant epithelial cells remain incompletely defined. This study aimed to dissect CAF heterogeneity in prostate cancer and to identify candidate stromal-epithelial signaling axes with potential prognostic relevance. METHODS: We performed integrated analysis of publicly available single-cell RNA sequencing (RNA-seq) data (GSE141445), spatial transcriptomics data (10x Genomics Visium), and bulk RNA-seq data from The Cancer Genome Atlas Prostate Adenocarcinoma (TCGA-PRAD) and two external cohorts. CAF subclusters were identified by unsupervised clustering and characterized by differential expression, functional enrichment, area under the curve cell (AUCell) scoring, transcription factor regulon analysis, and pseudotime inference. Cell-cell communication was predicted using CellChat. Spatial mapping and deconvolution were performed with Tangram and Squidpy. A prognostic model was constructed from PRG4(+) CAF vesicular transport-related genes using multiple machine-learning and Cox regression approaches, and protein-level expression was examined using immunohistochemical data from the Human Protein Atlas (HPA). RESULTS: We identified six transcriptionally distinct CAF subclusters, among which a PRG4(+) CAF population exhibited elevated activity of vesicular transport gene programs and enrichment in extracellular matrix remodeling pathways. Cell-cell communication analysis predicted that PRG4(+) CAF may potentially interact with malignant epithelial subpopulations through the macrophage migration inhibitory factor (MIF)- (CD74+CD44) signaling axis. Spatial mapping suggested that these CAF subclusters showed distinct spatial enrichment patterns within tumor tissue. We further constructed a prognostic model based on PRG4(+) CAF vesicular transport-related genes, which stratified overall survival in the TCGA-PRAD training cohort but showed limited prognostic value in external validation cohorts. CONCLUSIONS: These findings identify PRG4(+) CAF as a functionally specialized stromal subset and suggest that MIF-mediated communication may represent a potential regulatory mechanism in the prostate cancer microenvironment, with implications for prognostic assessment.",
+    "keywords": [
+      "MIF signaling",
+      "PRG4",
+      "Prostate cancer",
+      "cancer-associated fibroblasts",
+      "vesicular transport"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Ruirui",
+        "Wei, Chengqiang",
+        "Huang, Tao",
+        "Xu, Zhipeng"
+      ],
+      "short_names": [
+        "Zhang R",
+        "Wei C",
+        "Huang T",
+        "Xu Z"
+      ],
+      "auids": [
+        "ORCID: 0009-0009-5751-1112"
+      ],
+      "affiliations": [
+        "Department of Urology, Affiliated People's Hospital of Jiangsu University, Zhenjiang, China.",
+        "Department of Anatomy, School of Basic Medical Science and Public Health, Jiangsu University, Zhenjiang, China.",
+        "Department of Anatomy, School of Basic Medical Science and Public Health, Jiangsu University, Zhenjiang, China.",
+        "Department of Anatomy, School of Basic Medical Science and Public Health, Jiangsu University, Zhenjiang, China.",
+        "Department of Urology, Affiliated People's Hospital of Jiangsu University, Zhenjiang, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Ruirui",
+        "short_name": "Zhang R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Urology, Affiliated People's Hospital of Jiangsu University, Zhenjiang, China.",
+          "Department of Anatomy, School of Basic Medical Science and Public Health, Jiangsu University, Zhenjiang, China."
+        ]
+      },
+      {
+        "full_name": "Wei, Chengqiang",
+        "short_name": "Wei C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anatomy, School of Basic Medical Science and Public Health, Jiangsu University, Zhenjiang, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Tao",
+        "short_name": "Huang T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Anatomy, School of Basic Medical Science and Public Health, Jiangsu University, Zhenjiang, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Zhipeng",
+        "short_name": "Xu Z",
+        "identifiers": [
+          "0009-0009-5751-1112"
+        ],
+        "affiliations": [
+          "Department of Urology, Affiliated People's Hospital of Jiangsu University, Zhenjiang, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Translational andrology and urology"
+    ],
+    "journal_abbrev": [
+      "Transl Androl Urol"
+    ],
+    "pub_date": "2026 Nov 30",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/08 05:34",
+    "fetched_at": "2026-12-13 18:46:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43151137"
+    ],
+    "review": [
+      "43151137"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43151137/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.21037/tau-2026-0822",
+        "provider": "AME Publishing Company",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-668",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

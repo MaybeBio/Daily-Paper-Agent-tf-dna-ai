@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.04.771526",
+  "title": "Modeling the substrate binding mode of the intramembrane protease RseP using AlphaFold 3 and molecular dynamics simulations",
+  "authors": "Masao Inoue; Remii Takahashi; Hiroaki Oheda; Toru Ekimoto; Tsutomu Yamane; Yohei Hizukuri; Terukazu Nogi; Yoshinori Akiyama; Mitsunori Ikeguchi",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-08",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 5,
+  "one_liner_zh": "该文用AlphaFold 3和分子动力学模拟建模膜内蛋白酶RseP与底物跨膜肽段的结合模式，虽非TF-DNA体系，但蛋白-肽段互作建模与MD方法可迁移至TF-DNA研究。",
+  "abstract": "RseP is an intramembrane metalloprotease that cleaves substrate transmembrane segments with an N-in/C-out topology. A recent cryo-EM structure of RseP from Aquifex aeolicus revealed a substrate-like polypeptide in the transmembrane cavity, but the model lacks assigned side chains and the substrate C-terminal segment. We used AlphaFold 3 and molecular dynamics simulations in a lipid bilayer to model two complexes: Aa RseP with a CyoE fragment and Escherichia coli RseP with RseA. The predicted Aa RseP–CyoE complex reproduced the substrate backbone arrangement in the cryo-EM structure, which postdates the AlphaFold 3 training cutoff, and provided the substrate side chains absent from the cryo-EM model. In three simulations of each complex, the substrate formed backbone hydrogen bonds with the membrane-reentrant β sheet, the conserved asparagine on TM3, and the PCT loop at corresponding positions in both systems, consistent with previous studies. The models also placed the substrate C terminus in the PDZ-C groove, a region not included in the cryo-EM model. Although this interaction has been reported not to contribute to substrate selection by RseP, the principal C-terminal hydrogen bonds observed in an isolated PDZ-C–peptide structure persisted in the simulations, with the scissile bond restrained near the catalytic zinc, suggesting that RseP PDZ-C, like canonical PDZ domains, stably binds a peptide C terminus. Contacts in the segment connecting the PCT region and PDZ-C varied among runs. These models suggest that RseP accommodates its substrate through spatially separated contacts, although the contribution of C-terminal binding to cleavage remains to be established.",
+  "abstract_zh": "RseP是一种膜内金属蛋白酶，切割具有N-in/C-out拓扑结构的底物跨膜片段。来自Aquifex aeolicus的RseP近期冷冻电镜结构揭示了跨膜腔中一个类底物多肽，但该模型缺乏分配的侧链和底物C端片段。我们使用AlphaFold 3和脂双层中的分子动力学模拟来建模两个复合物：Aa RseP与CyoE片段，以及Escherichia coli RseP与RseA。预测的Aa RseP–CyoE复合物重现了冷冻电镜结构中底物主链的排列，该结构晚于AlphaFold 3训练截止日期，并提供了冷冻电镜模型中缺失的底物侧链。在每个复合物的三次模拟中，底物与膜回折β折叠、TM3上的保守天冬酰胺以及PCT环在对应位置形成了主链氢键，与先前研究一致。模型还将底物C端置于PDZ-C沟槽中，该区域未包含在冷冻电镜模型中。尽管已有报道称这种相互作用对RseP的底物选择无贡献，但在分离的PDZ-C–肽结构中观察到的主要C端氢键在模拟中持续存在，且切割键被限制在催化锌附近，这表明RseP PDZ-C，如同典型PDZ结构域，能稳定结合肽C端。连接PCT区域和PDZ-C的片段中的接触在不同运行间有所变化。这些模型表明，RseP通过空间分离的接触来容纳其底物，尽管C端结合对切割的贡献仍有待确定。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771526",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771526",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.04.771526/index.html"
+}

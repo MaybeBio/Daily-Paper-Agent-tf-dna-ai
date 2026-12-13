@@ -1,0 +1,102 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no full manuscript, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors propose that gain-of-function mutant p53 (mutp53) physically sequesters FOXP3, preventing FOXP3 from occupying the CD274 (PD-L1) promoter, thereby driving unchecked PD-L1 expression and immune evasion in lung adenocarcinoma (LUAD). This is supported by a six-layer computational analysis including clinical survival meta-analysis, transcription factor motif scanning, chromatin accessibility profiling, AlphaFold 3 complex prediction, molecular dynamics simulations, and pan-cancer transcriptomic analysis.
+- **Visible evidence base** Abstract text only; no figures, tables, methods details, or supplementary data were provided
+- **Missing materials affecting confidence** Full methods, all figures and tables, statistical details, AlphaFold 3 and MD simulation parameters, cohort composition details, preprint [36] content, and any validation or sensitivity analyses
+
+## Reviewer
+- **Overall assessment** The abstract presents an ambitious multi-scale computational hypothesis with a clear mechanistic narrative. However, the evidence as presented is largely correlative and predictive, with no direct experimental validation of the proposed physical sequestration. The survival association, motif scanning, and transcriptomic data are suggestive but do not establish the mechanistic claim. The computational predictions, while technically plausible, require substantial additional evidence and clarification before the central hypothesis can be considered supported.
+- **Who would be interested in the results, and why** Researchers in tumor immunology, particularly those studying PD-L1 regulation and immune checkpoint therapy resistance; computational biologists working on protein-protein interaction prediction and molecular dynamics; and translational researchers interested in novel therapeutic targets in TP53-mutant lung cancer.
+- **Major strengths** The multi-scale approach integrating clinical, genomic, epigenomic, structural, and dynamic data is comprehensive and ambitious. The survival meta-analysis across three independent cohorts with a significant p-value and reasonable effect size is a solid foundation. The lineage-specific chromatin accessibility finding is interesting and potentially novel. The use of state-of-the-art tools (AlphaFold 3, AMBER ff19SB) is appropriate for the questions asked.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Experimental validation
+  - **Claim pointer** The central claim that mutp53 "physically sequesters" FOXP3 and thereby abrogates PD-L1 transcriptional regulation
+  - **Evidence pointer** Conclusions section; AlphaFold 3 and MD results described in Results
+  - **Concern** The abstract explicitly states that experimental validation via co-IP, ChIP-seq, and promoter reporter assays is required, yet the conclusions are framed as if the sequestration mechanism is supported. The computational evidence, while suggestive, cannot establish physical sequestration or functional abrogation of transcriptional regulation without direct biochemical or cellular validation.
+  - **Why it matters** The core mechanistic claim of the paper rests on a physical interaction that has not been demonstrated experimentally. Computational predictions of protein-protein interactions, even with high-confidence scores, are frequently not recapitulated in vitro or in vivo. Without experimental confirmation, the central hypothesis remains speculative.
+  - **Resolution test** Provide co-immunoprecipitation or proximity ligation assay data demonstrating mutp53-FOXP3 interaction in LUAD cell lines; ChIP-seq showing FOXP3 occupancy at CD274 promoter is lost in mutp53 cells; and promoter reporter assays showing mutp53 restores PD-L1 expression when FOXP3 is present.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Causal inference
+  - **Claim pointer** The claim that disrupted FOXP3-PD-L1 axis "significantly predicted inferior OS" and that this is mechanistically linked to mutp53 sequestration
+  - **Evidence pointer** Results section, first sentence; Conclusions section
+  - **Concern** The survival analysis appears to be based on a "disrupted FOXP3-PD-L1 axis" but the abstract does not define how this disruption was operationalized. It is unclear whether this is a composite score, a correlation measure, or a categorical variable. Moreover, the association between this axis and survival does not establish causality or link it specifically to mutp53 status. The abstract does not report whether the survival effect is independent of TP53 mutation status or other confounders.
+  - **Why it matters** Without a clear definition of the exposure and adjustment for confounders, the survival association could be driven by TP53 mutation itself (which is known to be prognostic) rather than by the proposed sequestration mechanism. The causal chain from mutp53 to FOXP3 sequestration to PD-L1 upregulation to survival is not established by the data presented.
+  - **Resolution test** Define the operationalization of "disrupted FOXP3-PD-L1 axis"; perform multivariable analysis adjusting for TP53 mutation status, stage, age, and other relevant covariates; test for mediation of the survival effect through PD-L1 expression.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Statistical rigor and reproducibility
+  - **Claim pointer** The claim that FIMO identified 8 candidate FOXP3 consensus motif positions with p = 7.93 x 10(-5) on the CD274 promoter
+  - **Evidence pointer** Results section, second sentence
+  - **Concern** The abstract reports a single p-value for the motif scanning but does not indicate whether this is corrected for multiple testing. With 8 candidate positions identified, the question of false discovery rate is critical. Additionally, the biological relevance of motif presence without chromatin accessibility or actual transcription factor binding is limited, as the authors acknowledge by stating "pending ChIP-seq confirmation."
+  - **Why it matters** Motif scanning is inherently prone to false positives, and the p-value as reported may not reflect the true significance after multiple testing correction. The claim of "8 candidate positions" may overstate the evidence if these are not validated by additional criteria such as evolutionary conservation, chromatin accessibility, or co-binding patterns.
+  - **Resolution test** Report multiple-testing-corrected p-values or FDR; integrate motif scanning with the ATAC-seq data to show which of the 8 positions are in accessible chromatin regions; provide a background model or permutation-based null distribution.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Simulation validity
+  - **Claim pointer** The claim that AlphaFold 3 predicted a "stable mutp53-FOXP3 heterodimer" and that MD simulations demonstrated "progressive complex compaction" with "estimated interaction energy of -55.33 kcal/mol"
+  - **Evidence pointer** Results section, fifth and sixth sentences
+  - **Concern** The abstract provides minimal details on the AlphaFold 3 prediction quality (only pLDDT > 70 at interface, which is moderate) and no information on the MD simulation setup beyond force field, time, and ensemble. The interaction energy of -55.33 kcal/mol is presented without error estimates or comparison to a negative control. The 2 ns simulation time is very short for drawing conclusions about complex stability or dynamics.
+  - **Why it matters** Protein-protein interaction predictions from AlphaFold 3, while powerful, are not definitive evidence of a biologically relevant interaction. The MD simulation is too short to establish equilibrium or meaningful thermodynamic properties. The interaction energy, without error bars or control comparisons, is difficult to interpret.
+  - **Resolution test** Provide PAE plots and predicted aligned error for the AlphaFold 3 model; extend MD simulations to at least 100 ns with multiple replicates; report interaction energy with standard deviations and compare to a known non-interacting protein pair as negative control; validate the predicted interface with mutagenesis or peptide competition experiments.
+  - **Concern ID** R1-M5
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Data provenance and integration
+  - **Claim pointer** The claim that "pan-cancer transcriptomic analysis (8 TCGA cohorts, N = 4,205; DESeq2/Spearman) from preprint [36]" supports the mutp53-FOXP3 sequestration hypothesis
+  - **Evidence pointer** Results section, seventh sentence; Methods section, item 6
+  - **Concern** The abstract relies on data from a preprint [36] that is not accessible to the reviewer. The specific finding that "67% adenocarcinoma versus 0% non-adenocarcinoma FOXP3-checkpoint uncoupling" is presented without definition of "uncoupling" or the statistical framework used. The integration of this external data with the current study's analyses is unclear.
+  - **Why it matters** The reliance on unpublished or preprint data without full methodological transparency prevents independent evaluation. The "uncoupling" metric is not defined, and the lineage-specific difference (67% vs 0%) is striking but unexplained. Without access to the preprint, the validity of this key supporting evidence cannot be assessed.
+  - **Resolution test** Provide the preprint or a detailed methods appendix; define "FOXP3-checkpoint uncoupling" operationally; show the statistical analysis and cohort composition; demonstrate that the finding is robust to batch effects and platform differences.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity of reporting
+  - **Affected element** Survival analysis definition
+  - **Evidence pointer** Results section, first sentence
+  - **Issue** The term "disrupted FOXP3-PD-L1 axis" is not defined. It is unclear whether this refers to expression correlation, co-occurrence of alterations, or a functional readout.
+  - **Required correction** Provide an explicit operational definition of the "disrupted FOXP3-PD-L1 axis" in the methods or results.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical detail
+  - **Affected element** MD simulation parameters
+  - **Evidence pointer** Methods section, item 5
+  - **Issue** The abstract states "2 ns NPT" but does not specify the thermostat, barostat, integration time step, or equilibration protocol. The interaction energy calculation method is not described.
+  - **Required correction** Provide complete MD simulation parameters and the method used for interaction energy estimation (e.g., MM-GBSA, MMPBSA, or direct force evaluation).
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Statistical reporting
+  - **Affected element** Transcriptomic differential expression
+  - **Evidence pointer** Results section, seventh sentence
+  - **Issue** The log2FC = 0.53 for CD274 upregulation is reported with padj < 0.0001, but the effect size is modest. The biological significance of a 0.53 log2 fold change (approximately 1.44-fold) should be discussed in context.
+  - **Required correction** Discuss the expected effect size for a mechanism proposed to drive immune evasion and whether 1.44-fold upregulation is sufficient for functional consequences.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Figure and data availability
+  - **Affected element** All results
+  - **Evidence pointer** Not applicable
+  - **Issue** No figures, tables, or supplementary data are referenced in the abstract, making it impossible to evaluate the quality of the computational analyses.
+  - **Required correction** Ensure the full manuscript includes all supporting figures and tables with clear legends and statistical annotations.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (experimental validation of physical sequestration), R1-M2 (causal inference and confounding), R1-M3 (multiple testing in motif scanning), R1-M4 (simulation validity and controls)
+- **Assessment against Nature-style criteria** 
+  - **Originality** The hypothesis that mutp53 sequesters FOXP3 to dysregulate PD-L1 is novel and not previously described in the literature to my knowledge. The multi-scale computational approach is creative.
+  - **Scientific importance** If validated, this mechanism could explain ICT resistance in a subset of LUAD patients and identify a new therapeutic target. The clinical relevance is potentially high.
+  - **Interdisciplinary readership** The work bridges structural biology, computational biology, genomics, and clinical oncology, which could appeal to a broad readership. However, the abstract is dense and may be challenging for non-specialists.
+  - **Technical soundness** The computational methods are appropriate in principle, but the lack of experimental validation, short simulation times, and unclear statistical corrections undermine the technical robustness of the claims as presented.
+  - **Readability for nonspecialists** The abstract is technically dense and assumes familiarity with multiple computational and molecular biology concepts. The mechanistic narrative is clear but the evidence chain is difficult to follow without figures.
+- **Recommendation posture** Currently not established from the provided evidence. The hypothesis is interesting and the computational framework is ambitious, but the central claim of physical sequestration is unsupported without experimental validation. The survival analysis requires clarification and adjustment for confounders. The computational predictions need stronger statistical rigor and controls. I would be supportive if the authors provide experimental validation and address the methodological concerns.
+
+## Risk / unsupported claims
+- The claim that mutp53 "physically sequesters" FOXP3 is unsupported; only computational predictions are provided, and the authors themselves acknowledge the need for co-IP, ChIP-seq, and reporter assays.
+- The claim that the "disrupted FOXP3-PD-L1 axis" predicts survival is not evaluable without a definition of the exposure and adjustment for confounders.
+- The claim of "lineage-specific chromatin restriction at CD274 in LUAD but not HNSC" is presented without quantitative data or statistical support.
+- The interaction energy of -55.33 kcal/mol is presented without error estimates or comparison to controls, making its significance uninterpretable.
+- The pan-cancer transcriptomic findings from preprint [36] are not evaluable as the preprint is not accessible and the "uncoupling" metric is undefined.
+- The claim that the mutp53-FOXP3 interface is a "high-priority candidate therapeutic target" is premature given the lack of experimental validation.

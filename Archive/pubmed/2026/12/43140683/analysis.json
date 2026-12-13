@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43140683",
+  "title": "A Hypoxia and ER Stress-Related Gene Signature for Prognostic Prediction in Glioblastoma: An Integrated Machine Learning Approach.",
+  "authors": "Qian, Jingyu; Ji, Shiliang; Jin, Fang",
+  "journal": "Cancer informatics",
+  "published_date": "2026-12-06",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 0,
+  "one_liner_zh": "该研究利用机器学习构建胶质母细胞瘤缺氧和内质网应激相关基因的预后模型，属于纯转录组预后分析，无蛋白质-DNA互作体系、无结合建模或AI/物理模拟方法，与本课题无关。",
+  "abstract": "BACKGROUND: Glioblastoma (GBM) is among the most aggressive primary brain tumors and carries a dismal prognosis. Hypoxia and endoplasmic reticulum (ER) stress have been proven to promote the development of GBM, but their combined role in the prognosis of GBM has yet to be clarified. OBJECTIVE: The goal of the present study was to characterize the molecular signature arising from the interplay of hypoxia and ER stress in GBM and to evaluate its prognostic value. METHODS: Differentially expressed genes (DEGs) between GBM and normal tissues were identified from the GSE116520 dataset using the limma package. Hypoxia- and ER stress-related DEGs were intersected to obtain a focused gene set. A prognostic model was constructed using LASSO Cox regression in the TCGA-GBM cohort. Weighted gene co-expression network analysis (WGCNA) was performed to identify key modules, and hub genes were further selected using Support Vector Machine (SVM) and Random Forest (RF) algorithms. The hub genes were validated through transcription factor analysis, methylation profiling, immune infiltration assessment, and single-cell RNA-seq analysis. RESULTS: A total of 265 HEDEGs were identified. A four-gene prognostic model comprising SPP1, CYGB, PLAUR, and HSPB1 stratified patients into groups with different overall survival outcomes in the training and internal validation datasets. Consensus clustering identified two molecular subtypes with distinct immune characteristics and survival outcomes. Integrated WGCNA and machine-learning analyses identified KCNMA1, ANGPT2, and XBP1 as candidate hub genes. Higher ANGPT2 and XBP1 expression was associated with poorer overall survival, whereas higher KCNMA1 expression was associated with better survival. Single-cell analysis revealed distinct cell-type-specific expression patterns of these genes within the GBM microenvironment. CONCLUSION: This study developed a four-gene prognostic model and identified three candidate hub genes associated with hypoxia and ER stress in GBM. These findings provide a basis for further investigation of stress-related molecular heterogeneity and prognostic stratification, although independent external validation and experimental confirmation are required.",
+  "abstract_zh": "背景：胶质母细胞瘤（GBM）是最具侵袭性的原发性脑肿瘤之一，预后极差。缺氧和内质网（ER）应激已被证明可促进GBM的发展，但它们在GBM预后中的联合作用尚未明确。目的：本研究旨在表征GBM中缺氧与内质网应激相互作用产生的分子特征，并评估其预后价值。方法：使用limma包从GSE116520数据集中识别GBM与正常组织之间的差异表达基因（DEGs）。将缺氧和内质网应激相关的DEGs取交集，获得一个聚焦的基因集。在TCGA-GBM队列中使用LASSO Cox回归构建预后模型。进行加权基因共表达网络分析（WGCNA）以识别关键模块，并进一步使用支持向量机（SVM）和随机森林（RF）算法筛选核心基因。通过转录因子分析、甲基化谱分析、免疫浸润评估和单细胞RNA-seq分析对核心基因进行验证。结果：共识别出265个HEDEGs。一个包含SPP1、CYGB、PLAUR和HSPB1的四基因预后模型在训练和内部验证数据集中将患者分为总生存期不同的组别。共识聚类识别出两个具有不同免疫特征和生存结局的分子亚型。综合WGCNA和机器学习分析确定KCNMA1、ANGPT2和XBP1为候选核心基因。ANGPT2和XBP1的高表达与较差的总生存期相关，而KCNMA1的高表达与较好的生存期相关。单细胞分析揭示了这些基因在GBM微环境中的不同细胞类型特异性表达模式。结论：本研究开发了一个四基因预后模型，并识别了三个与GBM中缺氧和内质网应激相关的候选核心基因。这些发现为进一步研究应激相关的分子异质性和预后分层提供了基础，但仍需独立的外部验证和实验确认。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43140683/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43140683/",
+  "paper_page_path": "papers/pubmed/43140683/index.html"
+}

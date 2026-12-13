@@ -1,0 +1,96 @@
+{
+  "identity": {
+    "pmid": "43171660",
+    "doi": "10.1590/S1678-9946202668074",
+    "title": "Identification of neutrophil extracellular trap related transcriptional signatures and candidate diagnostic genes in community acquired pneumonia using WGCNA."
+  },
+  "content": {
+    "abstract": "Community-acquired pneumonia (CAP) is a prevalent and severe infectious disease with a complex pathogenesis in which immune dysregulation is pivotal. Neutrophil extracellular traps (NETs) are important defense mechanisms against pathogens but may contribute to CAP progression when excessively activated. This study aims to identify NET-related transcriptional signatures and candidate genes in CAP and evaluate their diagnostic value. Using CAP transcriptomic data from the training set GSE196399, NET-related candidate genes were screened by integrating CAP-associated differentially expressed genes, WGCNA module genes correlated with NET gene-set scores, and NET-related gene sets derived from the literature. Three machine-learning algorithms, including least absolute shrinkage and selection operator (LASSO) regression, support vector machine-recursive feature elimination (SVM-RFE), and random forest (RF), were applied to screen NET-related hub genes. Their diagnostic discriminative performance was assessed in both the training cohort and an independent validation cohort. Single-sample gene set enrichment analysis (ssGSEA) was used to calculate relative enrichment scores of immune cells in CAP samples, and associations between candidate hub genes and immune-related scores were analyzed. Regulatory networks involving miRNA and transcription factors (TF), as well as protein-protein interaction (PPI) networks, were constructed to explore functional pathways. A total of 54 NET-related candidate genes were obtained. Among these, P2RX1, ITGAM, and CD177 were identified as candidate NET-related hub genes and exhibited moderate diagnostic discriminative performance in both cohorts. Immune analyses revealed that the enrichment score for CD8+ T cells was significantly lower in the CAP group than in the control group, whereas the scores for neutrophils and Tregs were markedly higher, indicating distinct immune cell enrichment profiles between patients with CAP and healthy controls. The three hub genes were significantly correlated with enrichment scores of multiple immune cell subsets (e.g., Tregs and CD8+ T cells), suggesting potential associations between these candidate genes and immune-related transcriptional signatures in CAP. Regulatory network analyses and functional enrichment analyses underscored their potential involvement in neutrophil migration, leukocyte chemotaxis, and inflammatory pathways. In summary, this study identified three candidate NET-related genes (P2RX1, ITGAM, and CD177) with potential diagnostic discriminative value and characterized their expression patterns and immune correlations. These findings provide a basis for further investigations into NET-related transcriptional signatures and candidate diagnostic genes in CAP.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mao, Jiangnan"
+      ],
+      "short_names": [
+        "Mao J"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-4434-2485"
+      ],
+      "affiliations": [
+        "Yiwu Traditional Chinese Medicine Hospital, Department of Respiratory Medicine, Yiwu City, Zhejiang Province, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mao, Jiangnan",
+        "short_name": "Mao J",
+        "identifiers": [
+          "0009-0006-4434-2485"
+        ],
+        "affiliations": [
+          "Yiwu Traditional Chinese Medicine Hospital, Department of Respiratory Medicine, Yiwu City, Zhejiang Province, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Revista do Instituto de Medicina Tropical de Sao Paulo"
+    ],
+    "journal_abbrev": [
+      "Rev Inst Med Trop Sao Paulo"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/11 23:31",
+    "fetched_at": "2026-12-13 18:46:12"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43171660"
+    ],
+    "review": [
+      "43171660"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0036-46652026000100238&lng=en&nrm=iso&tlng=en",
+        "provider": "Scientific Electronic Library Online",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CD8A-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
