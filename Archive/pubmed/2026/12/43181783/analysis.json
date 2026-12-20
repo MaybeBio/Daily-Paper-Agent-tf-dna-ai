@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43181783",
+  "title": "MyeGPT: an AI agent for multiple myeloma.",
+  "authors": "Chang, Jia Geng; Gout, Alexander M; Rodiger, Jonathan; Chung, Tae-Hoon; Mulligan, George; Chng, Wee Joo",
+  "journal": "BMC medical informatics and decision making",
+  "published_date": "2026-12-14",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 0,
+  "one_liner_zh": "该文开发多发性骨髓瘤临床-分子数据分析AI代理，不涉及蛋白质-DNA互作或TF-DNA结合建模，与本课题无关。",
+  "abstract": "BACKGROUND: Today, advancements in our understanding of cancer biology are increasingly attributed to large-scale clinical-molecular datasets. The case in point for multiple myeloma-the second-most prevalent haematological malignancy-is the CoMMpass study, a dataset with the paired clinical and sequencing data of 1,143 patients. However, the complexity of this rich dataset-with 763 clinical parameters and summary data spread across > 20 files-imposes hurdles to clinician-researchers interested in making simple queries like \"What percentage of patients relapse after VRD induction therapy?\" or \"Compare the overall survival of patients with high vs normal expression of NSD2\". METHODS: The rise of agentic AI over the past few years presents unparalleled opportunities to bridge this technical gap. We developed MyeGPT, an AI agent for clinical-molecular analysis of multiple myeloma. Based on the Reasoning-Acting (ReAct) framework, our agent converts natural language into de novo analyses grounded on the CoMMpass dataset, performs statistical analyses, and generates publication-quality plots. For validation, we created a benchmark of 20 calculation-intensive questions and designed two problems backed on published findings. RESULTS: MyeGPT achieves a mean reasoning-accuracy composite score of 79.4% on the internal benchmark and achieves inter-rater reliability of [Formula: see text] with human bioinformaticians. It also reproduces published findings with near perfect accuracy. We deploy the agent as a ready-to-use browser application, enabling on-the-go hypothesis validation from a smartphone. CONCLUSIONS: MyeGPT demonstrates how agentic AI can eliminate the laborious scripting involved in analysing a large multi-omics dataset like CoMMpass. By increasing accessibility to a wide range of analyses from univariable statistics to transcriptome-wide hypothesis testing, MyeGPT can speed up clinical-cohort validation and hypothesis generation for multiple myeloma. CLINICAL TRIAL NUMBER: Not applicable.",
+  "abstract_zh": "背景：如今，对癌症生物学理解的进步日益归功于大规模临床-分子数据集。以多发性骨髓瘤（第二种最常见的血液恶性肿瘤）为例，CoMMpass研究是一个包含1,143名患者配对临床和测序数据的数据集。然而，这一丰富数据集的复杂性——涵盖763个临床参数和分布在超过20个文件中的汇总数据——给临床研究者带来了障碍，他们难以进行简单查询，如“VRD诱导治疗后患者复发的百分比是多少？”或“比较NSD2高表达与正常表达患者的总生存期”。方法：过去几年中，智能体AI的兴起为弥合这一技术差距提供了前所未有的机会。我们开发了MyeGPT，一个用于多发性骨髓瘤临床-分子分析的AI智能体。基于推理-行动（ReAct）框架，我们的智能体将自然语言转换为基于CoMMpass数据集的从头分析，执行统计分析，并生成出版质量的图表。为验证，我们创建了一个包含20个计算密集型问题的基准，并设计了两个基于已发表发现的问题。结果：MyeGPT在内部基准上实现了平均推理-准确性综合得分79.4%，并与人类生物信息学家实现了[公式：见原文]的评分者间信度。它还能以近乎完美的准确性重现已发表的发现。我们将该智能体部署为即用型浏览器应用程序，支持从智能手机随时随地进行假设验证。结论：MyeGPT展示了智能体AI如何消除分析像CoMMpass这样的大型多组学数据集所涉及的繁琐脚本工作。通过提高从单变量统计到转录组范围假设检验的广泛分析的可及性，MyeGPT可以加速多发性骨髓瘤的临床队列验证和假设生成。临床试验编号：不适用。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43181783/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43181783/",
+  "paper_page_path": "papers/pubmed/43181783/index.html"
+}

@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors propose that HBx upregulates RRM2 via MCM5 in HBV-related HCC, that MCM5 promotes malignant phenotypes in an RRM2-dependent manner, that MCM5 knockdown has antitumor effects, and that HBx directly interacts with MCM5 to facilitate its recruitment to the RRM2 promoter, thereby driving transcription.
+- **Visible evidence base** Proteomic profiling, bioinformatic prediction, validation assays, HBx-positive HCC cell models, HBx-knockin mice, subcutaneous xenografts, public database analyses (GEO, TCGA), patient tumor tissues, and protein interaction assays (coimmunoprecipitation, surface plasmon resonance, GST pull-down, molecular docking, chromatin immunoprecipitation), all as described in the abstract only.
+- **Missing materials affecting confidence** Full methods, all figures and tables, statistical details, sample sizes, raw data, database analysis parameters, antibody validation information, and any supplementary information. None of these are available for independent verification.
+
+## Reviewer
+- **Overall assessment** The abstract presents a coherent and mechanistically plausible model linking HBx, MCM5, and RRM2 in HBV-related HCC. The combination of in vitro, in vivo, and clinical correlative approaches is commendable and suggests a substantial body of work. However, the abstract alone does not provide sufficient detail to assess the rigor of the experimental design, the robustness of the statistical analyses, or the strength of the mechanistic evidence. Several claims, particularly those involving direct protein-protein interactions and transcriptional recruitment, require careful evaluation of the underlying data. The clinical relevance is asserted but not quantitatively supported in the abstract.
+- **Who would be interested in the results, and why** Researchers in HBV pathogenesis, hepatocellular carcinoma biology, and transcriptional regulation would find these results relevant. Clinicians and translational scientists focused on HBV-related HCC biomarkers or therapeutic targets may also be interested, given the proposed HBx/MCM5/RRM2 axis. The work could inform future studies on MCM5 as a therapeutic target or prognostic marker.
+- **Major strengths** The study integrates multiple experimental models, including cell lines, transgenic mice, and xenografts, which strengthens the translational relevance. The use of multiple orthogonal protein interaction assays (coimmunoprecipitation, surface plasmon resonance, GST pull-down, molecular docking) is a rigorous approach to characterize the HBx-MCM5 interaction. The inclusion of patient tissue and public database analyses links the mechanistic findings to clinical outcomes. The loss-of-function and gain-of-function experiments, combined with RRM2 inhibition rescue, provide a logical framework for establishing causality.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The claim that HBx induces RRM2 transcription by directly interacting with MCM5 and facilitating its recruitment to the RRM2 promoter.
+  - **Evidence pointer** Methods section as described in abstract; specific figures not provided
+  - **Concern** The abstract states that HBx directly interacts with MCM5 and that this interaction facilitates MCM5 recruitment to the RRM2 promoter. However, no quantitative data are presented to support the directness of the interaction, the stoichiometry, the affinity, or the functional relevance of the interaction in the context of chromatin. The chromatin immunoprecipitation data are mentioned but not described in terms of enrichment magnitude, controls, or reproducibility.
+  - **Why it matters** The central mechanistic claim of the paper rests on this direct interaction and its functional consequence. Without clear evidence that the interaction is direct and that MCM5 recruitment to the RRM2 promoter is specifically dependent on HBx, the proposed axis remains correlative rather than causal.
+  - **Resolution test** Provide quantitative binding data (e.g., dissociation constants from surface plasmon resonance), competition or mutagenesis experiments to map interaction domains, and chromatin immunoprecipitation data with appropriate positive and negative controls, including a HBx mutant that cannot bind MCM5, to demonstrate that recruitment is HBx-dependent.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Statistical and clinical validity
+  - **Claim pointer** The claim that MCM5 overexpression is associated with a poor prognosis of patients with HCC.
+  - **Evidence pointer** GEO, TCGA, and patient tumor tissue analyses as described in abstract; specific figures not provided
+  - **Concern** The abstract does not report effect sizes, hazard ratios, confidence intervals, or P values for the prognostic association. It is unclear whether the association is independent of known prognostic factors such as tumor stage, grade, or HBV viral load. The patient cohort size and composition are not described.
+  - **Why it matters** Prognostic claims require robust statistical analysis and adjustment for confounders. Without these details, the clinical relevance of MCM5 as a prognostic marker cannot be evaluated, and the claim may overstate the strength of the association.
+  - **Resolution test** Report multivariable analysis with hazard ratios and confidence intervals, adjust for established HCC prognostic variables, and describe the patient cohort characteristics, including sample size, follow-up duration, and HBV status.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Model validity
+  - **Claim pointer** The claim that HBx-knockin HCC mice and subcutaneous xenograft models demonstrate that MCM5 knockdown exerts antitumor effects.
+  - **Evidence pointer** Methods section as described in abstract; specific figures not provided
+  - **Concern** The abstract does not specify whether the HBx-knockin model develops spontaneous HCC or whether tumors were induced, nor does it describe the timing of MCM5 knockdown relative to tumor development. The xenograft model uses immunodeficient mice, which limits assessment of immune-mediated effects. The magnitude of tumor growth inhibition is not reported.
+  - **Why it matters** The translational relevance of the findings depends on the fidelity of the models to human HBV-related HCC. Without details on tumor development kinetics and the extent of antitumor effects, the strength of the in vivo evidence cannot be assessed.
+  - **Resolution test** Describe the HBx-knockin model in detail, including tumor incidence and latency, and report quantitative tumor growth data from xenograft experiments, including tumor volumes and weights with statistical comparisons.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Methods description
+  - **Evidence pointer** Materials and Methods section as described in abstract
+  - **Issue** The abstract states that "proteomic profiling, bioinformatic prediction combined with related validation assays" were performed, but the specific proteomic approach and the bioinformatic tools used are not named.
+  - **Required correction** Specify the proteomic method (e.g., mass spectrometry-based) and the bioinformatic prediction tools or databases used to identify MCM5 as a candidate regulator.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Results reporting
+  - **Evidence pointer** Results section as described in abstract
+  - **Issue** The abstract states that "MCM5 overexpression promoted RRM2 expression to enhance malignant biologic characteristics" but does not specify which malignant characteristics were assessed (e.g., proliferation, migration, invasion).
+  - **Required correction** List the specific phenotypic assays performed to characterize malignant biologic characteristics.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Interaction assays
+  - **Evidence pointer** Methods section as described in abstract
+  - **Issue** The abstract mentions molecular docking as a method to characterize protein interactions, but docking predictions are computational and require experimental validation, which is partially provided. The resolution of the docking model and the scoring criteria are not described.
+  - **Required correction** Provide details on the docking algorithm, scoring function, and how the predicted interface was validated experimentally.
+- **Technical failings that need to be addressed before the case is established** The direct interaction between HBx and MCM5 and its functional role in recruiting MCM5 to the RRM2 promoter (R1-M1) and the prognostic claim (R1-M2) are the primary technical issues. Both require additional quantitative data and statistical rigor. The in vivo model descriptions (R1-M3) also need clarification to support the antitumor claims.
+- **Assessment against Nature-style criteria**  
+  - Originality: The proposed HBx/MCM5/RRM2 axis appears novel, as MCM5 has not been previously implicated as a mediator of HBx effects on RRM2. However, the abstract does not provide sufficient context to assess how this advances beyond existing knowledge of HBx and RRM2 regulation.  
+  - Scientific importance: If fully validated, the findings could identify new therapeutic targets for HBV-related HCC, which is a significant clinical problem. The importance is moderate to high, but the clinical impact depends on the robustness of the prognostic and mechanistic data.  
+  - Interdisciplinary readership: The work spans virology, cancer biology, and clinical oncology, which could attract a broad readership. However, the abstract is written in a specialized manner that may limit accessibility to nonspecialists.  
+  - Technical soundness: The use of multiple orthogonal assays is a strength, but the lack of quantitative details in the abstract prevents a full assessment of technical rigor. The mechanistic claims require stronger evidence.  
+  - Readability for nonspecialists: The abstract is concise but uses field-specific terminology without sufficient explanation, which may hinder comprehension for readers outside the HBV or HCC fields.
+- **Recommendation posture** Supportive if technical concerns are resolved. The conceptual framework is promising, but the current abstract does not provide enough evidence to establish the direct HBx-MCM5 interaction, the specificity of MCM5 recruitment to the RRM2 promoter, or the robustness of the prognostic association. Full manuscript review would be required to determine whether these concerns are adequately addressed.
+
+## Risk / unsupported claims
+- The claim that HBx directly interacts with MCM5 is unsupported without quantitative binding data and mutagenesis controls.
+- The claim that MCM5 recruitment to the RRM2 promoter is facilitated by HBx is unsupported without chromatin immunoprecipitation data showing HBx-dependence.
+- The prognostic association between MCM5 and poor HCC outcome is unsupported without effect sizes, confidence intervals, and multivariable adjustment.
+- The antitumor effects of MCM5 knockdown in vivo are unsupported without quantitative tumor growth data and model details.
+- The statement that the HBx/MCM5/RRM2 axis is a "key pathogenic driver" is an overreach given the abstract-level evidence, which does not establish causality in human disease.

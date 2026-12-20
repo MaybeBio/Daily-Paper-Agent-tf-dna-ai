@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43192035",
+  "title": "RegSDE-Comm: Neural Stochastic Differential Equation-Based Dynamic Spatial Accessibility Modeling for Spatial Cell-Cell Communication Inference.",
+  "authors": "Gao, Pengfei; Zhang, Yumeng; Zou, Quan; Cheng, Yue; Wang, Zhan; Xu, Lei; Zhang, Zilong; Yao, Yuhua; Cui, Feifei",
+  "journal": "IEEE transactions on neural networks and learning systems",
+  "published_date": "2026-12-15",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 6,
+  "one_liner_zh": "该文提出基于神经随机微分方程的空间细胞通讯推断框架，虽以配体-受体互作为核心，但整合了转录因子调控证据，方法可迁移至TF-DNA互作建模，属于广义蛋白-DNA互作且具AI方法创新。",
+  "abstract": "Spatial transcriptomics enables cell-cell communication (CCC) to be examined within native tissue architecture, but many ligand-receptor (LR) inference methods still rely on expression co-occurrence or fixed spatial neighborhoods. Such strategies may confound abundance-driven co-expression with spatially reachable signaling and often lack regulon-based regulatory evidence for predicted interactions. Here, we present RegSDE-Comm, a regulon-guided framework for spatial CCC inference that integrates Neural stochastic differential equation (Neural SDE)-based dynamic spatial accessibility modeling with single-cell regulatory network inference and clustering (SCENIC)-derived regulon activity. RegSDE-Comm uses spatial expression profiles, tissue coordinates, curated LR priors, and transcription factor (TF) regulatory knowledge to learn diffusion-informed edge accessibility on a fixed local topology, quantify LR spatial specificity, and incorporate LR-associated downstream regulon support into communication ranking. Across nine biologically grounded simulation datasets, RegSDE-Comm achieved the highest mean area under the cumulative-recovery curve (AUC; 0.794), the lowest mean spatial false-positive rate (Spatial_FPR; 0.0185), and the best aggregate performance among the compared methods. In a human tonsil case study, RegSDE-Comm recovered germinal-center B-cell (BGC)-follicular dendritic-cell (FDC) and BGC-T follicular helper-cell (Tfh) communication axes and identified representative LR interactions supported by spatial interaction fields, local cellular niches, and regulon-based regulatory evidence. These results suggest that RegSDE-Comm provides an interpretable framework for identifying spatially localized and regulon-supported communication events from spatial transcriptomic data. The datasets and codes are publicly available at https://github.com/gaopfnice/RegSDE-Comm.",
+  "abstract_zh": "空间转录组学使得在天然组织架构内研究细胞间通讯（CCC）成为可能，但许多配体-受体（LR）推断方法仍依赖于表达共现或固定空间邻域。此类策略可能将丰度驱动的共表达与空间可达信号混淆，且往往缺乏基于调控子（regulon）的调控证据来支持预测的相互作用。在此，我们提出RegSDE-Comm，一种调控子引导的空间CCC推断框架，该框架整合了基于神经随机微分方程（Neural SDE）的动态空间可达性建模与单细胞调控网络推断和聚类（SCENIC）衍生的调控子活性。RegSDE-Comm利用空间表达谱、组织坐标、精选LR先验知识以及转录因子（TF）调控知识，在固定局部拓扑上学习扩散信息感知的边可达性，量化LR空间特异性，并将LR相关的下游调控子支持纳入通讯排序。在九个基于生物学基础的模拟数据集中，RegSDE-Comm在累积恢复曲线下平均面积（AUC；0.794）上达到最高，平均空间假阳性率（Spatial_FPR；0.0185）最低，并在比较方法中取得最佳综合性能。在人类扁桃体案例研究中，RegSDE-Comm恢复了生发中心B细胞（BGC）-滤泡树突状细胞（FDC）和BGC-T滤泡辅助细胞（Tfh）通讯轴，并识别了由空间相互作用场、局部细胞微环境和基于调控子的调控证据支持的代表性LR相互作用。这些结果表明，RegSDE-Comm为从空间转录组数据中识别空间定位且调控子支持的通讯事件提供了一个可解释的框架。数据集和代码公开可用，网址为https://github.com/gaopfnice/RegSDE-Comm。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43192035/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43192035/",
+  "paper_page_path": "papers/pubmed/43192035/index.html"
+}

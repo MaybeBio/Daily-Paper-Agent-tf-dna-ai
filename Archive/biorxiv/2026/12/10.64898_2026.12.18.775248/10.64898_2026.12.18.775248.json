@@ -1,0 +1,409 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.18.775248",
+  "title": "Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF",
+  "doi": "10.64898/2026.12.18.775248",
+  "abstract": "The Myocardin-Related Transcription Factors (MRTFs) are G-actin binding transcriptional cofactors that couple the activity of the SRF transcription factor to actin dynamics. G-actin controls MRTF nuclear accumulation by assembling a pentavalent complex on the MRTF-A RPEL domain, binding its three RPEL motifs and their intervening spacers. Here we show that G-actin/RPEL domain interaction also directly inhibits MRTF-A recruitment to SRF target genes. We reconstitute the inhibition in vitro, and use G-actin binding studies to reveal that RPEL-domain bound actin also interacts with sequences C-terminal to the RPEL domain. Using AlphaFold3 modelling we identify the eQ helix, within the SRF-interacting region, as mediator of this interaction. We validate the prediction using biolayer interferometry (BLI), hydrogen-deuterium exchange mass spectrometry (HDX-MS), and DNA pulldown assays. We show that eQ helix recruitment is RPEL3-specific, and that the G-actin/RPEL3/eQ interaction nucleates assembly of the pentavalent complex. We construct an MRTF-A mutant that can assemble the pentavalent complex but not recruit the eQ helix, and show its interaction with SRF is less sensitive to G-actin in vitro and in vivo. Our findings reveal an additional level of MRTF regulation, mediated by a new type of G-actin/MRTF interaction.",
+  "authors": [
+    "Aleksandra Michrowska",
+    "Stephane Mouilleron",
+    "Sarah Maslen",
+    "Harrison Crask",
+    "Irene Rodriguez-Hernandez",
+    "Hector Veremis",
+    "Roman Fedoryshchak",
+    "Francesco Gualdrini",
+    "Richard Treisman"
+  ],
+  "published_date": "2026-12-19",
+  "updated_date": "2026-12-19T20:20:11Z",
+  "journal": "bioRxiv",
+  "category": "Molecular Biology",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775248",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775248.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"transcription factor binding\" OR \"transcription factor binding site\" OR \"TF binding\" OR TFBS OR \"DNA binding\" OR \"DNA-binding\" OR \"DNA-binding protein\" OR \"protein-DNA interaction\" OR \"protein-DNA binding\" OR \"DNA-binding factor\" OR \"DNA-binding site\" OR \"DNA binding site\" OR \"protein-DNA binding site\" OR \"zinc finger\") AND (\"deep learning\" OR \"machine learning\" OR \"neural network\" OR \"graph neural network\" OR \"convolutional neural network\" OR transformer OR \"language model\" OR \"foundation model\" OR \"diffusion model\" OR generative OR \"flow matching\" OR alphafold OR esmfold OR rosetta OR \"molecular dynamics\" OR simulation OR docking)",
+  "version": "",
+  "keywords": [
+    "Molecular Biology"
+  ],
+  "extra": {
+    "publisher": "openRxiv",
+    "prefix": "10.64898",
+    "type": "posted-content",
+    "group_title": "Molecular Biology",
+    "raw_record": {
+      "institution": [
+        {
+          "name": "bioRxiv"
+        }
+      ],
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            19
+          ]
+        ],
+        "date-time": "2026-12-19T21:00:06Z",
+        "timestamp": 1797714006136,
+        "version": "4.11.3"
+      },
+      "posted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            19
+          ]
+        ]
+      },
+      "group-title": "Molecular Biology",
+      "reference-count": 0,
+      "publisher": "openRxiv",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                19
+              ]
+            ],
+            "date-time": "2026-12-19T00:00:00Z",
+            "timestamp": 1797638400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Cancer Research UK",
+          "award": [
+            "CC2102"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "CC2102"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/054225q67",
+              "id-type": "ROR",
+              "asserted-by": "crossref"
+            }
+          ]
+        },
+        {
+          "award": [
+            "CC2102"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "CC2102"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/03x94j517",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "CC2102"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "CC2102"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/029chgv08",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "award": [
+            "CC2102"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "CC2102"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "https://ror.org/04tnbqb63",
+              "id-type": "ROR",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "accepted": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            19
+          ]
+        ]
+      },
+      "abstract": "<jats:p>The Myocardin-Related Transcription Factors (MRTFs) are G-actin binding transcriptional cofactors that couple the activity of the SRF transcription factor to actin dynamics. G-actin controls MRTF nuclear accumulation by assembling a pentavalent complex on the MRTF-A RPEL domain, binding its three RPEL motifs and their intervening spacers. Here we show that G-actin/RPEL domain interaction also directly inhibits MRTF-A recruitment to SRF target genes. We reconstitute the inhibition in vitro, and use G-actin binding studies to reveal that RPEL-domain bound actin also interacts with sequences C-terminal to the RPEL domain. Using AlphaFold3 modelling we identify the eQ helix, within the SRF-interacting region, as mediator of this interaction. We validate the prediction using biolayer interferometry (BLI), hydrogen-deuterium exchange mass spectrometry (HDX-MS), and DNA pulldown assays. We show that eQ helix recruitment is RPEL3-specific, and that the G-actin/RPEL3/eQ interaction nucleates assembly of the pentavalent complex. We construct an MRTF-A mutant that can assemble the pentavalent complex but not recruit the eQ helix, and show its interaction with SRF is less sensitive to G-actin in vitro and in vivo. Our findings reveal an additional level of MRTF regulation, mediated by a new type of G-actin/MRTF interaction.</jats:p>",
+      "DOI": "10.64898/2026.12.18.775248",
+      "type": "posted-content",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            19
+          ]
+        ],
+        "date-time": "2026-12-19T20:20:11Z",
+        "timestamp": 1797711611000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Actin binding controls recruitment of MRTF-A to DNA by its partner transcription factor SRF"
+      ],
+      "prefix": "10.64898",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-3591-9135",
+          "authenticated-orcid": false,
+          "given": "Aleksandra",
+          "family": "Michrowska",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7977-6298",
+          "authenticated-orcid": false,
+          "given": "Stephane",
+          "family": "Mouilleron",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0261-2866",
+          "authenticated-orcid": false,
+          "given": "Sarah",
+          "family": "Maslen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0008-3605-9801",
+          "authenticated-orcid": false,
+          "given": "Harrison",
+          "family": "Crask",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6487-452X",
+          "authenticated-orcid": false,
+          "given": "Irene",
+          "family": "Rodriguez-Hernandez",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0000-1823-1956",
+          "authenticated-orcid": false,
+          "given": "Hector",
+          "family": "Veremis",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1865-8372",
+          "authenticated-orcid": false,
+          "given": "Roman",
+          "family": "Fedoryshchak",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6180-7292",
+          "authenticated-orcid": false,
+          "given": "Francesco",
+          "family": "Gualdrini",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9658-0067",
+          "authenticated-orcid": false,
+          "given": "Richard",
+          "family": "Treisman",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "The Francis Crick Institute"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "54368",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.64898/2026.12.18.775248",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            19
+          ]
+        ],
+        "date-time": "2026-12-19T20:20:11Z",
+        "timestamp": 1797711611000
+      },
+      "score": 144.58714,
+      "resource": {
+        "primary": {
+          "URL": "http://biorxiv.org/lookup/doi/10.64898/2026.12.18.775248"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            19
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.64898/2026.12.18.775248",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            19
+          ]
+        ]
+      },
+      "subtype": "preprint"
+    }
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "identity": {
+    "pmid": "43196861",
+    "doi": "10.1093/molbev/msag310",
+    "title": "Evolution and mechanism of MEIS2-mediated forelimb specialization in bats."
+  },
+  "content": {
+    "abstract": "The genomic basis of limb adaptations in tetrapods is thought to be largely driven by changes in gene regulation. However, the mechanisms by which regulatory programs evolve are not well understood. In bats, wing membrane development has been shown to be associated with expression of the transcription factor MEIS2 in the interdigital tissue of the forelimb. However, MEIS2 alone is insufficient to recapitulate wing morphology, suggesting that its regulatory context has also undergone divergence. Here, we integrate functional genomics with sequence-to-function deep learning to dissect both the mechanistic and evolutionary roles of MEIS2 in bat forelimb development. Using models trained on embryonic limb data from bat and mouse, we identify a strong association between MEIS2 binding and the transcription factor TWIST1, a finding which is supported by single-cell transcriptomic analyses. To investigate the evolutionary dimension, we applied these models across more than 100 genomes, including extant bats, closely related species, and reconstructed ancestors. This analysis identified divergences in regulatory regions, which likely contribute to bat-specific forelimb expression of genes that lead to wing morphogenesis. Notably, these changes are prominent in the regulatory domains of the MEIS dimerization partner PBX1, indicating coordinated regulatory evolution. Together, our results demonstrate that the evolution of a complex morphological trait involves coordinated changes in both trans-regulatory environments and cis-regulatory landscapes. More broadly, this study provides a framework for integrating deep learning with comparative and functional genomics to investigate regulatory evolution.",
+    "keywords": [
+      "MEIS2",
+      "TWIST1",
+      "bat",
+      "deep learning",
+      "patagium",
+      "regulatory evolution"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "*Chiroptera/genetics/embryology",
+      "*Forelimb/embryology",
+      "*Homeodomain Proteins/genetics/metabolism",
+      "Wings, Animal",
+      "Gene Expression Regulation, Developmental",
+      "Transcription Factors/genetics/metabolism",
+      "Evolution, Molecular",
+      "Mice",
+      "Biological Evolution"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lo, Bai-Wei",
+        "Aldrovandi, Silvia",
+        "Meierhofer, David",
+        "Paliou, Christina",
+        "Schindler, Magdalena",
+        "Martinez Real, Francisca",
+        "Ringel, Alessa",
+        "Feregrino, Christian",
+        "Mundlos, Stefan"
+      ],
+      "short_names": [
+        "Lo BW",
+        "Aldrovandi S",
+        "Meierhofer D",
+        "Paliou C",
+        "Schindler M",
+        "Martinez Real F",
+        "Ringel A",
+        "Feregrino C",
+        "Mundlos S"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-1765-884X",
+        "ORCID: 0000-0003-2031-9361",
+        "ORCID: 0000-0002-0170-868X",
+        "ORCID: 0000-0003-3383-2527",
+        "ORCID: 0000-0003-3363-1864",
+        "ORCID: 0000-0003-0692-2260",
+        "ORCID: 0000-0002-6392-6076",
+        "ORCID: 0000-0003-0300-5483",
+        "ORCID: 0000-0002-9788-3166"
+      ],
+      "affiliations": [
+        "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+        "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+        "Mass Spectrometry Facility, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+        "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+        "Centro Andaluz de Biologia del Desarrollo, Consejo Superior de Investigaciones Cientificas, Universidad Pablo de Olavide/Junta de Andalucia, 41089 Seville, Spain.",
+        "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+        "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+        "Centro Andaluz de Biologia del Desarrollo, Consejo Superior de Investigaciones Cientificas, Universidad Pablo de Olavide/Junta de Andalucia, 41089 Seville, Spain.",
+        "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+        "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+        "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lo, Bai-Wei",
+        "short_name": "Lo BW",
+        "identifiers": [
+          "0009-0005-1765-884X"
+        ],
+        "affiliations": [
+          "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Aldrovandi, Silvia",
+        "short_name": "Aldrovandi S",
+        "identifiers": [
+          "0000-0003-2031-9361"
+        ],
+        "affiliations": [
+          "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Meierhofer, David",
+        "short_name": "Meierhofer D",
+        "identifiers": [
+          "0000-0002-0170-868X"
+        ],
+        "affiliations": [
+          "Mass Spectrometry Facility, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Paliou, Christina",
+        "short_name": "Paliou C",
+        "identifiers": [
+          "0000-0003-3383-2527"
+        ],
+        "affiliations": [
+          "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+          "Centro Andaluz de Biología del Desarrollo, Consejo Superior de Investigaciones Científicas, Universidad Pablo de Olavide/Junta de Andalucía, 41089 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Schindler, Magdalena",
+        "short_name": "Schindler M",
+        "identifiers": [
+          "0000-0003-3363-1864"
+        ],
+        "affiliations": [
+          "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Martinez Real, Francisca",
+        "short_name": "Martinez Real F",
+        "identifiers": [
+          "0000-0003-0692-2260"
+        ],
+        "affiliations": [
+          "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany.",
+          "Centro Andaluz de Biología del Desarrollo, Consejo Superior de Investigaciones Científicas, Universidad Pablo de Olavide/Junta de Andalucía, 41089 Seville, Spain."
+        ]
+      },
+      {
+        "full_name": "Ringel, Alessa",
+        "short_name": "Ringel A",
+        "identifiers": [
+          "0000-0002-6392-6076"
+        ],
+        "affiliations": [
+          "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Feregrino, Christian",
+        "short_name": "Feregrino C",
+        "identifiers": [
+          "0000-0003-0300-5483"
+        ],
+        "affiliations": [
+          "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany."
+        ]
+      },
+      {
+        "full_name": "Mundlos, Stefan",
+        "short_name": "Mundlos S",
+        "identifiers": [
+          "0000-0002-9788-3166"
+        ],
+        "affiliations": [
+          "RG for Disease and Development, Max-Planck-Institute for Molecular Genetics, 14195 Berlin, Germany."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Molecular biology and evolution"
+    ],
+    "journal_abbrev": [
+      "Mol Biol Evol"
+    ],
+    "pub_date": "2026 Dec 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 11:32",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43196861",
+      "25166052",
+      "27019019",
+      "42475469",
+      "40670657",
+      "25861444",
+      "24695426",
+      "16618938",
+      "17015842",
+      "15733311",
+      "27019111",
+      "38658750",
+      "18198333",
+      "30190278",
+      "39487310",
+      "18160799",
+      "23799572",
+      "21746878",
+      "40681542",
+      "25523630",
+      "15753212",
+      "26674308",
+      "19021736",
+      "43190665",
+      "17178831",
+      "42478686",
+      "21054883",
+      "15690032",
+      "39351969",
+      "18957550",
+      "23250432",
+      "10331980",
+      "41993567",
+      "42749003",
+      "32169905",
+      "17729288",
+      "25361444",
+      "27918583",
+      "19247936",
+      "27226325",
+      "41146606",
+      "42204175",
+      "10049363",
+      "10021383",
+      "12183364",
+      "38528203",
+      "23520110",
+      "27994126",
+      "23469040",
+      "22917675",
+      "18163246",
+      "20627960",
+      "10619030",
+      "18198331",
+      "24284204",
+      "27296678",
+      "32699395",
+      "42385864",
+      "20028846",
+      "28215941",
+      "21765002",
+      "22085760",
+      "18809929",
+      "32138576",
+      "31053165",
+      "36342464",
+      "26378164",
+      "41247408",
+      "42172144",
+      "40656937",
+      "40670992",
+      "23831646",
+      "31115559",
+      "40729530",
+      "22723371",
+      "18282503",
+      "8954726",
+      "33560225",
+      "30413698",
+      "12070087",
+      "40252346",
+      "19893611",
+      "21778360",
+      "28485712",
+      "20523026",
+      "29716922",
+      "29187214",
+      "21892187",
+      "24893291",
+      "28333240",
+      "18312615",
+      "34584102",
+      "40210926",
+      "41527271",
+      "34310923",
+      "23620821",
+      "38711262",
+      "42848741",
+      "9655805",
+      "17640629"
+    ],
+    "review": [
+      "43196861",
+      "18160799",
+      "23799572",
+      "43190665",
+      "25361444",
+      "27994126",
+      "18163246",
+      "20028846"
+    ],
+    "pmc": [
+      "13875917"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43196861/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/mbe/article-lookup/doi/10.1093/molbev/msag310",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

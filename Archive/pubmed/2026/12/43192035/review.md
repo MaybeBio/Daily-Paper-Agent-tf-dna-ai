@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full manuscript, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors propose RegSDE-Comm, a regulon-guided framework for spatial cell-cell communication (CCC) inference that integrates Neural stochastic differential equation (Neural SDE)-based dynamic spatial accessibility modeling with SCENIC-derived regulon activity. The method is claimed to outperform existing approaches across nine simulation datasets and to recover biologically meaningful communication axes in a human tonsil case study.
+- **Visible evidence base** Abstract text only; includes quantitative performance metrics (mean AUC 0.794, mean Spatial_FPR 0.0185) and qualitative case study findings
+- **Missing materials affecting confidence** Full methods, mathematical formulation of the Neural SDE, simulation dataset construction details, benchmark method descriptions, case study validation details, figures, tables, and code repository contents
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially valuable contribution to spatial transcriptomics analysis, addressing a real limitation in existing CCC inference methods by incorporating regulon-based regulatory evidence and dynamic spatial accessibility. The reported quantitative improvements are promising, and the case study appears to demonstrate biological plausibility. However, the abstract alone provides insufficient detail to evaluate the methodological soundness, the validity of the simulation benchmarks, or the robustness of the case study conclusions. The core novelty relative to existing Neural SDE applications and the interpretability claims require closer scrutiny.
+- **Who would be interested in the results, and why** Computational biologists and bioinformaticians developing or applying spatial transcriptomics analysis tools would be the primary audience. Researchers studying cell-cell communication in tissue microenvironments, particularly in immunology and cancer biology, would also find the framework relevant. The integration of regulatory network information with spatial modeling could interest method developers seeking to incorporate multi-modal biological priors into inference frameworks.
+- **Major strengths** The problem addressed is well-motivated, as existing LR inference methods often conflate expression co-occurrence with spatially reachable signaling. The incorporation of SCENIC-derived regulon activity as downstream regulatory evidence is a conceptually sound addition that could improve biological interpretability. The reported performance metrics across nine simulation datasets suggest systematic evaluation. The public availability of datasets and code supports reproducibility.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that RegSDE-Comm uses "Neural SDE-based dynamic spatial accessibility modeling" to learn "diffusion-informed edge accessibility on a fixed local topology"
+  - **Evidence pointer** Abstract, methods description; location not provided
+  - **Concern** The abstract does not describe the mathematical formulation of the Neural SDE, the nature of the "dynamic" component, or how the SDE is trained and integrated with the fixed local topology. It is unclear whether the SDE models temporal dynamics, spatial diffusion processes, or both, and how this differs from standard graph neural network or diffusion-based approaches.
+  - **Why it matters** The methodological novelty is a central claim of the paper. Without a clear description of the SDE formulation, the training procedure, and the specific advantages over existing spatial accessibility models, the technical contribution cannot be assessed. The term "dynamic" is ambiguous in the spatial transcriptomics context, where data are typically static snapshots.
+  - **Resolution test** The full methods should provide the SDE formulation, the stochastic process being modeled, the training objective, and a comparison with non-SDE baselines to demonstrate the specific contribution of the SDE component.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence quality
+  - **Claim pointer** The claim that RegSDE-Comm achieved "the highest mean AUC (0.794), the lowest mean Spatial_FPR (0.0185), and the best aggregate performance among the compared methods" across nine simulation datasets
+  - **Evidence pointer** Abstract, performance metrics; location not provided
+  - **Concern** The abstract reports only mean values without variance, confidence intervals, or statistical significance testing. It is unclear how many methods were compared, whether the differences are statistically meaningful, and how the simulation datasets were constructed. The "aggregate performance" metric is not defined.
+  - **Why it matters** Without measures of variability and statistical testing, the reported improvements could be within noise. The simulation design determines whether the benchmarks are realistic and unbiased. The lack of detail prevents assessment of whether the performance advantage is robust or dataset-specific.
+  - **Resolution test** The full manuscript should provide per-dataset results, statistical comparisons (e.g., paired tests across datasets), a description of simulation data generation, and a definition of the aggregate performance metric.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence quality
+  - **Claim pointer** The claim that in the human tonsil case study, RegSDE-Comm "recovered germinal-center B-cell (BGC)-follicular dendritic-cell (FDC) and BGC-T follicular helper-cell (Tfh) communication axes and identified representative LR interactions supported by spatial interaction fields, local cellular niches, and regulon-based regulatory evidence"
+  - **Evidence pointer** Abstract, case study description; location not provided
+  - **Concern** The abstract provides no quantitative validation of the case study findings. It is unclear whether the recovered axes were validated against known biology, whether the "spatial interaction fields" and "local cellular niches" are statistically defined, and how the regulon-based evidence was confirmed. The selection of "representative LR interactions" appears potentially subjective.
+  - **Why it matters** Case studies are often used to demonstrate biological relevance, but without quantitative benchmarks or comparison with ground truth, the findings could be anecdotal. The lack of validation details makes it impossible to assess whether the recovered interactions are genuinely supported or could arise from the method's biases.
+  - **Resolution test** The full manuscript should provide quantitative validation, such as comparison with known ligand-receptor pairs, statistical enrichment of recovered interactions, or independent experimental validation. The definitions of spatial interaction fields and local niches should be operationalized.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Abstract, terminology
+  - **Evidence pointer** Abstract, first sentence; location not provided
+  - **Issue** The term "regulon-guided" is introduced without definition, and the relationship between regulons and the downstream regulatory evidence is not immediately clear to readers unfamiliar with SCENIC.
+  - **Required correction** Provide a brief definition of regulon activity in the abstract or clarify how regulons are used in the framework.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Abstract, data availability statement
+  - **Evidence pointer** Abstract, final sentence; location not provided
+  - **Issue** The abstract states that datasets and codes are publicly available, but does not specify the license, the format of the data, or whether the simulation datasets are included.
+  - **Required correction** Specify the license and provide a brief description of what is included in the repository.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Abstract, method description
+  - **Evidence pointer** Abstract, method description; location not provided
+  - **Issue** The phrase "diffusion-informed edge accessibility" is not defined, and it is unclear whether this refers to a physical diffusion process, a graph diffusion operator, or a learned representation.
+  - **Required correction** Clarify the meaning of "diffusion-informed" in the abstract or methods.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (SDE formulation and novelty), R1-M2 (statistical rigor of performance claims), R1-M3 (case study validation)
+- **Assessment against Nature-style criteria** 
+  - Originality: The combination of Neural SDE-based spatial modeling with regulon activity is a novel integration, but the abstract does not clearly differentiate it from existing diffusion-based or graph-based methods. Originality is plausible but not fully established.
+  - Scientific importance: The problem of incorporating regulatory evidence into spatial CCC inference is important for the field. The potential to reduce false positives in communication inference has broad applicability.
+  - Interdisciplinary readership: The work bridges computational methodology and biological application, which could attract readers from both communities. However, the abstract is method-heavy and may be less accessible to experimental biologists.
+  - Technical soundness: Cannot be fully assessed from the abstract. The lack of methodological detail and statistical rigor is a significant limitation.
+  - Readability for nonspecialists: The abstract is dense with jargon (e.g., "Neural SDE," "regulon," "Spatial_FPR") and assumes familiarity with spatial transcriptomics and regulatory network inference. It would benefit from clearer definitions and a more explicit statement of the biological problem.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a promising framework, but the technical novelty, statistical robustness, and biological validation cannot be assessed without the full manuscript. The authors should be encouraged to resubmit with complete methodological details and rigorous validation.
+
+## Risk / unsupported claims
+- The claim that RegSDE-Comm provides "interpretable" results is not supported by any evidence in the abstract; interpretability is asserted but not demonstrated.
+- The claim that the method "integrates" Neural SDE-based modeling with regulon activity is not detailed enough to assess whether the integration is substantive or additive.
+- The performance metrics (AUC, Spatial_FPR) are reported without context on the range of values expected for this problem, making it difficult to judge their practical significance.
+- The case study findings are presented as supportive but lack any quantitative benchmark or comparison with alternative methods on the same data.
+- The claim that the method "recovers" known communication axes implies validation against ground truth, but no such validation is described.

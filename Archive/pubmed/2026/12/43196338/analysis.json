@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43196338",
+  "title": "KDM: embedding DNA/RNA motifs and sequences in a shared k-mer space for unified discovery, analysis, and binding prediction.",
+  "authors": "Fumagalli, Luca; Becchi, Tommaso; Cereda, Matteo; Pozzoli, Uberto",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-12-16",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 7,
+  "one_liner_zh": "该文提出KDM框架，将DNA/RNA基序和序列嵌入共享k-mer空间，用于基序发现和结合位点预测，虽非直接建模TF-DNA三维互作，但方法可迁移至TF-DNA结合预测，属于广义蛋白-DNA互作且含AI方法。",
+  "abstract": "Motif discovery and binding-site prediction in DNA and RNA are central to regulatory genomics, yet methods are split between interpretable but rigid position weight matrices and high-performing but opaque machine-learning models. We present KDM, a unifying framework representing both motifs and sequences as probability distributions over a shared k-mer dictionary, embedded via the Hellinger transformation. This common geometry enables motif-sequence scoring, motif-motif comparison, de novo discovery, and binding prediction with a single primitive, the Bhattacharyya coefficient. On this representation, we build KDMMap for positional enrichment, KDMMatch for information-content-aware motif matching, KDMFind for unsupervised motif discovery via projective non-negative matrix factorization, and KDM-LRLM for binding prediction with Lasso-regularized logistic regression. Across 1324 transcription-factor ChIP-seq and 161 RBP eCLIP experiments, KDMMap matches CentriMo's rankings in 84% of TF and 79% of RBP experiments, and KDMMatch agrees with Tomtom's annotation in 74.9% of TFs. On four binding-prediction datasets covering 2475 experiments, KDM-LRLM performs comparably to or better than most of ten deep-learning and three k-mer-based competitors. AI methods overtake k-mer methods only in the top quartile of training-set size, suggesting that data scale, rather than architecture, largely drives their recent dominance. KDM provides a single interpretable representation across the full motif-analysis workflow.",
+  "abstract_zh": "DNA和RNA中的基序发现与结合位点预测是调控基因组学的核心，然而现有方法在可解释但刚性的位置权重矩阵与高性能但不透明的机器学习模型之间分裂。我们提出KDM，一个统一框架，将基序和序列均表示为共享k-mer字典上的概率分布，并通过Hellinger变换嵌入。这种共同几何结构使得基序-序列评分、基序-基序比较、从头发现和结合预测能够通过单一原语——Bhattacharyya系数——实现。在此表示基础上，我们构建了KDMMap用于位置富集分析，KDMMatch用于信息内容感知的基序匹配，KDMFind通过投影非负矩阵分解进行无监督基序发现，以及KDM-LRLM通过Lasso正则化逻辑回归进行结合预测。在1324个转录因子ChIP-seq和161个RBP eCLIP实验中，KDMMap在84%的TF和79%的RBP实验中匹配CentriMo的排名，KDMMatch在74.9%的TF中与Tomtom的注释一致。在覆盖2475个实验的四个结合预测数据集上，KDM-LRLM的表现与十个深度学习和三个基于k-mer的竞争对手中的大多数相当或更优。AI方法仅在训练集大小的前四分位数中超越k-mer方法，这表明数据规模而非架构在很大程度上驱动了其近期主导地位。KDM在整个基序分析工作流程中提供了单一可解释的表示。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43196338/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43196338/",
+  "paper_page_path": "papers/pubmed/43196338/index.html"
+}

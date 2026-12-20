@@ -1,0 +1,80 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors present CellProphet, a Transformer-based framework that reconstructs time-resolved gene regulatory networks (GRNs) from single-cell transcriptomic data by formulating the problem as inverse forecasting. The framework is claimed to outperform eleven competing methods across seven BEELINE datasets, to identify known and candidate regulators in mouse embryonic stem cell (mESC) differentiation with multimodal epigenomic support, and to predict cell fate changes following Gata1 and Spi1 perturbations in hematopoiesis.
+- **Visible evidence base** Abstract text only; no quantitative results, methodological details, or validation data are accessible
+- **Missing materials affecting confidence** Full methods, all figures and tables, evaluation metrics definitions, dataset descriptions, baseline specifications, statistical analyses, and code availability
+
+## Reviewer
+- **Overall assessment** The abstract describes a conceptually interesting approach to dynamic GRN inference, but the evidence provided is insufficient to evaluate the technical soundness, the validity of the performance claims, or the biological conclusions. The core novelty relative to existing Transformer-based GRN methods is not clearly articulated, and the absence of any quantitative detail precludes assessment of statistical rigor. The biological findings are plausible but cannot be verified from the supplied material.
+- **Who would be interested in the results, and why** Computational biologists and method developers working on gene regulatory network inference, single-cell transcriptomics, and dynamical systems approaches to differentiation. Biologists studying cell fate decisions, particularly in embryonic stem cells and hematopoiesis, may also find the perturbation prediction capability relevant, provided the claims are substantiated.
+- **Major strengths** The formulation of GRN reconstruction as an inverse forecasting problem is a potentially useful framing that may address limitations of static inference methods. The use of temporal and TF-source masks is a sensible design choice for enforcing causality and regulatory directionality. The application to perturbation prediction is a valuable and clinically relevant direction.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Its Transformer learns directed transcription factor (TF)-target gene coefficients using temporal and TF-source masks, predicting expression in a forecasting window from a watching window of pseudotime-ordered cells."
+  - **Evidence pointer** Methods section not provided
+  - **Concern** The abstract does not describe how the Transformer architecture is adapted to produce interpretable regulatory coefficients, how the forecasting loss is defined, how pseudotime ordering is obtained, or how the watching and forecasting window sizes are selected. Without these details, the technical validity of the approach cannot be assessed.
+  - **Why it matters** The core methodological contribution depends on these design choices. If the coefficients are not identifiable or the forecasting task is trivially solvable, the inferred GRNs may be artifacts.
+  - **Resolution test** Provide a complete methods description, including model architecture, loss function, hyperparameter selection, and a demonstration that the forecasting task is non-trivial and that inferred coefficients are stable across initializations.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Statistical rigor
+  - **Claim pointer** "Across seven BEELINE differentiation datasets, it achieved the highest mean performance across all four evaluation metrics among eleven competing methods."
+  - **Evidence pointer** Results section not provided
+  - **Concern** No numerical values, variance estimates, or statistical significance tests are reported. "Highest mean performance" could reflect a marginal advantage or a single favorable run. The choice of BEELINE datasets and the eleven comparators is not justified.
+  - **Why it matters** Performance claims without uncertainty quantification are not interpretable. The reader cannot determine whether CellProphet is meaningfully better than existing methods.
+  - **Resolution test** Report per-dataset and per-metric scores with confidence intervals or error bars, and perform appropriate statistical tests (e.g., paired comparisons across datasets) to support superiority claims.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Biological validation
+  - **Claim pointer** "CellProphet identified established and candidate regulators of mouse embryonic stem cell differentiation, with multi-modal epigenomic evidence supporting predicted Nanog targets."
+  - **Evidence pointer** Results section not provided
+  - **Concern** The abstract does not specify which regulators were identified, how "established" and "candidate" were defined, or what the epigenomic evidence consisted of. The claim that Nanog targets are supported is not quantified.
+  - **Why it matters** Biological claims require clear validation criteria. Without specificity, the reader cannot judge whether the findings are novel or merely recapitulate known biology.
+  - **Resolution test** List the identified regulators, define the validation criteria, and provide quantitative enrichment or overlap statistics for the epigenomic support.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Perturbation prediction validity
+  - **Claim pointer** "In hematopoietic differentiation, it reconstructed dynamic regulatory trajectories and predicted cell fate changes following Gata1 and Spi1 perturbations."
+  - **Evidence pointer** Results section not provided
+  - **Concern** No details are given on how perturbations were simulated, how predicted cell fate changes were validated, or whether any experimental or independent computational confirmation was performed.
+  - **Why it matters** In silico perturbation predictions are only useful if they are accurate. Without validation, the claim is speculative.
+  - **Resolution test** Describe the perturbation mechanism, compare predictions to known Gata1 and Spi1 effects, and ideally include experimental validation or comparison to independent perturbation data.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Novelty positioning
+  - **Affected element** Introduction and framing
+  - **Evidence pointer** Abstract only
+  - **Issue** The abstract does not clearly distinguish CellProphet from existing Transformer-based GRN inference methods, which have been published in recent years.
+  - **Required correction** Add a brief statement in the abstract or introduction that explicitly contrasts the approach with prior Transformer-based GRN methods and highlights the specific innovation.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Code and data availability
+  - **Evidence pointer** Not mentioned in abstract
+  - **Issue** No mention of code or data availability, which is essential for a methods paper.
+  - **Required correction** State in the abstract or a dedicated section that code and processed data will be made publicly available.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract
+  - **Issue** The term "inverse forecasting problem" is used without definition, which may confuse nonspecialist readers.
+  - **Required correction** Provide a one-sentence explanation of what "inverse forecasting" means in this context.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3, R1-M4. The absence of methodological detail, statistical rigor, and validation evidence means the central claims are currently unsupported.
+- **Assessment against Nature-style criteria** Originality: The inverse forecasting framing is potentially original, but the abstract does not sufficiently differentiate it from existing approaches. Scientific importance: Dynamic GRN inference and perturbation prediction are important problems, but the significance of the specific findings is not yet demonstrated. Interdisciplinary readership: The work could appeal to both computational and biological audiences, but the abstract is too technical for nonspecialists and too vague for experts. Technical soundness: Cannot be assessed from the abstract alone. Readability for nonspecialists: The abstract is concise but uses jargon without explanation.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual approach is promising, but the abstract alone does not provide sufficient support for the performance, biological, or perturbation claims. A full manuscript with methods, quantitative results, and validation would be required to assess whether the case can be made.
+
+## Risk / unsupported claims
+- The claim of "highest mean performance across all four evaluation metrics among eleven competing methods" is unsupported without numerical data and statistical tests.
+- The identification of "established and candidate regulators" is unsupported without listing the regulators and defining validation criteria.
+- The claim of "multi-modal epigenomic evidence supporting predicted Nanog targets" is unsupported without specifying the evidence type and quantitative support.
+- The prediction of "cell fate changes following Gata1 and Spi1 perturbations" is unsupported without describing the perturbation method and validation.
+- The generalizability of the approach beyond the seven BEELINE datasets is not addressed and cannot be evaluated.

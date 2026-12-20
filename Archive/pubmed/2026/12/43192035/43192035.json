@@ -1,0 +1,249 @@
+{
+  "identity": {
+    "pmid": "43192035",
+    "doi": "10.1109/TNNLS.2026.3757826",
+    "title": "RegSDE-Comm: Neural Stochastic Differential Equation-Based Dynamic Spatial Accessibility Modeling for Spatial Cell-Cell Communication Inference."
+  },
+  "content": {
+    "abstract": "Spatial transcriptomics enables cell-cell communication (CCC) to be examined within native tissue architecture, but many ligand-receptor (LR) inference methods still rely on expression co-occurrence or fixed spatial neighborhoods. Such strategies may confound abundance-driven co-expression with spatially reachable signaling and often lack regulon-based regulatory evidence for predicted interactions. Here, we present RegSDE-Comm, a regulon-guided framework for spatial CCC inference that integrates Neural stochastic differential equation (Neural SDE)-based dynamic spatial accessibility modeling with single-cell regulatory network inference and clustering (SCENIC)-derived regulon activity. RegSDE-Comm uses spatial expression profiles, tissue coordinates, curated LR priors, and transcription factor (TF) regulatory knowledge to learn diffusion-informed edge accessibility on a fixed local topology, quantify LR spatial specificity, and incorporate LR-associated downstream regulon support into communication ranking. Across nine biologically grounded simulation datasets, RegSDE-Comm achieved the highest mean area under the cumulative-recovery curve (AUC; 0.794), the lowest mean spatial false-positive rate (Spatial_FPR; 0.0185), and the best aggregate performance among the compared methods. In a human tonsil case study, RegSDE-Comm recovered germinal-center B-cell (BGC)-follicular dendritic-cell (FDC) and BGC-T follicular helper-cell (Tfh) communication axes and identified representative LR interactions supported by spatial interaction fields, local cellular niches, and regulon-based regulatory evidence. These results suggest that RegSDE-Comm provides an interpretable framework for identifying spatially localized and regulon-supported communication events from spatial transcriptomic data. The datasets and codes are publicly available at https://github.com/gaopfnice/RegSDE-Comm.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Gao, Pengfei",
+        "Zhang, Yumeng",
+        "Zou, Quan",
+        "Cheng, Yue",
+        "Wang, Zhan",
+        "Xu, Lei",
+        "Zhang, Zilong",
+        "Yao, Yuhua",
+        "Cui, Feifei"
+      ],
+      "short_names": [
+        "Gao P",
+        "Zhang Y",
+        "Zou Q",
+        "Cheng Y",
+        "Wang Z",
+        "Xu L",
+        "Zhang Z",
+        "Yao Y",
+        "Cui F"
+      ],
+      "auids": [],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Gao, Pengfei",
+        "short_name": "Gao P",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zhang, Yumeng",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zou, Quan",
+        "short_name": "Zou Q",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Cheng, Yue",
+        "short_name": "Cheng Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wang, Zhan",
+        "short_name": "Wang Z",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Xu, Lei",
+        "short_name": "Xu L",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Zhang, Zilong",
+        "short_name": "Zhang Z",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Yao, Yuhua",
+        "short_name": "Yao Y",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Cui, Feifei",
+        "short_name": "Cui F",
+        "identifiers": [],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "IEEE transactions on neural networks and learning systems"
+    ],
+    "journal_abbrev": [
+      "IEEE Trans Neural Netw Learn Syst"
+    ],
+    "pub_date": "2026 Dec 15",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 17:35",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43192035",
+      "42891635",
+      "42475469",
+      "42846353",
+      "42039614",
+      "42804522",
+      "41501529",
+      "41451540",
+      "42704267",
+      "42929195",
+      "41860844",
+      "42332551",
+      "36147664",
+      "42801027",
+      "42601252",
+      "42891116",
+      "41394607",
+      "42749447",
+      "41628049",
+      "40827204",
+      "41993479",
+      "41573943",
+      "38014057",
+      "37738898",
+      "38950180",
+      "42231956",
+      "41616848",
+      "39230705",
+      "40672304",
+      "43123009",
+      "42395397",
+      "41648248",
+      "42687963",
+      "43151137",
+      "41831316",
+      "41883144",
+      "42942149",
+      "41288963",
+      "43089474",
+      "42525855",
+      "43134612",
+      "41736104",
+      "43182367",
+      "42680995",
+      "42876554",
+      "41958473",
+      "42395478",
+      "39679382",
+      "35908020",
+      "41694378",
+      "42857567",
+      "42314058",
+      "36321557",
+      "38747737",
+      "23912807",
+      "42169126",
+      "41521220",
+      "43176008",
+      "42185831",
+      "42929576",
+      "42378449",
+      "38881901",
+      "41486374",
+      "42656714",
+      "37824741",
+      "42620080",
+      "41408299",
+      "43134888",
+      "40654959",
+      "42741841",
+      "42928020",
+      "41043336",
+      "42619824",
+      "41159728",
+      "38367445",
+      "42352345",
+      "41394628",
+      "42328842",
+      "41491113",
+      "41235227",
+      "42706460",
+      "37162839",
+      "42617152",
+      "42523385",
+      "42119054",
+      "41521668",
+      "42038517",
+      "40425827",
+      "37387180",
+      "42923340",
+      "42206269",
+      "38501122",
+      "41332705",
+      "37827697",
+      "40571903",
+      "42614561",
+      "43036955",
+      "41999209",
+      "39717398",
+      "40236135"
+    ],
+    "review": [
+      "43192035",
+      "42704267",
+      "36147664",
+      "42601252",
+      "36321557",
+      "42617152"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.1109/TNNLS.2026.3757826",
+        "provider": "IEEE Engineering in Medicine and Biology Society",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

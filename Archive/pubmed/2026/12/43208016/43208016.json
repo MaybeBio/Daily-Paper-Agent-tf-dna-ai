@@ -1,0 +1,279 @@
+{
+  "identity": {
+    "pmid": "43208016",
+    "doi": "10.1177/11779322261512507",
+    "title": "In Silico Functional Assessment of DNMT1 nsSNPs and Exploration of Plant-Derived Compounds Through Molecular Docking and Molecular Dynamics Simulations."
+  },
+  "content": {
+    "abstract": "DNA methyltransferase 1 (DNMT1) plays a crucial role in maintaining DNA methylation patterns, ensuring genome stability and regulating gene expression. Non-synonymous single nucleotide polymorphisms (nsSNPs) in the DNMT1 gene may compromise the enzyme's structural and functional integrity, contributing to various diseases, particularly cancers and neurological disorders. This study aims to identify potentially deleterious nsSNPs in DNMT1, predict their structural and functional consequences, and explore natural plant-derived compounds with potential inhibitory activity against wild-type and mutant forms of the protein. A total of 26,148 SNPs were retrieved from the dbSNP, including 1,802 non-synonymous variants. Analyses using SIFT, PolyPhen-2, and MutationAssessor identified 22 potentially deleterious nsSNPs. Their functional effects were assessed using I-Mutant 2.0, MutPred2, ConSurf, HOPE, and Pfam, revealing predicted changes in protein stability, structural and functional alterations, and the involvement of highly conserved residues and physicochemical property changes within essential functional domains. Molecular docking simulations were performed using HADDOCK and AutoDock Vina to evaluate the impact of these mutations on DNMT1-DNA interactions and the binding affinity of plant-derived ligands. The docking results indicated that several mutations located in the catalytic and CXXC domains, essential to DNMT1 enzymatic activity, could significantly alter DNA binding. In parallel, virtual screening of 57 natural compounds from Moroccan medicinal plants identified five compounds, luteolin-glucoside, rutin, oleanolic acid, carnosol, and alpha-amyrin, primarily extracted from Satureja and Rosmarinus officinalis, exhibiting strong binding affinity toward wild-type and mutant forms of DNMT1. Subsequent molecular dynamics simulations performed using GROMACS on four of the five selected protein-ligand complexes indicated structural stability and persistence of protein-ligand interactions over time, providing additional support for the molecular docking results. These results highlight the deleterious potential of DNMT1 nsSNPs and suggest that natural compounds may represent promising exploratory candidates, although further validation is required to substantiate their potential relevance in epigenetic modulation strategies.",
+    "keywords": [
+      "DNA methylation",
+      "DNMT1",
+      "Epigenetic therapy",
+      "Molecular docking",
+      "Molecular dynamics simulation",
+      "Moroccan medicinal plants",
+      "Natural compounds",
+      "Non-synonymous SNPs"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Faham, Aymane",
+        "Nouadi, Badreddine",
+        "Ezaouine, Abdelkarim",
+        "Redouane, Salaheddine",
+        "Aguerd, Ali",
+        "Assioui, Houssam",
+        "Benrahma, Houda",
+        "Bennis, Faiza",
+        "Chegdani, Fatima"
+      ],
+      "short_names": [
+        "Faham A",
+        "Nouadi B",
+        "Ezaouine A",
+        "Redouane S",
+        "Aguerd A",
+        "Assioui H",
+        "Benrahma H",
+        "Bennis F",
+        "Chegdani F"
+      ],
+      "auids": [
+        "ORCID: 0009-0006-5140-2917",
+        "ORCID: 0009-0004-6819-2130"
+      ],
+      "affiliations": [
+        "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco.",
+        "Interdisciplinary Laboratory of Biotechnology and Health, Mohammed VI Higher Institute of Biosciences and Biotechnology, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.",
+        "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco.",
+        "Higher Institute of Nursing and Health Professions, Ministry of Health and Social Protection, Marrakech-Safi, Morocco.",
+        "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco.",
+        "Laboratory of Genomics and Human Genetics, Institut Pasteur Du Maroc, Casablanca, Morocco. RINGGOLD: 290327",
+        "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco.",
+        "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco.",
+        "Interdisciplinary Laboratory of Biotechnology and Health, Mohammed VI Higher Institute of Biosciences and Biotechnology, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco.",
+        "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco.",
+        "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Faham, Aymane",
+        "short_name": "Faham A",
+        "identifiers": [
+          "0009-0006-5140-2917"
+        ],
+        "affiliations": [
+          "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco.",
+          "Interdisciplinary Laboratory of Biotechnology and Health, Mohammed VI Higher Institute of Biosciences and Biotechnology, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco."
+        ]
+      },
+      {
+        "full_name": "Nouadi, Badreddine",
+        "short_name": "Nouadi B",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco.",
+          "Higher Institute of Nursing and Health Professions, Ministry of Health and Social Protection, Marrakech-Safi, Morocco."
+        ]
+      },
+      {
+        "full_name": "Ezaouine, Abdelkarim",
+        "short_name": "Ezaouine A",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco."
+        ]
+      },
+      {
+        "full_name": "Redouane, Salaheddine",
+        "short_name": "Redouane S",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Genomics and Human Genetics, Institut Pasteur Du Maroc, Casablanca, Morocco."
+        ]
+      },
+      {
+        "full_name": "Aguerd, Ali",
+        "short_name": "Aguerd A",
+        "identifiers": [
+          "0009-0004-6819-2130"
+        ],
+        "affiliations": [
+          "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco."
+        ]
+      },
+      {
+        "full_name": "Assioui, Houssam",
+        "short_name": "Assioui H",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco."
+        ]
+      },
+      {
+        "full_name": "Benrahma, Houda",
+        "short_name": "Benrahma H",
+        "identifiers": [],
+        "affiliations": [
+          "Interdisciplinary Laboratory of Biotechnology and Health, Mohammed VI Higher Institute of Biosciences and Biotechnology, Mohammed VI University of Sciences and Health (UM6SS), Casablanca, Morocco."
+        ]
+      },
+      {
+        "full_name": "Bennis, Faiza",
+        "short_name": "Bennis F",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco."
+        ]
+      },
+      {
+        "full_name": "Chegdani, Fatima",
+        "short_name": "Chegdani F",
+        "identifiers": [],
+        "affiliations": [
+          "Laboratory of Integrative Biology, Department of Biology, Faculty of Sciences Ain Chock, University Hassan II of Casablanca, Casablanca, Morocco."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Bioinformatics and biology insights"
+    ],
+    "journal_abbrev": [
+      "Bioinform Biol Insights"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/18 05:38",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43208016",
+      "43160861",
+      "42749446",
+      "40892789",
+      "41084424",
+      "38656135",
+      "42309611",
+      "38858637",
+      "39854591",
+      "41628231",
+      "42692860",
+      "40375073",
+      "40370698",
+      "40493574",
+      "23561625",
+      "34827731",
+      "39715225",
+      "42393402",
+      "37817532",
+      "38994097",
+      "42694451",
+      "39296124",
+      "32867672",
+      "40018382",
+      "42196261",
+      "41277739",
+      "37173831",
+      "40983009",
+      "35727487",
+      "42861644",
+      "39021990",
+      "42691045",
+      "35092861",
+      "38132435",
+      "42657169",
+      "30802828",
+      "37278385",
+      "42043606",
+      "41908562",
+      "40206634",
+      "41550510",
+      "42369210",
+      "42323936",
+      "30676783",
+      "42891767",
+      "33945048",
+      "41355503",
+      "41028104",
+      "41140705",
+      "22190868",
+      "41917079",
+      "41776022",
+      "36056132",
+      "40149454",
+      "40321699",
+      "37200850",
+      "32787631",
+      "40469839",
+      "35776277",
+      "37801178",
+      "30884445",
+      "41039863",
+      "39590603",
+      "38283900",
+      "34921182",
+      "40612044",
+      "41903124",
+      "24273577",
+      "40207085",
+      "42693727",
+      "42868063",
+      "42444804",
+      "40149458",
+      "41428257",
+      "40129965",
+      "41756011",
+      "25606441",
+      "42475469",
+      "40571049",
+      "41404416",
+      "42541864",
+      "27414033",
+      "23056176",
+      "41231851",
+      "42804025",
+      "36995110",
+      "38630598",
+      "38062275",
+      "27677826",
+      "41872407",
+      "31592138",
+      "42322085",
+      "39673052",
+      "41785731",
+      "38773180",
+      "41539145",
+      "42816987",
+      "42006151",
+      "40855915",
+      "39802857"
+    ],
+    "review": [
+      "43208016"
+    ],
+    "pmc": [
+      "13878071"
+    ],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

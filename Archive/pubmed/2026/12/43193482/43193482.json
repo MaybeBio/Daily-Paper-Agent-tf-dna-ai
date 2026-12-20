@@ -1,0 +1,371 @@
+{
+  "identity": {
+    "pmid": "43193482",
+    "doi": "10.1038/s41467-026-79328-5",
+    "title": "Genomic language models decode bidirectional promoter activity and reveal conserved regulatory patterns across plant species."
+  },
+  "content": {
+    "abstract": "Bidirectional promoters (BDPs), intergenic regions that coordinate transcription of oppositely oriented genes, pervade eukaryotic genomes, yet sequence signatures remain poorly defined. Existing approaches to BDP identification rely on distance thresholds and cannot infer activity from DNA. Here, we use Evo2, a genomic language model, to predict BDP activity and uncover sequence-encoded regulatory principles across four plant species (Arabidopsis, maize, rice, and wheat). We stratify BDPs by co-expression strength and compare Evo2-derived embeddings against k-mer profiles, transcription factor binding site matrices, and convolutional neural networks trained on sequence. Evo2 embeddings outperform all baselines, demonstrating that genomic language models capture regulatory information underlying BDP activity. Models trained on one or multiple species transfer to held-out species, and in planta validation in Spartina alterniflora confirms predicted high-activity BDPs. Sparse autoencoder analysis links Evo2 embeddings to nucleosome positioning and species-specific transcription factor landscapes, providing insight into sequence determinants underlying BDP activity . This work establishes how genomic language models can extract bidirectional promoter logic from sequence and identify conserved regulatory rules across plants.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Promoter Regions, Genetic/genetics",
+      "*Genome, Plant/genetics",
+      "Zea mays/genetics",
+      "Gene Expression Regulation, Plant",
+      "Transcription Factors/metabolism/genetics",
+      "Oryza/genetics",
+      "Arabidopsis/genetics",
+      "Triticum/genetics",
+      "Models, Genetic",
+      "Binding Sites",
+      "Species Specificity",
+      "Genomics/methods",
+      "Conserved Sequence",
+      "Large Language Models",
+      "Nucleosomes/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Gao, Shang",
+        "Yu, Tingxi",
+        "Wu, Jinran",
+        "Chen, Shoukun",
+        "Farooq, Muhammad Amjad",
+        "Gebrewahid, Takele W",
+        "Geng, Jiahui",
+        "Jiang, Yuanyuan",
+        "Huang, Zhangping",
+        "Wang, Jiankang",
+        "McLachlan, Geoffrey J",
+        "Li, Huihui"
+      ],
+      "short_names": [
+        "Gao S",
+        "Yu T",
+        "Wu J",
+        "Chen S",
+        "Farooq MA",
+        "Gebrewahid TW",
+        "Geng J",
+        "Jiang Y",
+        "Huang Z",
+        "Wang J",
+        "McLachlan GJ",
+        "Li H"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-2388-3614",
+        "ORCID: 0009-0005-1295-8106",
+        "ORCID: 0000-0002-8468-0255",
+        "ORCID: 0000-0002-8069-5329",
+        "ORCID: 0000-0002-9117-5011"
+      ],
+      "affiliations": [
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "School of Mathematics and Physics, University of Queensland, Brisbane, QLD, Australia.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "College of Agriculture, Aksum University, Tigray, Ethiopia.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+        "Nanfan Research Institute, CAAS, Sanya, China.",
+        "School of Mathematics and Physics, University of Queensland, Brisbane, QLD, Australia.",
+        "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China. lihuihui@caas.cn.",
+        "Nanfan Research Institute, CAAS, Sanya, China. lihuihui@caas.cn.",
+        "Agricultural Information Institute, CAAS, Beijing, China. lihuihui@caas.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Gao, Shang",
+        "short_name": "Gao S",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Tingxi",
+        "short_name": "Yu T",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Jinran",
+        "short_name": "Wu J",
+        "identifiers": [
+          "0000-0002-2388-3614"
+        ],
+        "affiliations": [
+          "School of Mathematics and Physics, University of Queensland, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Chen, Shoukun",
+        "short_name": "Chen S",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China."
+        ]
+      },
+      {
+        "full_name": "Farooq, Muhammad Amjad",
+        "short_name": "Farooq MA",
+        "identifiers": [
+          "0009-0005-1295-8106"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China."
+        ]
+      },
+      {
+        "full_name": "Gebrewahid, Takele W",
+        "short_name": "Gebrewahid TW",
+        "identifiers": [
+          "0000-0002-8468-0255"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China.",
+          "College of Agriculture, Aksum University, Tigray, Ethiopia."
+        ]
+      },
+      {
+        "full_name": "Geng, Jiahui",
+        "short_name": "Geng J",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China."
+        ]
+      },
+      {
+        "full_name": "Jiang, Yuanyuan",
+        "short_name": "Jiang Y",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China."
+        ]
+      },
+      {
+        "full_name": "Huang, Zhangping",
+        "short_name": "Huang Z",
+        "identifiers": [],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jiankang",
+        "short_name": "Wang J",
+        "identifiers": [
+          "0000-0002-8069-5329"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China.",
+          "Nanfan Research Institute, CAAS, Sanya, China."
+        ]
+      },
+      {
+        "full_name": "McLachlan, Geoffrey J",
+        "short_name": "McLachlan GJ",
+        "identifiers": [],
+        "affiliations": [
+          "School of Mathematics and Physics, University of Queensland, Brisbane, QLD, Australia."
+        ]
+      },
+      {
+        "full_name": "Li, Huihui",
+        "short_name": "Li H",
+        "identifiers": [
+          "0000-0002-9117-5011"
+        ],
+        "affiliations": [
+          "State Key Laboratory of Crop Gene Resources and Breeding, Institute of Crop Sciences, Chinese Academy of Agricultural Sciences (CAAS), Beijing, China. lihuihui@caas.cn.",
+          "Nanfan Research Institute, CAAS, Sanya, China. lihuihui@caas.cn.",
+          "Agricultural Information Institute, CAAS, Beijing, China. lihuihui@caas.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nature communications"
+    ],
+    "journal_abbrev": [
+      "Nat Commun"
+    ],
+    "pub_date": "2026 Nov 5",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 05:31",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43193482",
+      "23572549",
+      "42337708",
+      "22992304",
+      "27503086",
+      "30497403",
+      "25035402",
+      "29229750",
+      "23530833",
+      "24205361",
+      "34608238",
+      "41514301",
+      "23046216",
+      "12724540",
+      "39769487",
+      "27558448",
+      "24852592",
+      "25918418",
+      "18973799",
+      "22184637",
+      "21266036",
+      "24885077",
+      "22852874",
+      "31183604",
+      "17598077",
+      "12060226",
+      "25362847",
+      "24989046",
+      "23148487",
+      "23497159",
+      "19772648",
+      "34299014",
+      "12481045",
+      "27716056",
+      "9278162",
+      "21473768",
+      "43094862",
+      "28655295",
+      "26045464",
+      "27321818",
+      "26063739",
+      "24555803",
+      "21515819",
+      "26143253",
+      "22164299",
+      "21908441",
+      "17941993",
+      "27862521",
+      "16126853",
+      "25361953",
+      "19393065",
+      "18291034",
+      "24940877",
+      "42413033",
+      "21694767",
+      "23314754",
+      "22912824",
+      "15805478",
+      "15733327",
+      "21548945",
+      "39127349",
+      "31003470",
+      "17993543",
+      "40841702",
+      "22773751",
+      "17708759",
+      "21531900",
+      "7666415",
+      "14740255",
+      "34083762",
+      "21272351",
+      "30326829",
+      "24098807",
+      "21571672",
+      "32586356",
+      "25361955",
+      "14526110",
+      "8065324",
+      "8631935",
+      "21171996",
+      "34544366",
+      "19208129",
+      "22815860",
+      "26979310",
+      "40503683",
+      "17220363",
+      "32043966",
+      "32573650",
+      "19789276",
+      "42884150",
+      "25887590",
+      "23110901",
+      "26400163",
+      "16284311",
+      "28902852",
+      "33057145",
+      "24390243",
+      "8541498",
+      "25815311",
+      "22334645"
+    ],
+    "review": [
+      "43193482",
+      "27321818"
+    ],
+    "pmc": [
+      "13874422"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41467-026-79328-5",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43193482/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-3409",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

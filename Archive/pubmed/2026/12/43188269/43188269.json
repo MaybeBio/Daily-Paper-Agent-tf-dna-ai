@@ -1,0 +1,356 @@
+{
+  "identity": {
+    "pmid": "43188269",
+    "doi": "10.1186/s13293-026-00978-7",
+    "title": "Prenatal bisphenol A exposure is associated with sex-specific cerebellar transcriptomic alterations and altered motor performance in rat offspring."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Autism spectrum disorder (ASD) is a neurodevelopmental condition characterized by a significant male-to-female bias and cerebellar abnormalities. Although bisphenol A (BPA) has been increasingly investigated as a potential environmental risk factor, the molecular mechanisms through which prenatal BPA exposure may affect cerebellar development remain unclear. This study investigated whether prenatal BPA exposure is associated with sex-specific cerebellar transcriptomic alterations and motor-related behavioral outcomes in male and female rat offspring. METHODS: Eight-week-old female Wistar Furth rats (Rattus norvegicus) were assigned to the control or BPA treatment group. After mating, from gestational day 1 (GD1) until parturition, dams in the control group received corn oil vehicle at 20 microL/kg maternal body weight, whereas dams in the BPA treatment group received BPA at 5,000 microg/kg maternal body weight via oral gavage. We performed RNA sequencing (RNA-seq) to profile the offspring cerebellar transcriptome, followed by quantitative RT-PCR (qRT-PCR) assessment of selected candidate genes. Motor behavioral tests were conducted to assess motor coordination, sensorimotor function, locomotor activity, and neuromuscular strength. Bioinformatics analyses were used to evaluate enrichment and overlap with ASD-related gene sets, and molecular docking was used to computationally evaluate potential binding poses of BPA with selected transcription factors. RESULTS: RNA-seq analysis identified BPA-associated gene-expression alterations with sex-specific patterns in male and female offspring. The BPA-responsive gene lists were significantly enriched for SFARI ASD candidate genes, whereas no statistically significant enrichment was observed against the two reanalyzed human ASD cerebellum datasets. Prenatal BPA exposure was associated with alterations in selected motor-test outcomes in a sex-dependent manner, with affected domains differing between male and female offspring. Selected genes, including Dmd, Lrfn5, Ntrk3, Dixdc1, and Pax6, showed expression differences alongside selected motor-test alterations. Dmd, Ntrk3, Dixdc1, and Pax6 were annotated as targets of selected ASD-related transcription factors, and docking analyses generated predicted BPA binding poses for AR, ESR1, RORA, SMAD4, TCF4, YY1, PAX6, and STAT1. CONCLUSION: Our findings suggest that prenatal BPA exposure is associated with sex-stratified cerebellar molecular alterations and selected motor-related behavioral changes. The candidate gene lists were enriched for ASD-related annotations. Descriptive overlap with genes reported in human ASD cerebellum was observed, but gene-level enrichment against the two reanalyzed human ASD datasets was not statistically significant. These findings nominate transcription factor-related mechanisms for future experimental investigation.",
+    "keywords": [
+      "Autism spectrum disorder",
+      "Bisphenol A",
+      "Cerebellum",
+      "Endocrine-disrupting chemical",
+      "Motor performance",
+      "Prenatal exposure",
+      "Sex differences",
+      "Transcription factors",
+      "Transcriptome"
+    ],
+    "mesh_terms": [
+      "Animals",
+      "Female",
+      "*Phenols/toxicity",
+      "*Benzhydryl Compounds/toxicity",
+      "Bisphenol A Compounds",
+      "Pregnancy",
+      "Male",
+      "*Prenatal Exposure Delayed Effects/genetics",
+      "*Cerebellum/drug effects/metabolism",
+      "Rats",
+      "*Transcriptome/drug effects",
+      "*Sex Characteristics",
+      "*Motor Activity/drug effects"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Songsritaya, Kwanjira",
+        "Panjabud, Pawinee",
+        "Kanlayaprasit, Songphon",
+        "Thongkorn, Surangrat",
+        "Lertpeerapan, Pattanachat",
+        "Kasitipradit, Kasidit",
+        "Jantheang, Thanawin",
+        "Sarobol, Suthathip",
+        "Borisutsawat, Natradee",
+        "Hu, Valerie W",
+        "Saeliw, Thanit",
+        "Sarachana, Tewarit"
+      ],
+      "short_names": [
+        "Songsritaya K",
+        "Panjabud P",
+        "Kanlayaprasit S",
+        "Thongkorn S",
+        "Lertpeerapan P",
+        "Kasitipradit K",
+        "Jantheang T",
+        "Sarobol S",
+        "Borisutsawat N",
+        "Hu VW",
+        "Saeliw T",
+        "Sarachana T"
+      ],
+      "auids": [],
+      "affiliations": [
+        "The M.Sc. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "Chulalongkorn Autism Research and Innovation Center of Excellence (ChulaACE), Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "Excellence Center for Genomics and Precision Medicine, King Chulalongkorn Memorial Hospital, The Thai Red Cross Society, Bangkok, Thailand.",
+        "Department of Biotechnology and Biomedicine (DTU Bioengineering), Technical University of Denmark, Kgs. Lyngby, 2800, Denmark.",
+        "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "Research Unit of Immunomodulation of Natural Products, Department of Transfusion Medicine and Clinical Microbiology, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "Faculty of Medical Technology, Dhurakij Pundit University, Bangkok, 10210, Thailand.",
+        "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "Department of Laboratory Medicine, King Chulalongkorn Memorial Hospital, Bangkok, 10330, Thailand.",
+        "The M.Sc. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "Department of Biochemistry and Molecular Medicine, School of Medicine and Health Sciences, The George Washington University, Washington, DC, 20037, USA.",
+        "Chulalongkorn Autism Research and Innovation Center of Excellence (ChulaACE), Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+        "Chulalongkorn Autism Research and Innovation Center of Excellence (ChulaACE), Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand. tewarit.sa@chula.ac.th."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Songsritaya, Kwanjira",
+        "short_name": "Songsritaya K",
+        "identifiers": [],
+        "affiliations": [
+          "The M.Sc. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand."
+        ]
+      },
+      {
+        "full_name": "Panjabud, Pawinee",
+        "short_name": "Panjabud P",
+        "identifiers": [],
+        "affiliations": [
+          "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand."
+        ]
+      },
+      {
+        "full_name": "Kanlayaprasit, Songphon",
+        "short_name": "Kanlayaprasit S",
+        "identifiers": [],
+        "affiliations": [
+          "Chulalongkorn Autism Research and Innovation Center of Excellence (ChulaACE), Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+          "Excellence Center for Genomics and Precision Medicine, King Chulalongkorn Memorial Hospital, The Thai Red Cross Society, Bangkok, Thailand."
+        ]
+      },
+      {
+        "full_name": "Thongkorn, Surangrat",
+        "short_name": "Thongkorn S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology and Biomedicine (DTU Bioengineering), Technical University of Denmark, Kgs. Lyngby, 2800, Denmark."
+        ]
+      },
+      {
+        "full_name": "Lertpeerapan, Pattanachat",
+        "short_name": "Lertpeerapan P",
+        "identifiers": [],
+        "affiliations": [
+          "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+          "Research Unit of Immunomodulation of Natural Products, Department of Transfusion Medicine and Clinical Microbiology, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand."
+        ]
+      },
+      {
+        "full_name": "Kasitipradit, Kasidit",
+        "short_name": "Kasitipradit K",
+        "identifiers": [],
+        "affiliations": [
+          "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand.",
+          "Faculty of Medical Technology, Dhurakij Pundit University, Bangkok, 10210, Thailand."
+        ]
+      },
+      {
+        "full_name": "Jantheang, Thanawin",
+        "short_name": "Jantheang T",
+        "identifiers": [],
+        "affiliations": [
+          "The Ph.D. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand."
+        ]
+      },
+      {
+        "full_name": "Sarobol, Suthathip",
+        "short_name": "Sarobol S",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Laboratory Medicine, King Chulalongkorn Memorial Hospital, Bangkok, 10330, Thailand."
+        ]
+      },
+      {
+        "full_name": "Borisutsawat, Natradee",
+        "short_name": "Borisutsawat N",
+        "identifiers": [],
+        "affiliations": [
+          "The M.Sc. Program in Clinical Biochemistry and Molecular Medicine, Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand."
+        ]
+      },
+      {
+        "full_name": "Hu, Valerie W",
+        "short_name": "Hu VW",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Medicine, School of Medicine and Health Sciences, The George Washington University, Washington, DC, 20037, USA."
+        ]
+      },
+      {
+        "full_name": "Saeliw, Thanit",
+        "short_name": "Saeliw T",
+        "identifiers": [],
+        "affiliations": [
+          "Chulalongkorn Autism Research and Innovation Center of Excellence (ChulaACE), Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand."
+        ]
+      },
+      {
+        "full_name": "Sarachana, Tewarit",
+        "short_name": "Sarachana T",
+        "identifiers": [],
+        "affiliations": [
+          "Chulalongkorn Autism Research and Innovation Center of Excellence (ChulaACE), Department of Clinical Chemistry, Faculty of Allied Health Sciences, Chulalongkorn University, Bangkok, 10330, Thailand. tewarit.sa@chula.ac.th."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biology of sex differences"
+    ],
+    "journal_abbrev": [
+      "Biol Sex Differ"
+    ],
+    "pub_date": "2026 Sep 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 07:16",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43188269",
+      "43145418",
+      "40790242",
+      "42332800",
+      "41998730",
+      "34947998",
+      "36803626",
+      "38750585",
+      "39843912",
+      "40676062",
+      "30816183",
+      "33441873",
+      "42520089",
+      "26209558",
+      "29097150",
+      "31305969",
+      "32528016",
+      "27571134",
+      "40311724",
+      "28772150",
+      "38861567",
+      "41912493",
+      "28196854",
+      "23457122",
+      "31536135",
+      "42745299",
+      "43067440",
+      "32145629",
+      "30001178",
+      "35192832",
+      "24433282",
+      "24752507",
+      "42795391",
+      "24091367",
+      "36383702",
+      "24726836",
+      "29721103",
+      "33712018",
+      "24269606",
+      "25724466",
+      "25748669",
+      "31251963",
+      "31326715",
+      "39886984",
+      "25051057",
+      "39839474",
+      "43171369",
+      "25112833",
+      "42800627",
+      "29596923",
+      "32588482",
+      "31338854",
+      "39742910",
+      "25307304",
+      "28657538",
+      "23716699",
+      "38777957",
+      "29161229",
+      "30782532",
+      "15289160",
+      "22821851",
+      "40273582",
+      "41966287",
+      "36864339",
+      "40784189",
+      "32623698",
+      "28890130",
+      "39953946",
+      "28159858",
+      "32926169",
+      "39637470",
+      "30312744",
+      "29885613",
+      "43121307",
+      "34097993",
+      "41549851",
+      "38583549",
+      "29525285",
+      "20675265",
+      "27592323",
+      "36041667",
+      "39799553",
+      "26827910",
+      "39307384",
+      "39084265",
+      "10445751",
+      "24820113",
+      "42989083",
+      "32417515",
+      "41567804",
+      "37926988",
+      "41977478",
+      "16035193",
+      "34426127",
+      "33243495",
+      "40960768",
+      "32836160",
+      "39112449",
+      "34684636",
+      "20019905"
+    ],
+    "review": [
+      "43188269",
+      "31305969",
+      "36383702",
+      "25051057",
+      "40784189",
+      "41549851"
+    ],
+    "pmc": [
+      "13871721"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bsd.biomedcentral.com/articles/10.1186/s13293-026-00978-7",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43188269/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-STAT1-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-145",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

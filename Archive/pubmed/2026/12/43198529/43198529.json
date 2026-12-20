@@ -1,0 +1,232 @@
+{
+  "identity": {
+    "pmid": "43198529",
+    "doi": "10.1016/j.crmeth.2026.101696",
+    "title": "A virtual-cell engine for dissecting dynamic gene regulatory network and in silico perturbation."
+  },
+  "content": {
+    "abstract": "Resolving how gene regulatory networks (GRNs) change during differentiation remains challenging with single-cell transcriptomic data. To address this, we developed CellProphet, a framework that formulates dynamic GRN reconstruction as an inverse forecasting problem. Its Transformer learns directed transcription factor (TF)-target gene coefficients using temporal and TF-source masks, predicting expression in a forecasting window from a watching window of pseudotime-ordered cells. Applied across successive windows, CellProphet generates time-resolved GRNs and enables in silico perturbation analysis. Across seven BEELINE differentiation datasets, it achieved the highest mean performance across all four evaluation metrics among eleven competing methods. CellProphet identified established and candidate regulators of mouse embryonic stem cell differentiation, with multi-modal epigenomic evidence supporting predicted Nanog targets. In hematopoietic differentiation, it reconstructed dynamic regulatory trajectories and predicted cell fate changes following Gata1 and Spi1 perturbations.",
+    "keywords": [
+      "CP: computational biology",
+      "CP: developmental biology",
+      "dynamic gene regulatory network inference",
+      "in silico perturbation",
+      "time series prediction",
+      "virtual-cell modeling"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Peng, Rui",
+        "Gao, Yuanxu",
+        "Chen, Yihan",
+        "Wang, Jinzhuo"
+      ],
+      "short_names": [
+        "Peng R",
+        "Gao Y",
+        "Chen Y",
+        "Wang J"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Big Data and Biomedical AI, College of Future Technology, Peking University, Beijing, China; Center for BioMed-X Research, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, China.",
+        "Department of Big Data and Biomedical AI, College of Future Technology, Peking University, Beijing, China.",
+        "School of Life Sciences, Peking University, Beijing, China.",
+        "Department of Big Data and Biomedical AI, College of Future Technology, Peking University, Beijing, China. Electronic address: wangjinzhuo@pku.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Peng, Rui",
+        "short_name": "Peng R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Big Data and Biomedical AI, College of Future Technology, Peking University, Beijing, China; Center for BioMed-X Research, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Yuanxu",
+        "short_name": "Gao Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Big Data and Biomedical AI, College of Future Technology, Peking University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Yihan",
+        "short_name": "Chen Y",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life Sciences, Peking University, Beijing, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jinzhuo",
+        "short_name": "Wang J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Big Data and Biomedical AI, College of Future Technology, Peking University, Beijing, China. Electronic address: wangjinzhuo@pku.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cell reports methods"
+    ],
+    "journal_abbrev": [
+      "Cell Rep Methods"
+    ],
+    "pub_date": "2026 Dec 16",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 23:31",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43198529",
+      "42928020",
+      "41498638",
+      "30547796",
+      "42752548",
+      "41984780",
+      "41643202",
+      "42837364",
+      "43060182",
+      "42754836",
+      "42039614",
+      "42482180",
+      "25887857",
+      "42395443",
+      "42059479",
+      "43112197",
+      "40950234",
+      "37537351",
+      "42901905",
+      "42741841",
+      "42650039",
+      "41883144",
+      "41972591",
+      "42837408",
+      "24228871",
+      "38950180",
+      "37985457",
+      "41300707",
+      "29769331",
+      "41206950",
+      "39570626",
+      "42094425",
+      "42835153",
+      "41067887",
+      "40116659",
+      "35139376",
+      "42013480",
+      "40251476",
+      "32781932",
+      "42636032",
+      "19924215",
+      "39535258",
+      "38895453",
+      "29914350",
+      "37889053",
+      "33170214",
+      "41288963",
+      "41540084",
+      "32019417",
+      "37085776",
+      "40654959",
+      "35030198",
+      "25369032",
+      "35205415",
+      "36584685",
+      "42680482",
+      "42249125",
+      "40062616",
+      "41310370",
+      "41269283",
+      "42635227",
+      "32054475",
+      "40661601",
+      "42907533",
+      "41317402",
+      "39605181",
+      "41488354",
+      "36938415",
+      "42061403",
+      "42398561",
+      "42918896",
+      "42475469",
+      "34986805",
+      "36070863",
+      "35062026",
+      "42313807",
+      "41415381",
+      "40633682",
+      "41826830",
+      "38886006",
+      "37079737",
+      "35090587",
+      "37387180",
+      "36755098",
+      "42458246",
+      "41554051",
+      "42428020",
+      "37016281",
+      "35692809",
+      "42922884",
+      "38744843",
+      "41488124",
+      "41469543",
+      "42167225",
+      "36626328",
+      "41959340",
+      "38510148",
+      "38495440",
+      "41907425",
+      "42119563"
+    ],
+    "review": [
+      "43198529",
+      "42013480"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S2667-2375(26)00397-8",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-NANOG-2",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "identity": {
+    "pmid": "43181783",
+    "doi": "10.1186/s12911-026-03862-x",
+    "title": "MyeGPT: an AI agent for multiple myeloma."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Today, advancements in our understanding of cancer biology are increasingly attributed to large-scale clinical-molecular datasets. The case in point for multiple myeloma-the second-most prevalent haematological malignancy-is the CoMMpass study, a dataset with the paired clinical and sequencing data of 1,143 patients. However, the complexity of this rich dataset-with 763 clinical parameters and summary data spread across > 20 files-imposes hurdles to clinician-researchers interested in making simple queries like \"What percentage of patients relapse after VRD induction therapy?\" or \"Compare the overall survival of patients with high vs normal expression of NSD2\". METHODS: The rise of agentic AI over the past few years presents unparalleled opportunities to bridge this technical gap. We developed MyeGPT, an AI agent for clinical-molecular analysis of multiple myeloma. Based on the Reasoning-Acting (ReAct) framework, our agent converts natural language into de novo analyses grounded on the CoMMpass dataset, performs statistical analyses, and generates publication-quality plots. For validation, we created a benchmark of 20 calculation-intensive questions and designed two problems backed on published findings. RESULTS: MyeGPT achieves a mean reasoning-accuracy composite score of 79.4% on the internal benchmark and achieves inter-rater reliability of [Formula: see text] with human bioinformaticians. It also reproduces published findings with near perfect accuracy. We deploy the agent as a ready-to-use browser application, enabling on-the-go hypothesis validation from a smartphone. CONCLUSIONS: MyeGPT demonstrates how agentic AI can eliminate the laborious scripting involved in analysing a large multi-omics dataset like CoMMpass. By increasing accessibility to a wide range of analyses from univariable statistics to transcriptome-wide hypothesis testing, MyeGPT can speed up clinical-cohort validation and hypothesis generation for multiple myeloma. CLINICAL TRIAL NUMBER: Not applicable.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Multiple Myeloma/genetics",
+      "Humans",
+      "*Artificial Intelligence",
+      "Histone-Lysine N-Methyltransferase/genetics",
+      "Repressor Proteins"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Chang, Jia Geng",
+        "Gout, Alexander M",
+        "Rodiger, Jonathan",
+        "Chung, Tae-Hoon",
+        "Mulligan, George",
+        "Chng, Wee Joo"
+      ],
+      "short_names": [
+        "Chang JG",
+        "Gout AM",
+        "Rodiger J",
+        "Chung TH",
+        "Mulligan G",
+        "Chng WJ"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Medicine, National University of Singapore, Kent Ridge, 119228, Singapore. e1083772@u.nus.edu.",
+        "Multiple Myeloma Research Foundation, 383 Main Ave #7, Norwalk, CT, 06851, USA.",
+        "Multiple Myeloma Research Foundation, 383 Main Ave #7, Norwalk, CT, 06851, USA.",
+        "Cancer Science Institute of Singapore, Kent Ridge, 117599, Singapore.",
+        "Multiple Myeloma Research Foundation, 383 Main Ave #7, Norwalk, CT, 06851, USA.",
+        "Department of Medicine, National University of Singapore, Kent Ridge, 119228, Singapore.",
+        "Cancer Science Institute of Singapore, Kent Ridge, 117599, Singapore.",
+        "National University Cancer Institute, Kent Ridge, 119074, Singapore."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Chang, Jia Geng",
+        "short_name": "Chang JG",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, National University of Singapore, Kent Ridge, 119228, Singapore. e1083772@u.nus.edu."
+        ]
+      },
+      {
+        "full_name": "Gout, Alexander M",
+        "short_name": "Gout AM",
+        "identifiers": [],
+        "affiliations": [
+          "Multiple Myeloma Research Foundation, 383 Main Ave #7, Norwalk, CT, 06851, USA."
+        ]
+      },
+      {
+        "full_name": "Rodiger, Jonathan",
+        "short_name": "Rodiger J",
+        "identifiers": [],
+        "affiliations": [
+          "Multiple Myeloma Research Foundation, 383 Main Ave #7, Norwalk, CT, 06851, USA."
+        ]
+      },
+      {
+        "full_name": "Chung, Tae-Hoon",
+        "short_name": "Chung TH",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Science Institute of Singapore, Kent Ridge, 117599, Singapore."
+        ]
+      },
+      {
+        "full_name": "Mulligan, George",
+        "short_name": "Mulligan G",
+        "identifiers": [],
+        "affiliations": [
+          "Multiple Myeloma Research Foundation, 383 Main Ave #7, Norwalk, CT, 06851, USA."
+        ]
+      },
+      {
+        "full_name": "Chng, Wee Joo",
+        "short_name": "Chng WJ",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, National University of Singapore, Kent Ridge, 119228, Singapore.",
+          "Cancer Science Institute of Singapore, Kent Ridge, 117599, Singapore.",
+          "National University Cancer Institute, Kent Ridge, 119074, Singapore."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC medical informatics and decision making"
+    ],
+    "journal_abbrev": [
+      "BMC Med Inform Decis Mak"
+    ],
+    "pub_date": "2026 Sep 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/14 05:40",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43181783",
+      "36321557",
+      "42475469",
+      "41728283",
+      "42479623",
+      "38309959",
+      "39150724",
+      "32014459",
+      "41911379",
+      "42814997",
+      "41328496",
+      "42688813",
+      "41359081",
+      "42478094",
+      "41797598",
+      "42192906",
+      "41259712",
+      "42642736",
+      "43138609",
+      "40639418",
+      "41605505",
+      "41814991",
+      "39074214",
+      "41236204",
+      "32866432",
+      "23912807",
+      "26269925",
+      "23980095",
+      "41629669",
+      "39111087",
+      "42628031",
+      "38456971",
+      "42004487",
+      "41342165",
+      "35674312",
+      "34521827",
+      "39891250",
+      "35593869",
+      "42934633",
+      "30792096",
+      "42628320",
+      "43132067",
+      "41758146",
+      "42478703",
+      "42485959",
+      "40874833",
+      "42609245",
+      "42190460",
+      "35389552",
+      "41776530",
+      "42196820",
+      "42761240",
+      "34737066",
+      "32359506",
+      "33602783",
+      "33036834",
+      "43133492",
+      "41905130",
+      "42655921",
+      "36028289",
+      "41343478",
+      "27096326",
+      "42467724",
+      "41891004",
+      "43200139",
+      "41606782",
+      "42611045",
+      "22099308",
+      "28863804",
+      "33589584",
+      "39303095",
+      "27368234",
+      "41805589",
+      "39579663",
+      "41507902",
+      "41652293",
+      "39417312",
+      "40882613",
+      "41032077",
+      "36880649",
+      "26847058",
+      "41912385",
+      "41776746",
+      "41487275",
+      "33821961",
+      "41532836",
+      "40407967",
+      "42750251",
+      "42168963",
+      "42455791",
+      "42544991",
+      "41461109",
+      "41396387",
+      "37965960",
+      "26272979",
+      "34818089",
+      "42623484",
+      "42104391",
+      "42647856",
+      "42277077"
+    ],
+    "review": [
+      "43181783",
+      "36321557",
+      "39150724",
+      "42688813",
+      "41359081",
+      "41797598",
+      "42192906",
+      "39074214",
+      "26269925",
+      "41629669",
+      "42628320",
+      "42609245",
+      "42190460",
+      "27096326",
+      "42467724",
+      "39579663",
+      "41652293",
+      "39417312",
+      "41912385",
+      "41532836",
+      "37965960",
+      "42647856"
+    ],
+    "pmc": [
+      "13866261"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-026-03862-x",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/multiplemyeloma.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Multiple Myeloma"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43181783/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-68",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "identity": {
+    "pmid": "43196338",
+    "doi": "10.1093/nar/gkag1387",
+    "title": "KDM: embedding DNA/RNA motifs and sequences in a shared k-mer space for unified discovery, analysis, and binding prediction."
+  },
+  "content": {
+    "abstract": "Motif discovery and binding-site prediction in DNA and RNA are central to regulatory genomics, yet methods are split between interpretable but rigid position weight matrices and high-performing but opaque machine-learning models. We present KDM, a unifying framework representing both motifs and sequences as probability distributions over a shared k-mer dictionary, embedded via the Hellinger transformation. This common geometry enables motif-sequence scoring, motif-motif comparison, de novo discovery, and binding prediction with a single primitive, the Bhattacharyya coefficient. On this representation, we build KDMMap for positional enrichment, KDMMatch for information-content-aware motif matching, KDMFind for unsupervised motif discovery via projective non-negative matrix factorization, and KDM-LRLM for binding prediction with Lasso-regularized logistic regression. Across 1324 transcription-factor ChIP-seq and 161 RBP eCLIP experiments, KDMMap matches CentriMo's rankings in 84% of TF and 79% of RBP experiments, and KDMMatch agrees with Tomtom's annotation in 74.9% of TFs. On four binding-prediction datasets covering 2475 experiments, KDM-LRLM performs comparably to or better than most of ten deep-learning and three k-mer-based competitors. AI methods overtake k-mer methods only in the top quartile of training-set size, suggesting that data scale, rather than architecture, largely drives their recent dominance. KDM provides a single interpretable representation across the full motif-analysis workflow.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Nucleotide Motifs/genetics",
+      "Binding Sites/genetics",
+      "*DNA/metabolism/genetics/chemistry",
+      "*RNA/metabolism/genetics/chemistry",
+      "Transcription Factors/metabolism/genetics",
+      "Humans",
+      "Machine Learning",
+      "RNA-Binding Proteins/metabolism/genetics",
+      "*Software"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Fumagalli, Luca",
+        "Becchi, Tommaso",
+        "Cereda, Matteo",
+        "Pozzoli, Uberto"
+      ],
+      "short_names": [
+        "Fumagalli L",
+        "Becchi T",
+        "Cereda M",
+        "Pozzoli U"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-1799-5537",
+        "ORCID: 0000-0003-0670-7106"
+      ],
+      "affiliations": [
+        "Bioinformatics Lab, Scientific Institute IRCCS E. MEDEA, Bosisio Parini 23849, Italy.",
+        "Department of Oncology and Hemato-Oncology, Universita degli Studi di Milano, Milan 20122, Italy.",
+        "IFOM ETS-The AIRC Institute of Molecular Oncology, Milan 20139, Italy.",
+        "Department of Oncology and Hemato-Oncology, Universita degli Studi di Milano, Milan 20122, Italy.",
+        "IFOM ETS-The AIRC Institute of Molecular Oncology, Milan 20139, Italy.",
+        "Italian Institute for Genomic Medicine, c/o IRCCS, Str. Prov.le 142, km 3.95, Candiolo, TO 10060, Italy.",
+        "Bioinformatics Lab, Scientific Institute IRCCS E. MEDEA, Bosisio Parini 23849, Italy."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Fumagalli, Luca",
+        "short_name": "Fumagalli L",
+        "identifiers": [],
+        "affiliations": [
+          "Bioinformatics Lab, Scientific Institute IRCCS E. MEDEA, Bosisio Parini 23849, Italy."
+        ]
+      },
+      {
+        "full_name": "Becchi, Tommaso",
+        "short_name": "Becchi T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Oncology and Hemato-Oncology, Università degli Studi di Milano, Milan 20122, Italy.",
+          "IFOM ETS-The AIRC Institute of Molecular Oncology, Milan 20139, Italy."
+        ]
+      },
+      {
+        "full_name": "Cereda, Matteo",
+        "short_name": "Cereda M",
+        "identifiers": [
+          "0000-0003-1799-5537"
+        ],
+        "affiliations": [
+          "Department of Oncology and Hemato-Oncology, Università degli Studi di Milano, Milan 20122, Italy.",
+          "IFOM ETS-The AIRC Institute of Molecular Oncology, Milan 20139, Italy.",
+          "Italian Institute for Genomic Medicine, c/o IRCCS, Str. Prov.le 142, km 3.95, Candiolo, TO 10060, Italy."
+        ]
+      },
+      {
+        "full_name": "Pozzoli, Uberto",
+        "short_name": "Pozzoli U",
+        "identifiers": [
+          "0000-0003-0670-7106"
+        ],
+        "affiliations": [
+          "Bioinformatics Lab, Scientific Institute IRCCS E. MEDEA, Bosisio Parini 23849, Italy."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/16 11:32",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43196338",
+      "37805453",
+      "25179504",
+      "28753602",
+      "29654070",
+      "26552868",
+      "28245811",
+      "35240993",
+      "21486936",
+      "26971251",
+      "20838582",
+      "23427988",
+      "40102719",
+      "28541376",
+      "31372637",
+      "24853928",
+      "22610855",
+      "42099803",
+      "30660610",
+      "24039567",
+      "34073774",
+      "25927199",
+      "21347314",
+      "39482734",
+      "29621972",
+      "23748563",
+      "27899659",
+      "22693218",
+      "20923783",
+      "39975017",
+      "25627106",
+      "24927817",
+      "23181585",
+      "29281953",
+      "41997213",
+      "31742324",
+      "27288444",
+      "39605530",
+      "37650641",
+      "34272562",
+      "19941641",
+      "32946398",
+      "29385521",
+      "25389269",
+      "24267147",
+      "26941778",
+      "23754853",
+      "24335146",
+      "43091949",
+      "29800452",
+      "40702706",
+      "22130890",
+      "27567672",
+      "41714110",
+      "23461573",
+      "27993786",
+      "22228832",
+      "28274760",
+      "31026297",
+      "20579334",
+      "19956545",
+      "16873497",
+      "34755879",
+      "26334922",
+      "22333114",
+      "30085218",
+      "31074373",
+      "26016777",
+      "25775564",
+      "31665223",
+      "42703973",
+      "22836136",
+      "21059262",
+      "33835436",
+      "24533858",
+      "35971180",
+      "27557775",
+      "23427986",
+      "19652015",
+      "41325984",
+      "28715997",
+      "39796242",
+      "17041233",
+      "29510689",
+      "21912677",
+      "38654130",
+      "41203846",
+      "36018788",
+      "26291518",
+      "28334268",
+      "23323883",
+      "28977546",
+      "22189060",
+      "36085079",
+      "40914877",
+      "25505146",
+      "28957653",
+      "42853676",
+      "41035197",
+      "31483777"
+    ],
+    "review": [
+      "43196338",
+      "31742324",
+      "26941778",
+      "26334922"
+    ],
+    "pmc": [
+      "13874848"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43196338/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkag1387",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

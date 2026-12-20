@@ -1,0 +1,105 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract and body as provided)
+- **Assessment boundary** Scientific claims, methodological soundness, and evidence consistency based solely on the supplied text
+- **Shared manuscript claim summary** The authors report all-atom CHARMM36m MD simulations of FF dipeptide binding to the IDP PHLDA1, spanning 11 trajectories (7.2 μs total) across three box sizes, 1–30 FF copies, and 0.28–51.3 mM concentrations. They claim a single-molecule binding pose anchored at Glu142, non-monotonic binding at intermediate concentrations, monotonic aggregation-mediated avidity at high concentrations, independent modulation by copy number and box volume, and protein compaction upon multi-peptide engagement.
+- **Visible evidence base** Abstract and body text as provided; no figures, tables, or supplementary materials were supplied
+- **Missing materials affecting confidence** All figures, tables, simulation parameter details, force field validation, convergence metrics, error bars, and methodological appendices are absent. The provided text contains numerical values but no statistical treatment or raw data.
+
+## Reviewer
+- **Overall assessment** The manuscript addresses a timely and mechanistically interesting question about how supramolecular peptide aggregation modulates IDP binding. The simulation design is ambitious and the concentration/copy-number matrix is thoughtfully constructed. However, the evidence as presented is insufficient to support several central claims. Key issues include the absence of statistical replicates for most conditions, unclear convergence criteria, no error quantification, and a single-replicate basis for the single-molecule binding pose. The claim of independent copy-number and volume effects rests on a two-point comparison without replicates. The compaction results are reported as ranges without per-system breakdowns. While the framework is potentially valuable, the current evidence base does not establish the quantitative claims made.
+- **Who would be interested in the results, and why** Researchers in intrinsically disordered protein biology, peptide self-assembly, and computational drug design would find the concentration-dependent binding mechanism relevant. The work could inform design strategies for peptide ligands targeting IDPs, particularly in the context of aggregation-mediated avidity. The methodological approach of systematically varying box size and copy number may interest computational biophysicists studying multivalent interactions.
+- **Major strengths** The systematic variation of box volume and peptide copy number is a well-conceived design that allows separation of concentration and copy-number effects. The use of an apo reference ensemble and multiple single-peptide replicates provides a baseline for comparison. The residue-resolved contact mapping offers mechanistic detail. The total simulation time (7.2 μs) is substantial for all-atom IDP simulations.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Statistical robustness
+  - **Claim pointer** "At the single-molecule limit (0.28 mM), stable association occurred in only one of four replicates (bound fraction 0.64 vs. 0.05–0.32 in nonbinding runs), forming a specific Glu142-anchored pose"
+  - **Evidence pointer** Body text, location not provided
+  - **Concern** The single-molecule binding pose is derived from a single replicate out of four. The bound fraction of 0.64 in one replicate is contrasted with 0.05–0.32 in the other three, but no error bars, standard deviations, or statistical tests are provided. The claim of a "specific" Glu142-anchored pose is based on n=1.
+  - **Why it matters** A single binding event out of four replicates cannot establish a reproducible binding mode. The distinction between specific binding and stochastic fluctuation is not statistically supported. This is the foundational claim for the entire concentration-dependent framework.
+  - **Resolution test** Provide per-replicate time series, occupancy distributions, and a statistical test (e.g., bootstrapping or permutation) demonstrating that the bound fraction in the binding replicate is significantly different from nonbinding replicates. Ideally, additional independent replicates should be run to confirm reproducibility.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "at nearly matched concentrations, 10 nm/10 FF (17.1 mM) bound 0.60 of its peptides whereas 15 nm/30 FF (15.3 mM) bound only 0.28, demonstrating that copy number and box volume independently modulate aggregation-versus-binding competition"
+  - **Evidence pointer** Body text, location not provided
+  - **Concern** This central claim rests on a single comparison of two conditions with no replicates. The difference in bound fraction (0.60 vs. 0.28) is reported without error bars, confidence intervals, or statistical significance testing. The concentrations are "nearly matched" but not identical (17.1 vs. 15.3 mM), and the copy numbers differ by 3-fold while box volumes differ by 3.4-fold.
+  - **Why it matters** The independent modulation of copy number and box volume is a headline finding. Without replicates and statistical testing, the observed difference could arise from stochastic variation, finite sampling, or the small concentration mismatch. This claim cannot be evaluated from the current evidence.
+  - **Resolution test** Provide replicate simulations for both conditions (at least 3–5 each) with per-replicate bound fractions, mean values with standard deviations, and a statistical test (e.g., t-test or Mann-Whitney U) demonstrating a significant difference. Alternatively, run a concentration-matched pair (e.g., 10 nm/10 FF vs. 10 nm/30 FF at the same concentration) to isolate copy-number effects.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** "Eleven production trajectories totaling 7.2 μs span three simulation box dimensions (18.1, 14.8, and 9.9 nm), 1–30 FF copies, and nominal concentrations from 0.28 to 51.3 mM"
+  - **Evidence pointer** Body text, location not provided
+  - **Concern** The manuscript does not specify how many replicates correspond to each condition. The text mentions "four independent 800 ns single-peptide replicates" but does not state whether the 10, 20, and 30 FF conditions at each box size have replicates or are single trajectories. The total simulation time (7.2 μs) is inconsistent with 11 trajectories if all were 800 ns (which would give 8.8 μs), suggesting variable lengths or fewer replicates.
+  - **Why it matters** Without knowing the replicate structure, the reader cannot assess whether the reported bound fractions and aggregation metrics are single-trajectory values or ensemble averages. This affects the reliability of every quantitative claim in the manuscript.
+  - **Resolution test** Provide a table listing each condition (box size, copy number, concentration), the number of replicates, and the simulation length per replicate. State clearly which values are ensemble averages and which are single-trajectory results.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Convergence and equilibration
+  - **Claim pointer** "mean Rg decreasing from 3.55 nm in apo to 2.46–3.13 nm in holo; backbone RMSD from 3.68 nm to 0.79–1.88 nm; mean Cα RMSF from 1.82 nm to 0.43–0.51 nm"
+  - **Evidence pointer** Body text, location not provided
+  - **Concern** The compaction metrics are reported as ranges across systems, but no per-system values, time evolution, or convergence criteria are provided. For IDPs, which can sample diverse conformations on timescales exceeding 800 ns, it is unclear whether the reported Rg and RMSD values represent equilibrated ensembles or transient states.
+  - **Why it matters** IDP conformational ensembles are highly sensitive to sampling length. If the simulations are not converged, the compaction claim may be an artifact of insufficient sampling. The absence of convergence analysis undermines the structural conclusions.
+  - **Resolution test** Provide time series of Rg, RMSD, and RMSF for each system, along with block-averaging or split-ensemble analysis demonstrating convergence. Show that the apo ensemble is stable over the simulation length and that the holo compaction is not a transient fluctuation.
+  - **Concern ID** R1-M5
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Force field and model validation
+  - **Claim pointer** "systematic all-atom CHARMM36m molecular dynamics (MD) investigation"
+  - **Evidence pointer** Body text, location not provided
+  - **Concern** The manuscript does not provide any validation of the CHARMM36m force field for this specific system, nor does it discuss known limitations of CHARMM36m for IDPs or for peptide self-assembly. No comparison to experimental data (e.g., binding affinities, secondary structure propensities) is offered.
+  - **Why it matters** CHARMM36m is optimized for IDPs but has known biases in peptide aggregation and salt-bridge formation. Without validation or discussion of these limitations, the quantitative claims (e.g., bound fractions, aggregation sizes) may be force-field-dependent artifacts.
+  - **Resolution test** Add a validation section comparing simulation observables (e.g., Rg, secondary structure content, binding contacts) to available experimental data for PHLDA1 or similar IDPs. Discuss known CHARMM36m biases and how they might affect the conclusions.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The phrase "concentration-and copy-numberaware framework" contains a typo (missing hyphen between "number" and "aware").
+  - **Required correction** Change to "concentration- and copy-number-aware framework".
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** Body text
+  - **Evidence pointer** Body text, location not provided
+  - **Issue** The term "bound fraction" is used without a clear operational definition. It is unclear whether this refers to the fraction of simulation time in which any peptide is bound, the fraction of peptides bound at a given frame, or a population-weighted average.
+  - **Required correction** Define "bound fraction" explicitly in the Methods or Results section, including the geometric criteria used to define a binding event.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reporting completeness
+  - **Affected element** Body text
+  - **Evidence pointer** Body text, location not provided
+  - **Issue** The text states "interfacial hydrogen bonds tripled from 6.7 to 20.5 per frame" but does not specify the hydrogen bond definition (e.g., distance and angle cutoffs) or whether this is averaged over all frames or only bound frames.
+  - **Required correction** Specify the hydrogen bond criteria and the averaging window in the Methods section.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Statistical reporting
+  - **Affected element** Body text
+  - **Evidence pointer** Body text, location not provided
+  - **Issue** The text reports "53–100% occupancy" for the Glu142 anchor across multi-peptide systems, but the range is presented without per-system values or a measure of uncertainty.
+  - **Required correction** Provide a table or figure listing occupancy values for each system, with standard deviations if replicates exist.
+  - **Concern ID** R1-m5
+  - **Severity** Minor
+  - **Axis** Context
+  - **Affected element** Introduction/Discussion
+  - **Evidence pointer** Body text, location not provided
+  - **Issue** The manuscript does not discuss how the chosen concentrations (0.28–51.3 mM) relate to physiologically relevant or experimentally accessible conditions for FF dipeptide or PHLDA1.
+  - **Required correction** Add a brief discussion of the biological or experimental relevance of the concentration range, or justify the range as a proof-of-concept parameter sweep.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (single-replicate binding pose), R1-M2 (no replicates for the copy-number/volume comparison), R1-M3 (unclear replicate structure), R1-M4 (no convergence analysis), R1-M5 (no force field validation)
+- **Assessment against Nature-style criteria** Originality: The question of how supramolecular aggregation transitions from single-molecule binding is conceptually novel and timely. Scientific importance: The findings could inform IDP-targeting peptide design, but the current evidence does not yet establish the quantitative framework claimed. Interdisciplinary readership: The topic bridges biophysics, computational chemistry, and peptide biology, which would appeal to a broad audience if the claims were robust. Technical soundness: The simulation design is reasonable but the lack of replicates, convergence analysis, and statistical treatment is a significant weakness. Readability for nonspecialists: The text is generally clear but relies on specialized terminology without sufficient operational definitions for key metrics.
+- **Recommendation posture** Currently not established from the provided evidence. The manuscript addresses an important question with a thoughtful simulation design, but the central claims require additional replicates, statistical analysis, convergence assessment, and force field validation before the case is convincing. I would be supportive if these technical concerns are resolved.
+
+## Risk / unsupported claims
+- The single-molecule binding pose anchored at Glu142 is unsupported because it is based on one replicate out of four.
+- The claim that copy number and box volume independently modulate aggregation-versus-binding competition is unsupported because it rests on a single comparison without replicates or statistical testing.
+- The quantitative bound fractions (0.28, 0.41, 0.60, 0.64, 0.66) are not assessable without error bars or replicate information.
+- The compaction metrics (Rg, RMSD, RMSF) are not assessable without per-system values, time series, or convergence analysis.
+- The aggregation metrics (mean largest cluster, maximum cluster size, percentage in >10mer aggregates) are not assessable without replicate information or error estimates.
+- The claim of a "conserved Glu142 anchor (53–100% occupancy)" is not assessable without per-system occupancy values and uncertainty measures.
+- The statement that "interfacial hydrogen bonds tripled from 6.7 to 20.5 per frame" is not assessable without hydrogen bond criteria and averaging details.

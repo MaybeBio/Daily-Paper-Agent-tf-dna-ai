@@ -1,0 +1,24 @@
+{
+  "source": "chemrxiv",
+  "id": "10.26434/chemrxiv.15014101/v1",
+  "title": "From Single-Molecule Recognition to Supramolecular Avidity: Concentration-and Copy-Number-Resolved Molecular Dynamics of FF Dipeptide Binding to the Intrinsically Disordered PHLDA1 Protein",
+  "authors": "Wei Fu; Xu Wu",
+  "journal": "ChemRxiv",
+  "published_date": "2026-12-16",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 5,
+  "one_liner_zh": "该文用全原子MD研究FF二肽与无序蛋白PHLDA1的多价结合，虽非TF-DNA体系，但蛋白-配体互作建模与浓度/拷贝数调控机制对TF-DNA动态结合研究有方法学借鉴。",
+  "abstract": "Short self-assembling peptides can engage intrinsically disordered proteins (IDPs) through multivalent, aggregation-mediated contacts, yet how this supramolecular regime emerges from the single-molecule limit—and how bulk concentration and peptide copy number independently govern the transitionremains poorly defined. Here, we report a systematic all-atom CHARMM36m molecular dynamics (MD) investigation of the diphenylalanine (FF) dipeptide interacting with pleckstrin homology-like domain family A member 1 (PHLDA1/PEP), an intrinsically disordered regulator of cardiomyocyte apoptosis. Eleven production trajectories totaling 7.2 μs span three simulation box dimensions (18.1, 14.8, and 9.9 nm), 1–30 FF copies, and nominal concentrations from 0.28 to 51.3 mM, anchored by four independent 800 ns single-peptide replicates and an apo reference ensemble. At the single-molecule limit (0.28 mM), stable association occurred in only one of four replicates (bound fraction 0.64 vs. 0.05–0.32 in nonbinding runs), forming a specific Glu142-anchored pose supported by Glu89. In the intermediate 14.8 nm series (5.1–15.3 mM), binding was non-monotonic: the bound fraction rose from 0.28 (10 FF) to 0.41 (20 FF) before declining to 0.28 (30 FF) as nascent oligomers (up to 8 peptides) began to sequester ligands. Compressing the same copy numbers into a 9.9 nm box (17.1–51.3 mM) triggered monotonic aggregation-mediated avidity: the bound fraction saturated at 0.60–0.66, the mean largest cluster expanded from 1.7 to 12.4 peptides (maximum 17 peptides, with 38.0% of all peptides residing in >10mer aggregates), and interfacial hydrogen bonds tripled from 6.7 to 20.5 per frame. Crucially, at nearly matched concentrations, 10 nm/10 FF (17.1 mM) bound 0.60 of its peptides whereas 15 nm/30 FF (15.3 mM) bound only 0.28, demonstrating that copy number and box volume independently modulate aggregation-versus-binding competition. Residue-and domain-resolved contact mapping reveals a conserved Glu142 anchor (53–100% occupancy across all multi-peptide systems) surrounded by a concentration-expanding envelope—expanding from 16 engaged residues in the bound single-peptide replicate to 199 residues across all five PHLDA1 segments at 51.3 mM, with secondary recruitment of Glu89, Glu122, Gln109, Arg156, and the N-and C-terminal disordered regions. Multi-peptide engagement coincided with marked protein compaction (mean Rg decreasing from 3.55 nm in apo to 2.46–3.13 nm in holo; backbone RMSD from 3.68 nm to 0.79–1.88 nm; mean Cα RMSF from 1.82 nm to 0.43–0.51 nm). Together, these findings establish a quantitative, concentration-and copy-numberaware framework for designing aggregation-competent peptide ligands targeting intrinsically disordered proteins.",
+  "abstract_zh": "短自组装肽能够通过多价、聚集介导的接触与固有无序蛋白（IDPs）相互作用，然而这种超分子机制如何从单分子极限中涌现——以及体相浓度和肽拷贝数如何独立调控这一转变——仍缺乏明确定义。在此，我们报告了一项系统的全原子CHARMM36m分子动力学（MD）研究，探讨二苯丙氨酸（FF）二肽与普列克底物蛋白同源样结构域家族A成员1（PHLDA1/PEP）——一种心肌细胞凋亡的固有无序调控因子——之间的相互作用。十一条生产轨迹总计7.2微秒，跨越三种模拟盒尺寸（18.1、14.8和9.9纳米），包含1–30个FF拷贝，标称浓度从0.28到51.3毫摩尔，并以四个独立的800纳秒单肽重复和一个无配体参考系为锚定。在单分子极限（0.28毫摩尔）下，稳定结合仅发生在四个重复中的一个（结合分数0.64，而非结合运行中为0.05–0.32），形成由Glu89支持的特异性Glu142锚定构象。在中间14.8纳米系列（5.1–15.3毫摩尔）中，结合呈非单调性：结合分数从0.28（10 FF）上升至0.41（20 FF），随后下降至0.28（30 FF），因为新生寡聚体（最多8个肽）开始隔离配体。将相同拷贝数压缩至9.9纳米盒（17.1–51.3毫摩尔）触发了单调的聚集介导亲合力：结合分数饱和于0.60–0.66，平均最大簇从1.7个肽扩展至12.4个肽（最大17个肽，38.0%的所有肽存在于>10聚体聚集体中），界面氢键从每帧6.7个增加三倍至20.5个。关键的是，在几乎匹配的浓度下，10纳米/10 FF（17.1毫摩尔）结合了其肽的0.60，而15纳米/30 FF（15.3毫摩尔）仅结合0.28，表明拷贝数和盒体积独立调节聚集与结合之间的竞争。残基和结构域分辨的接触图谱揭示了一个保守的Glu142锚点（在所有多肽系统中占据率53–100%），周围环绕着浓度扩展的包络——从结合单肽重复中的16个参与残基扩展至51.3毫摩尔下所有五个PHLDA1片段中的199个残基，并伴有Glu89、Glu122、Gln109、Arg156以及N端和C端无序区域的次级招募。多肽参与伴随显著的蛋白质压缩（平均Rg从无配体状态下的3.55纳米降至全配体状态下的2.46–3.13纳米；骨架RMSD从3.68纳米降至0.79–1.88纳米；平均Cα RMSF从1.82纳米降至0.43–0.51纳米）。综合这些发现，我们建立了一个定量、浓度和拷贝数感知的框架，用于设计靶向固有无序蛋白的聚集能力肽配体。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://doi.org/10.26434/chemrxiv.15014101/v1",
+  "source_url": "https://doi.org/10.26434/chemrxiv.15014101/v1",
+  "paper_page_path": "papers/chemrxiv/10.26434_chemrxiv.15014101_v1/index.html"
+}

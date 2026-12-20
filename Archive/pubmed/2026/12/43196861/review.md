@@ -1,0 +1,100 @@
+## Review setup
+- **Input scope** Full manuscript text, including abstract, introduction, results, discussion, materials and methods, and supplementary figure/table references. No figures or supplementary files were provided for direct inspection.
+- **Assessment boundary** This review evaluates the scientific claims, methodological soundness, and evidentiary support based solely on the manuscript text. Figures, tables, and supplementary materials referenced in the text were not available for direct examination.
+- **Shared manuscript claim summary** The authors propose that bat forelimb specialization involves coordinated evolution of both trans-regulatory environments (e.g., TWIST1 expression) and cis-regulatory landscapes (e.g., TE-derived enhancers), with MEIS2 as a central regulator. They integrate functional genomics, deep learning models, and comparative phylogenetics to support this claim.
+- **Visible evidence base** Text descriptions of results, methods, and statistical analyses. Specific numerical values are reported for model performance (ROC AUC), binding overlaps, and enrichment statistics. Referenced figures and tables could not be independently verified.
+- **Missing materials affecting confidence** All figures, supplementary tables (S1–S8), supplementary figures (S1–S4), and the underlying data (GEO, PRIDE, GitHub) were not accessible. This limits verification of data quality, effect sizes, and the robustness of visual evidence.
+
+## Reviewer
+- **Overall assessment** This manuscript presents a compelling and technically ambitious integration of comparative genomics, deep learning, and developmental biology to address a classic evo-devo question. The central hypothesis, that bat wing evolution involved coordinated cis- and trans-regulatory changes centered on MEIS2, is well-motivated and the analytical framework is innovative. However, several critical concerns must be addressed. The reliance on cross-species deep learning predictions without direct experimental validation in bats, the limited sample sizes for key comparisons, and the absence of functional validation of identified regulatory elements weaken the current evidentiary support. The manuscript is potentially important but requires substantial revision and additional evidence to fully establish its claims.
+- **Who would be interested in the results, and why** Evolutionary developmental biologists studying limb evolution and morphological innovation; computational biologists interested in applying deep learning to comparative genomics; bat researchers; and scientists studying gene regulatory evolution, particularly the role of transposable elements in phenotypic diversification. The framework for integrating deep learning with phylogenetic comparative methods will also interest methodologists.
+- **Major strengths** The study addresses a fundamental question in evolutionary biology with a sophisticated multi-omic and computational approach. The integration of deep learning models trained on bat and mouse data to predict phenotypes across dozens of species is novel and powerful. The identification of TWIST1 as a candidate co-factor, supported by both model interpretation and single-cell transcriptomics, provides a concrete mechanistic hypothesis. The focus on TE contributions to regulatory innovation is timely and well-executed. The phylogenetic framework for detecting lineage-specific regulatory changes is a significant methodological contribution.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Experimental validation
+  - **Claim pointer** The manuscript claims that TWIST1 is functionally involved in MEIS2-mediated wing membrane development in bats, and that identified cis-regulatory elements drive bat-specific gene expression.
+  - **Evidence pointer** Results sections "TWIST1 or similar bHLH factors are involved in interdigital MEIS binding in the bat" and "Single-cell transcriptome verifies bat-specific upregulation of TWIST1 in MEIS2+ cells in the forelimb"; Discussion.
+  - **Concern** The evidence for TWIST1's role is entirely correlative (binding predictions, motif enrichment, co-expression). No functional experiments (e.g., knockdown, overexpression, reporter assays) are presented to demonstrate that TWIST1 is necessary or sufficient for MEIS2-mediated wing membrane formation, or that the identified cis-regulatory elements are functional. The claim of "involvement" is too strong given the lack of direct perturbation data.
+  - **Why it matters** Without functional validation, the central mechanistic claim remains a hypothesis. Correlative genomics and transcriptomics, however sophisticated, cannot establish causality. The manuscript's title and abstract imply a mechanistic understanding that is not yet supported.
+  - **Resolution test** Provide functional evidence, such as (1) reporter assays in bat or mouse limbs demonstrating enhancer activity of candidate elements, (2) knockdown or overexpression of TWIST1 in relevant cell types or limb explants showing effects on MEIS2 target gene expression or cell behavior, or (3) genetic rescue experiments. Alternatively, substantially temper the mechanistic claims to reflect the correlative nature of the evidence.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Model validation and transferability
+  - **Claim pointer** The deep learning models (bat MEIS binding, bat MEIS accessibility, mouse TWIST1 binding) are used to make cross-species predictions about regulatory function, including ancestral states.
+  - **Evidence pointer** Methods sections "Deep learning data preparation" and "Model building, training, and interpretation"; Results sections "Conserved MEIS DNA-binding properties..." and "Chiroptera-specific accessibility divergences..."
+  - **Concern** The models are trained on data from specific stages and tissues (e.g., CS18 bat forelimb, E10.5 mouse forelimb). Their application to other species, to different developmental stages, and to ancestral genomes assumes that the sequence-to-function relationship is conserved across these contexts. This assumption is not tested. For example, the mouse TWIST1 model is applied to bat MEIS peaks, but the model was trained on mouse data and may not capture bat-specific TWIST1 binding determinants. Similarly, the accessibility model is applied to ancestral sequences, but the training data may not represent the regulatory logic of ancestral genomes. The manuscript does not report validation of model predictions against held-out experimental data from other species or stages.
+  - **Why it matters** The cross-species and ancestral predictions are central to the evolutionary conclusions. If the models do not transfer reliably, the inferences about bat-specific regulatory changes and their timing are unreliable. The manuscript's framework depends on the validity of these predictions.
+  - **Resolution test** Validate model transferability by (1) testing the bat-trained models on mouse data and vice versa, where experimental data exist, and reporting performance; (2) performing in silico mutagenesis or other perturbation analyses to confirm that predicted functional elements are sensitive to sequence changes in the expected manner; (3) if possible, generating new experimental data (e.g., ATAC-seq or ChIP-seq) from a non-bat species at a comparable stage to directly test model predictions.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Statistical rigor and multiple testing
+  - **Claim pointer** The manuscript reports numerous statistical tests, including enrichment analyses, permutation tests, and phylogenetic regressions across many loci and genes.
+  - **Evidence pointer** Results sections "Transposable elements contribute to MEIS2 DNA-binding...", "Chiroptera-specific accessibility divergences...", and "Evidence of Chiroptera-specific adaptations..."; Methods sections on permutation and phylogenetic regression.
+  - **Concern** The text reports that phylogenetic regression identified 17 loci with divergence in bats, but states "all above 0.05 after FDR correction." This phrasing is ambiguous. Does it mean all 17 loci have FDR-adjusted p-values above 0.05 (i.e., not significant after correction), or that all are below 0.05? If the former, the claim of "divergence" is not supported by the corrected statistics. Similarly, the permutation tests for TE motif enrichment and the GO analyses involve multiple comparisons that need clear correction and reporting. The manuscript does not consistently report effect sizes or confidence intervals.
+  - **Why it matters** The evolutionary conclusions rest on the statistical significance of the observed patterns. If the key findings do not survive multiple testing correction, the evidence for bat-specific regulatory changes is substantially weakened. Ambiguous reporting undermines the reader's ability to assess the robustness of the results.
+  - **Resolution test** Clarify the FDR results. If the 17 loci are not significant after correction, this must be stated explicitly and the implications discussed. Report adjusted p-values, effect sizes, and confidence intervals for all key comparisons. Ensure all multiple testing corrections are described precisely in the methods.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Sample size and generalizability
+  - **Claim pointer** The study uses a single bat species (Carollia perspicillata) for most functional genomic analyses and draws conclusions about "bats" generally.
+  - **Evidence pointer** Throughout Results and Methods; Discussion.
+  - **Concern** The deep learning models, ChIP-seq, ATAC-seq, and RIME data are all derived from one bat species. The phylogenetic analyses include many bat genomes, but the functional genomic predictions are anchored to C. perspicillata. The manuscript generalizes findings to "bats" without demonstrating that the identified mechanisms are shared across the order Chiroptera, which is highly diverse. The authors acknowledge this limitation in the Discussion but do not address how it affects the strength of their conclusions.
+  - **Why it matters** The central claim is about the evolution of bat forelimb specialization. If the findings are specific to one lineage, the evolutionary narrative is incomplete and potentially misleading. The framework's utility for understanding bat evolution broadly depends on the representativeness of the model species.
+  - **Resolution test** Acknowledge this limitation more prominently in the abstract and conclusions. If possible, validate key predictions (e.g., TWIST1 co-binding, TE contributions) in at least one additional bat species with available data or through targeted experiments. Alternatively, reframe the conclusions to be explicitly about C. perspicillata and discuss the need for broader sampling.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity of methods
+  - **Affected element** RIME methodology
+  - **Evidence pointer** Methods section "RIME-seq for MEIS2 protein interaction in the bat forelimb"
+  - **Issue** The RIME experiment uses a single biological replicate for the distal forelimb sample. This is a significant technical limitation for a proteomics experiment, as reproducibility cannot be assessed.
+  - **Required correction** State this limitation explicitly in the text and discuss its implications. If possible, provide evidence of reproducibility from related experiments or technical replicates.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Data presentation
+  - **Affected element** Figure references
+  - **Evidence pointer** Throughout Results
+  - **Issue** The text references figures and supplementary tables extensively, but these were not available for review. Some references are vague (e.g., "e.g. Figure 5c and d") without clear description of what is shown.
+  - **Required correction** Ensure all figure and table legends are self-explanatory and that the text clearly describes the key message of each figure panel. This is standard practice but is particularly important given the complexity of the data.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation of RIME results
+  - **Affected element** Figure 2g
+  - **Evidence pointer** Results section "Conserved MEIS DNA-binding properties..."
+  - **Issue** The RIME experiment identified MEIS itself, EIF5A, SS18, and PBX1/2. The absence of TWIST1 in this list is notable given the manuscript's emphasis on TWIST1. The text does not address this discrepancy.
+  - **Required correction** Discuss why TWIST1 was not detected by RIME despite the predicted co-binding. Possible explanations include technical limitations, transient interactions, or indirect associations. This discussion is necessary to reconcile the proteomic and computational results.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** "MEIS binding peaks" vs "MEIS2 binding peaks"
+  - **Evidence pointer** Throughout Results and Methods
+  - **Issue** The text uses "MEIS" and "MEIS2" interchangeably. The ChIP-seq antibody recognizes both MEIS1 and MEIS2, and the authors note that MEIS1 and MEIS2 cannot be distinguished. This is a potential source of confusion.
+  - **Required correction** Use consistent terminology throughout. When referring to ChIP-seq data, use "MEIS" to reflect the antibody specificity. Reserve "MEIS2" for contexts where the specific paralog is confirmed (e.g., expression data, functional experiments).
+  - **Concern ID** R1-m5
+  - **Severity** Minor
+  - **Axis** Evolutionary interpretation
+  - **Affected element** Discussion of PBX1
+  - **Evidence pointer** Results section "Evidence of Chiroptera-specific adaptations in the regulatory domain of the MEIS co-factor PBX1"
+  - **Issue** The finding of reduced MEIS binding in PBX1 regulatory elements in bats is interpreted as a "compensatory" response to increased MEIS2 dosage. This is a plausible hypothesis but is presented without alternative explanations or consideration of other selective pressures.
+  - **Required correction** Acknowledge alternative interpretations, such as the possibility that reduced MEIS binding is a consequence of other regulatory changes or is neutral. The Discussion already mentions this, but the Results section presents the compensatory interpretation as the primary conclusion.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (lack of functional validation), R1-M2 (unvalidated cross-species model transfer), R1-M3 (ambiguous statistical reporting). These are the primary technical issues that prevent the manuscript from fully establishing its claims.
+- **Assessment against Nature-style criteria** 
+  - **Originality** High. The integration of deep learning with comparative genomics and developmental biology to study a classic evo-devo question is novel. The focus on TE contributions to regulatory evolution in the context of a specific morphological innovation is fresh.
+  - **Scientific importance** High. Understanding how complex morphological traits evolve is a fundamental question. The manuscript provides a framework that could be applied broadly, and the specific findings about MEIS2, TWIST1, and TE-derived regulatory elements are potentially significant.
+  - **Interdisciplinary readership** Moderate to high. The topic will appeal to evolutionary biologists, developmental biologists, and computational biologists. The methods are sophisticated but clearly described. The broader implications for regulatory evolution and morphological innovation are of general interest.
+  - **Technical soundness** Moderate. The computational and genomic analyses appear well-executed, but the lack of functional validation and the unvalidated cross-species model transfer are significant weaknesses. The statistical reporting needs clarification.
+  - **Readability for nonspecialists** Good. The manuscript is clearly written and the logic is easy to follow. The use of the "level of analysis" framework helps structure the narrative. However, some sections (e.g., deep learning model details) may be challenging for non-computational readers.
+- **Recommendation posture** Supportive if technical concerns are resolved. The manuscript presents a novel and potentially important framework for studying regulatory evolution. The central hypothesis is compelling and the computational approach is innovative. However, the lack of functional validation and the concerns about model transferability and statistical rigor must be addressed. If the authors can provide additional evidence or substantially temper their claims, the manuscript would be suitable for publication. Currently, the case is not fully established from the provided evidence.
+
+## Risk / unsupported claims
+- The claim that TWIST1 is functionally involved in MEIS2-mediated wing membrane development is unsupported by direct experimental evidence. The manuscript provides correlative data (binding predictions, motif enrichment, co-expression) but no perturbation experiments.
+- The claim that identified cis-regulatory elements drive bat-specific gene expression is unsupported. No reporter assays or other functional tests are presented.
+- The claim of "coordinated regulatory evolution" involving both trans- and cis-changes is a reasonable hypothesis but is not directly tested. The manuscript demonstrates correlation, not coordination.
+- The cross-species and ancestral predictions of the deep learning models are unvalidated. The assumption of conserved sequence-to-function relationships across species and evolutionary time is not tested.
+- The interpretation of reduced MEIS binding in PBX1 regulatory elements as a compensatory adaptation is speculative and presented without sufficient consideration of alternatives.
+- The generalizability of findings from C. perspicillata to all bats is asserted without supporting evidence from other bat species.

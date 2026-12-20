@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "pmid": "43188135",
+    "doi": "10.1186/s12906-026-05589-8",
+    "title": "Targeting IL-10-mediated JAK-STAT signaling in cervical cancer: integrative network pharmacology, molecular docking, and experimental validation of Zerumbone."
+  },
+  "content": {
+    "abstract": "This study investigated the potential interaction between zerumbone (ZER) and interleukin-10 (IL-10) using molecular docking and molecular dynamics (MD) simulations. Computational analyses suggested a stable association of ZER with a functionally relevant region of IL-10. Gene Ontology (GO) and pathway enrichment analyses using STRING and KEGG identified IL-10's primary involvement in the JAK-STAT signaling pathway, which regulates immune system homeostasis, inflammation, and cellular life. Zerumbone treatment was associated with reduced IL-10 levels and modulation of downstream signaling-associated markers, including Cyclin D1 and Bcl-xL. Cell-based assays have also corroborated dose-dependent modulation of IL-10 release in HeLa cells. There was a decrease in IL-10 concentration from 70.81 pg/mL at 1 microM to 6.32 pg/mL at 40 microM of ZER. The observed suppression of IL-10 and its target genes suggests that ZER modulates the apoptotic and proliferative signaling pathways, resulting in strong anticancer activity via the IL-10 pathway.",
+    "keywords": [
+      "Cancer",
+      "Docking",
+      "IL-10",
+      "MD Simulation",
+      "Network Pharmacology",
+      "Zerumbone"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Interleukin-10/metabolism",
+      "*Sesquiterpenes/pharmacology",
+      "Female",
+      "Signal Transduction/drug effects",
+      "Molecular Docking Simulation",
+      "Network Pharmacology",
+      "*Uterine Cervical Neoplasms/drug therapy/metabolism",
+      "HeLa Cells",
+      "Molecular Dynamics Simulation",
+      "*STAT Transcription Factors/metabolism",
+      "*Janus Kinases/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Singh, Salam Pradeep",
+        "Nongalleima, Khumukcham",
+        "Chanu, Wahengbam Kabita",
+        "Singh, Ningthoujam Indrajit",
+        "Singh, Thangjam Davis",
+        "Swapana, Ningombam",
+        "Singh, Thiyam Ramsing",
+        "Singh, Chingakham Brajakishor"
+      ],
+      "short_names": [
+        "Singh SP",
+        "Nongalleima K",
+        "Chanu WK",
+        "Singh NI",
+        "Singh TD",
+        "Swapana N",
+        "Singh TR",
+        "Singh CB"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8192-7777"
+      ],
+      "affiliations": [
+        "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India.",
+        "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India.",
+        "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India.",
+        "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India.",
+        "Department of Biotechnology, Manipur University, Canchipur, Manipur, 795003, India.",
+        "Department of Basic Sciences, Manipur Technical University, Takyel, Manipur, 795001, India.",
+        "Department of Molecular Biology and Biotechnology, Tezpur University, Nappam, Tezpur, Assam, 784028, India.",
+        "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India. braja_mu@yahoo.co.in."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Singh, Salam Pradeep",
+        "short_name": "Singh SP",
+        "identifiers": [],
+        "affiliations": [
+          "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India."
+        ]
+      },
+      {
+        "full_name": "Nongalleima, Khumukcham",
+        "short_name": "Nongalleima K",
+        "identifiers": [],
+        "affiliations": [
+          "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India."
+        ]
+      },
+      {
+        "full_name": "Chanu, Wahengbam Kabita",
+        "short_name": "Chanu WK",
+        "identifiers": [],
+        "affiliations": [
+          "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India."
+        ]
+      },
+      {
+        "full_name": "Singh, Ningthoujam Indrajit",
+        "short_name": "Singh NI",
+        "identifiers": [],
+        "affiliations": [
+          "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India."
+        ]
+      },
+      {
+        "full_name": "Singh, Thangjam Davis",
+        "short_name": "Singh TD",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Biotechnology, Manipur University, Canchipur, Manipur, 795003, India."
+        ]
+      },
+      {
+        "full_name": "Swapana, Ningombam",
+        "short_name": "Swapana N",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Basic Sciences, Manipur Technical University, Takyel, Manipur, 795001, India."
+        ]
+      },
+      {
+        "full_name": "Singh, Thiyam Ramsing",
+        "short_name": "Singh TR",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Molecular Biology and Biotechnology, Tezpur University, Nappam, Tezpur, Assam, 784028, India."
+        ]
+      },
+      {
+        "full_name": "Singh, Chingakham Brajakishor",
+        "short_name": "Singh CB",
+        "identifiers": [
+          "0000-0002-8192-7777"
+        ],
+        "affiliations": [
+          "BRIC-Institute of Bioresources and Sustainable Development (IBSD), Takyelpat, Imphal, Manipur, 795001, India. braja_mu@yahoo.co.in."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "BMC complementary medicine and therapies"
+    ],
+    "journal_abbrev": [
+      "BMC Complement Med Ther"
+    ],
+    "pub_date": "2026 Sep 24",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 07:16",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43188135",
+      "40798963",
+      "39776289",
+      "34800646",
+      "42065764",
+      "37575231",
+      "34808299",
+      "38103742",
+      "40865347",
+      "42661803",
+      "40157293",
+      "42421348",
+      "38822913",
+      "33513419",
+      "42011617",
+      "40676786",
+      "40721767",
+      "42083525",
+      "43131841",
+      "38761877",
+      "41135618",
+      "40615101",
+      "41483318",
+      "42607438",
+      "41129534",
+      "42595923",
+      "39955364",
+      "40819186",
+      "43004240",
+      "42020620",
+      "38696100",
+      "22454431",
+      "42864797",
+      "37308611",
+      "39917915",
+      "42333553",
+      "42913962",
+      "40355237",
+      "26396258",
+      "42973309",
+      "42477744",
+      "40239560",
+      "42302946",
+      "41126829",
+      "42008967",
+      "42430944",
+      "38561549",
+      "41127994",
+      "40255473",
+      "42594138",
+      "42259545",
+      "39574470",
+      "38840248",
+      "24072878",
+      "39701786",
+      "42762878",
+      "41963573",
+      "41316260",
+      "43057494",
+      "40105884",
+      "43164922",
+      "42109914",
+      "42455419",
+      "40585331",
+      "39396715",
+      "39488873",
+      "39093467",
+      "40237055",
+      "37833363",
+      "41670692",
+      "37948293",
+      "40452077",
+      "39738201",
+      "40816715",
+      "42854552",
+      "41188309",
+      "25809226",
+      "42295420",
+      "40304331",
+      "41492010",
+      "39180676",
+      "39455095",
+      "42747144",
+      "39992538",
+      "36403742",
+      "40593998",
+      "43098463",
+      "42881383",
+      "39606267",
+      "41330962",
+      "41549146",
+      "40839986",
+      "39221239",
+      "41318403",
+      "41944069",
+      "41155161",
+      "40783635",
+      "40175831",
+      "41955698",
+      "40330488"
+    ],
+    "review": [
+      "43188135",
+      "42747144"
+    ],
+    "pmc": [
+      "13871780"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://bmccomplementmedtherapies.biomedcentral.com/articles/10.1186/s12906-026-05589-8",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43188135/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-CCND1-3",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

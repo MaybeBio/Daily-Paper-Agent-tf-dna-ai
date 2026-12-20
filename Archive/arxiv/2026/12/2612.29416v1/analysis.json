@@ -1,0 +1,24 @@
+{
+  "source": "arxiv",
+  "id": "2612.29416v1",
+  "title": "Executable annotations of SAE features",
+  "authors": "Aditya N. Singh",
+  "journal": "",
+  "published_date": "2026-12-17",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 5,
+  "one_liner_zh": "该文用单调线性阈值函数为SAE特征生成可执行注释，并在蛋白质语言模型上恢复结构基序，虽涉及蛋白质序列表示但非蛋白质-DNA互作体系，方法可迁移至TF-DNA特征分析。",
+  "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+  "abstract_zh": "稀疏自编码器（sparse autoencoder, SAE）特征在实践中通过其描述被使用。尽管特征以$10^{-4}$的流行度触发，LLM描述却在平衡准确率上进行评估。在自然流行度下重新评分时，描述降至0.01-0.05的$F_1$值，并描述了比特征本身流行度高40-200倍的概念。在本工作中，我们展示了标注一个特征等价于在令牌及其上下文的一次热编码上学习一个布尔函数。我们通过使用单调线性阈值函数（monotone linear threshold function, LTF）在（偏移，令牌）字面量上学习该函数，对三个GemmaScope字典的每个特征进行标注，并直接将其作为逐令牌检测器在保留文本上评估。这些标注在领域自身的基准上优于LLM描述，并在自然流行度下得分高出$\\sim$5-24倍。在此规模下评分，字典解析出平衡评估无法区分的层次，且LTF权重直接暴露了多语言概念、样板模板和叠加现象。该方法无需修改即可应用于蛋白质语言模型，从仅序列表示中恢复了已建立的结构基序，如锌指间距、Kelch重复和P-loop基序。在单个四GH200节点上，三个Gemma字典的147k个特征在7小时内完成标注和评估，且流程中无LLM参与。代码和标注可在以下网址获取：https://github.com/ansingh1214/feature-dissection。",
+  "has_fulltext": true,
+  "fulltext_source": "ar5iv",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://arxiv.org/abs/2612.29416v1",
+  "source_url": "https://arxiv.org/abs/2612.29416v1",
+  "paper_page_path": "papers/arxiv/2612.29416v1/index.html"
+}

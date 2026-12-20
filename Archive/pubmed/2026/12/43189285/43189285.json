@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "pmid": "43189285",
+    "doi": "10.3389/fimmu.2026.1983133",
+    "title": "The IRE1-CHOP-BAX axis macrophage fate reprogramming during tuberculosis: from patient transcriptome analysis to host-directed interventions."
+  },
+  "content": {
+    "abstract": "BACKGROUND: Tuberculosis (TB) remains a leading infectious cause of death worldwide, and macrophage apoptosis and its coupling to inflammation are key host responses that determine the outcome of Mycobacterium tuberculosis (M. tuberculosis) infection. Endoplasmic reticulum (ER) stress and the unfolded protein response (UPR) may link infection stress to cell death; however, the clinical transcriptomic features of the IRE1-CHOP-BAX axis in TB patients and its druggability remain unclear. METHODS: This study integrated six layers of evidence: single-cell RNA sequencing (scRNA-seq) of 146,345 cells from healthy controls and patients with drug-sensitive (DS) or drug-resistant (DR) tuberculosis; bulk transcriptomes from two independent TB cohorts; causal discovery based on the PC algorithm; virtual perturbation of a ridge-regularised gene regulatory network; molecular docking; and mechanistic validation in Bacillus Calmette‑Guerin (BCG)-infected THP-1 macrophages at a multiplicity of infection of 10:1. Given the higher biosafety containment requirements for virulent M. tuberculosis, wet-lab experiments used the BCG strain, which requires a lower level of biosafety containment, as a surrogate for mycobacterial infection; this model supports the reproducibility of conserved host responses and is not equivalent to virulent M. tuberculosis infection. RESULTS: Apoptosis module scores were higher in the DR group than in healthy controls (Delta = + 0.031), whereas inflammation scores were only marginally higher in absolute terms (Delta = + 0.004), despite a very small p-value. The single ER stress score was slightly lower in DR; however, dual-arm separation revealed an exhausted adaptive arm and an activated apoptotic arm. Both bulk cohorts supported upregulation of DDIT3 (CHOP) and IL1B and downregulation of BCL2. Cell-level causal discovery recovered a DDIT3-->BAX edge, but this edge was lost after within-donor centering. None of the six candidate edges was significant in models with donor as a random effect (DDIT3-->BAX beta = - 0.012, p = 0.77); donor-level pseudobulk nevertheless showed strong CHOP-BAX covariation (r = 0.962), and computational knockdown of DDIT3 decreased BAX and increased BCL2. Molecular docking showed that the inositol‑requiring enzyme 1 (IRE1) inhibitor 4mu8C bound the IRE1 kinase domain, with a binding energy of - 5.629 kcal/mol and a hydrogen bond involving Lys907. In the BCG surrogate model, p-IRE1, CHOP, and caspase-3 increased with infection time, whereas both 4mu8C and si-CHOP reduced apoptosis and proinflammatory cytokine levels. CONCLUSION: Patient-derived transcriptomic data support an association between the IRE1-CHOP-BAX axis and the apoptotic and inflammatory states of macrophages in tuberculosis, and experiments in BCG-infected THP-1 macrophages-a surrogate model that is not equivalent to infection with virulent M. tuberculosis or studies involving primary human macrophages-show that both 4mu8C treatment and CHOP knockdown reduce apoptosis and proinflammatory cytokine production. The axis is therefore a candidate host-directed target rather than an established causal driver; validation in virulent M. tuberculosis, primary human macrophages, and clinical samples is required.",
+    "keywords": [
+      "BCG surrogate model",
+      "CHOP",
+      "IRE1",
+      "Mycobacterium tuberculosis",
+      "apoptosis",
+      "endoplasmic reticulum stress",
+      "macrophage",
+      "tuberculosis"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Macrophages/immunology/metabolism/microbiology",
+      "*Transcription Factor CHOP/metabolism/genetics",
+      "*Protein Serine-Threonine Kinases/metabolism/genetics",
+      "*Endoribonucleases/metabolism/genetics",
+      "*bcl-2-Associated X Protein/metabolism/genetics",
+      "*Mycobacterium tuberculosis/immunology",
+      "*Tuberculosis/immunology/genetics/metabolism",
+      "Gene Expression Profiling",
+      "Apoptosis",
+      "Host-Directed Therapy",
+      "THP-1 Cells",
+      "Signal Transduction",
+      "Transcriptome",
+      "Host-Pathogen Interactions",
+      "Unfolded Protein Response"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Xia",
+        "Zhang, Zilu",
+        "Xie, Yu",
+        "Luo, Tingting",
+        "Gou, Yuxuan",
+        "Wu, Jiangdong",
+        "Li, Qifeng"
+      ],
+      "short_names": [
+        "Zhang X",
+        "Zhang Z",
+        "Xie Y",
+        "Luo T",
+        "Gou Y",
+        "Wu J",
+        "Li Q"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Key Laboratory of Xinjiang Endemic Ethnic Diseases Cooperated by Education Ministry with Xinjiang Province, Shihezi University, Shihezi, China.",
+        "Key Laboratory of Xinjiang Endemic Ethnic Diseases Cooperated by Education Ministry with Xinjiang Province, Shihezi University, Shihezi, China.",
+        "Key Laboratory of Xinjiang Endemic Ethnic Diseases Cooperated by Education Ministry with Xinjiang Province, Shihezi University, Shihezi, China.",
+        "Xinjiang Second Medical College, Karamay, Xinjiang, China.",
+        "Xinjiang Second Medical College, Karamay, Xinjiang, China.",
+        "Key Laboratory of Xinjiang Endemic Ethnic Diseases Cooperated by Education Ministry with Xinjiang Province, Shihezi University, Shihezi, China.",
+        "Xinjiang Second Medical College, Karamay, Xinjiang, China.",
+        "Xinjiang Hospital of Beijing Children's Hospital, Children's Hospital of Xinjiang Uygur Autonomous Region, The Seventh People's Hospital of Xinjiang Uygur Autonomous Region, Urumqi, Xinjiang, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Xia",
+        "short_name": "Zhang X",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Xinjiang Endemic Ethnic Diseases Cooperated by Education Ministry with Xinjiang Province, Shihezi University, Shihezi, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Zilu",
+        "short_name": "Zhang Z",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Xinjiang Endemic Ethnic Diseases Cooperated by Education Ministry with Xinjiang Province, Shihezi University, Shihezi, China."
+        ]
+      },
+      {
+        "full_name": "Xie, Yu",
+        "short_name": "Xie Y",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Xinjiang Endemic Ethnic Diseases Cooperated by Education Ministry with Xinjiang Province, Shihezi University, Shihezi, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Tingting",
+        "short_name": "Luo T",
+        "identifiers": [],
+        "affiliations": [
+          "Xinjiang Second Medical College, Karamay, Xinjiang, China."
+        ]
+      },
+      {
+        "full_name": "Gou, Yuxuan",
+        "short_name": "Gou Y",
+        "identifiers": [],
+        "affiliations": [
+          "Xinjiang Second Medical College, Karamay, Xinjiang, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Jiangdong",
+        "short_name": "Wu J",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Xinjiang Endemic Ethnic Diseases Cooperated by Education Ministry with Xinjiang Province, Shihezi University, Shihezi, China.",
+          "Xinjiang Second Medical College, Karamay, Xinjiang, China."
+        ]
+      },
+      {
+        "full_name": "Li, Qifeng",
+        "short_name": "Li Q",
+        "identifiers": [],
+        "affiliations": [
+          "Xinjiang Hospital of Beijing Children's Hospital, Children's Hospital of Xinjiang Uygur Autonomous Region, The Seventh People's Hospital of Xinjiang Uygur Autonomous Region, Urumqi, Xinjiang, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in immunology"
+    ],
+    "journal_abbrev": [
+      "Front Immunol"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/15 07:16",
+    "fetched_at": "2026-12-20 09:53:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43189285",
+      "34632719",
+      "20856677",
+      "37739053",
+      "31711362",
+      "39550552",
+      "40020889",
+      "28210980",
+      "42360472",
+      "29921671",
+      "16245793",
+      "36916341",
+      "42469648",
+      "34322125",
+      "38812175",
+      "38387847",
+      "23533616",
+      "33121314",
+      "38492118",
+      "26173697",
+      "32717251",
+      "39062922",
+      "21040358",
+      "33815655",
+      "34276658",
+      "38904207",
+      "31814016",
+      "28018864",
+      "42667409",
+      "26135354",
+      "31573118",
+      "23415873",
+      "42589242",
+      "26980496",
+      "22470469",
+      "30514519",
+      "16645094",
+      "27033209",
+      "31386788",
+      "19140876",
+      "39162523",
+      "31364746",
+      "30717233",
+      "22982536",
+      "38608924",
+      "33373810",
+      "38568823",
+      "38916288",
+      "41871732",
+      "42062868",
+      "25544271",
+      "30176898",
+      "25209804",
+      "42274770",
+      "25633195",
+      "39024987",
+      "42329418",
+      "41163082",
+      "23816533",
+      "42997182",
+      "34454184",
+      "26191230",
+      "38790197",
+      "30118681",
+      "38114149",
+      "40463504",
+      "27173017",
+      "25226532",
+      "40377874",
+      "42633832",
+      "31766455",
+      "33031913",
+      "25232957",
+      "22194844",
+      "27059255",
+      "22543052",
+      "39052059",
+      "29362230",
+      "28586043",
+      "16978419",
+      "25434505",
+      "29121349",
+      "40818176",
+      "40092991",
+      "29946317",
+      "31706299",
+      "27928013",
+      "40205554",
+      "33793349",
+      "41738749",
+      "34476503",
+      "34698990",
+      "31936679",
+      "31869409",
+      "25142592",
+      "41126479",
+      "25516752",
+      "31749592",
+      "41330198",
+      "38110948"
+    ],
+    "review": [
+      "43189285",
+      "26980496"
+    ],
+    "pmc": [
+      "13864497"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43189285/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-DDIT3-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-972",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fimmu.2026.1983133",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,80 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the supplied abstract; no full manuscript, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors report that a combined sequence and structure based SVM filtered screening identified the V177A substitution as the most potentially disruptive variant in the MBD2 methyl CpG binding domain. They generated high confidence structures of wild type and mutant domains and performed small scale normal mode simulations. Ensemble based analyses including RMSD, RMSF, SASA, residue wise SASA, radius of gyration, hydrophobic interaction networks, PCA, and FEL mapping are stated to reveal that V177A erodes hydrophobic core packing, impedes long range stabilization, preserves the overall fold, increases conformational heterogeneity, and alters local rigidity and hydrogen bonding. Docking and electrostatic interface analyses are stated to show loss of favorable charge disposition and realignment of interaction networks. The authors conclude that these changes potentially contribute to epigenetic dysfunction.
+- **Visible evidence base** Abstract text only; no numerical data, methodological details, structural validation metrics, or statistical analyses are provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, simulation parameters, force field and software versions, structure validation statistics, docking protocols, and any quantitative results
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible computational study addressing a clinically relevant question regarding mutation induced dysfunction in MBD2. However, the current evidence base is insufficient to evaluate the technical soundness of the methods or the robustness of the conclusions. Several claims are stated without quantitative support, and the abstract does not provide enough detail to assess whether the simulation protocols were adequate or whether the analyses were interpreted correctly. The study may be of interest to researchers in epigenetic regulation and computational biophysics, but the case is not established from the supplied material.
+- **Who would be interested in the results, and why** Researchers studying epigenetic reader proteins, particularly those investigating MBD family members and their roles in cancer and autoimmune diseases, would be interested. Computational biophysicists working on normal mode analysis and mutation impact prediction may also find the methodological approach relevant. Clinically oriented investigators seeking to link germline or somatic variants in epigenetic regulators to disease phenotypes could use these findings as a hypothesis generating resource.
+- **Major strengths** The study addresses a biologically important question with potential translational relevance. The use of a combined sequence and structure based screening approach to prioritize variants is a reasonable strategy. The integration of multiple conformational descriptors such as RMSD, RMSF, SASA, Rg, PCA, and FEL is comprehensive in scope. The conclusion that the mutation preserves the overall fold while altering dynamics is a nuanced and potentially meaningful distinction.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that a combined screening approach of sequence and structure reliant algorithm based on SVM filtered V177A as the most potentially disruptive variant.
+  - **Evidence pointer** Abstract, methods description; location not provided
+  - **Concern** The abstract does not describe the training data, feature set, validation procedure, or performance metrics of the SVM based classifier. It is unclear how the screening was calibrated, whether the classifier was trained on known pathogenic or destabilizing variants in MBD domains, and what threshold was used to select V177A as the top candidate. Without this information, the claim that V177A is the most potentially disruptive variant cannot be evaluated.
+  - **Why it matters** The entire study is predicated on the selection of V177A as a biologically relevant mutation. If the screening method is not adequately validated or described, the relevance of all subsequent simulation results is undermined.
+  - **Resolution test** Provide details of the SVM training and validation, including dataset composition, feature definitions, cross validation results, and the ranking of all candidate variants. Show that V177A was selected based on predefined and justified criteria.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that a small scale normal mode simulation was carried out to explore mutation induced conformational variability.
+  - **Evidence pointer** Abstract, methods description; location not provided
+  - **Concern** The abstract does not specify the simulation method, the number of modes computed, the force field, the structure preparation protocol, or the equilibration and production conditions. Normal mode analysis is highly sensitive to the input structure and the chosen parameters. The term small scale is ambiguous and does not convey whether the sampling was sufficient to capture biologically relevant motions.
+  - **Why it matters** Without adequate methodological detail, the conformational dynamics results cannot be reproduced or assessed for convergence and accuracy. The conclusions regarding increased heterogeneity and altered rigidity depend entirely on the validity of the simulation setup.
+  - **Resolution test** Provide a complete description of the simulation protocol, including software, force field, structure minimization, mode calculation, and any validation against experimental data or known functional motions.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence quality
+  - **Claim pointer** The authors claim that V177A substitution erodes hydrophobic core packing and impedes long range stabilization while preserving the overall fold, and that increased conformational heterogeneity is revealed by elevated and fluctuating Rg and SASA values and an undulating free energy landscape.
+  - **Evidence pointer** Abstract, results description; location not provided
+  - **Concern** No quantitative values are provided for any of the reported descriptors. There are no RMSD, RMSF, SASA, Rg, or FEL data shown. The terms elevated, fluctuating, and undulating are subjective and cannot be assessed without numerical context or statistical comparison between wild type and mutant.
+  - **Why it matters** The central conclusions of the study rest on comparative differences between the two systems. Without quantitative data and appropriate statistical testing, it is impossible to determine whether the observed differences are meaningful or within the range of simulation noise.
+  - **Resolution test** Provide figures and tables with numerical values for all descriptors, including means, standard deviations, and statistical significance tests where applicable. Show representative FEL plots and comparative distributions for wild type and mutant.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that docking and electrostatic interface analyses further explain loss of favorable charge disposition and realignment of interaction networks.
+  - **Evidence pointer** Abstract, results description; location not provided
+  - **Concern** The docking protocol is not described, including the target structure, the DNA construct, the search algorithm, the scoring function, or the criteria for selecting poses. Electrostatic calculations are mentioned but no method is given. The claim of loss of favorable charge disposition is not supported by any quantitative electrostatic potential maps or interaction energy values.
+  - **Why it matters** The functional interpretation of the mutation depends on the predicted impact on DNA binding. If the docking and electrostatic analyses are not rigorously performed and described, the conclusion that the mutation impairs optimal DNA binding geometry is not established.
+  - **Resolution test** Provide a detailed description of the docking and electrostatic methods, including software, parameters, and validation. Show interaction energy values, contact maps, and electrostatic potential comparisons between wild type and mutant.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Abstract language
+  - **Evidence pointer** Abstract, overall text; location not provided
+  - **Issue** The abstract uses dense and somewhat imprecise phrasing, such as erodes hydrophobic core packing and undulating free energy landscape, which may obscure the scientific content for nonspecialist readers.
+  - **Required correction** Revise the abstract to use more precise and accessible language, and define technical terms such as FEL and SASA upon first use.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract scope
+  - **Evidence pointer** Abstract, conclusion; location not provided
+  - **Issue** The abstract states that these changes potentially contribute to epigenetic dysfunction but does not provide a mechanistic link between the observed conformational changes and specific functional outcomes in cellular or organismal contexts.
+  - **Required correction** Add a brief statement connecting the predicted structural and dynamic changes to known MBD2 functions, such as NuRD recruitment or methylation site recognition, to strengthen the biological relevance.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Methods reporting
+  - **Evidence pointer** Abstract, methods description; location not provided
+  - **Issue** The abstract does not mention the software or version used for structure generation, simulation, or analysis, which limits reproducibility.
+  - **Required correction** Include software names and versions in the full manuscript and, if possible, a brief mention in the abstract or methods summary.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3, R1-M4
+- **Assessment against Nature-style criteria** Originality: The question of how a specific MBD2 variant affects conformational dynamics is not entirely novel, but the specific focus on V177A and the integrative approach may offer some new insight. Scientific importance: The topic is relevant to epigenetic regulation and disease, but the abstract does not establish a clear advance over existing knowledge. Interdisciplinary readership: The work may appeal to computational biologists and epigeneticists, but the abstract is too technical and lacks context for a broader audience. Technical soundness: Not assessable from the abstract alone; the methods are insufficiently described and no quantitative results are provided. Readability for nonspecialists: The abstract is dense and uses jargon without definition, limiting accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a potentially interesting study, but the lack of methodological detail and quantitative results prevents any assessment of technical validity or scientific impact. A full manuscript with complete methods, results, and validation would be required to evaluate the claims.
+
+## Risk / unsupported claims
+- The claim that V177A is the most potentially disruptive variant is unsupported without details of the SVM screening and validation.
+- The claim that the mutation erodes hydrophobic core packing and impedes long range stabilization is unsupported without quantitative structural or energetic data.
+- The claim of increased conformational heterogeneity is unsupported without numerical Rg, SASA, or FEL data.
+- The claim that the mutation impairs optimal DNA binding geometry is unsupported without docking and electrostatic results.
+- The claim that these changes potentially contribute to epigenetic dysfunction is speculative and not directly supported by the simulation data.

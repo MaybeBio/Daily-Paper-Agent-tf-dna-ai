@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43193482",
+  "title": "Genomic language models decode bidirectional promoter activity and reveal conserved regulatory patterns across plant species.",
+  "authors": "Gao, Shang; Yu, Tingxi; Wu, Jinran; Chen, Shoukun; Farooq, Muhammad Amjad; Gebrewahid, Takele W; Geng, Jiahui; Jiang, Yuanyuan; Huang, Zhangping; Wang, Jiankang; McLachlan, Geoffrey J; Li, Huihui",
+  "journal": "Nature communications",
+  "published_date": "2026-12-16",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 6,
+  "one_liner_zh": "该文用基因组语言模型Evo2预测植物双向启动子活性并解析序列调控规律，虽涉及转录因子结合位点与调控模式，但核心是启动子活性预测而非TF-DNA结合机制建模，方法可迁移至TF-DNA研究。",
+  "abstract": "Bidirectional promoters (BDPs), intergenic regions that coordinate transcription of oppositely oriented genes, pervade eukaryotic genomes, yet sequence signatures remain poorly defined. Existing approaches to BDP identification rely on distance thresholds and cannot infer activity from DNA. Here, we use Evo2, a genomic language model, to predict BDP activity and uncover sequence-encoded regulatory principles across four plant species (Arabidopsis, maize, rice, and wheat). We stratify BDPs by co-expression strength and compare Evo2-derived embeddings against k-mer profiles, transcription factor binding site matrices, and convolutional neural networks trained on sequence. Evo2 embeddings outperform all baselines, demonstrating that genomic language models capture regulatory information underlying BDP activity. Models trained on one or multiple species transfer to held-out species, and in planta validation in Spartina alterniflora confirms predicted high-activity BDPs. Sparse autoencoder analysis links Evo2 embeddings to nucleosome positioning and species-specific transcription factor landscapes, providing insight into sequence determinants underlying BDP activity . This work establishes how genomic language models can extract bidirectional promoter logic from sequence and identify conserved regulatory rules across plants.",
+  "abstract_zh": "双向启动子（BDPs）是协调相反方向基因转录的基因间区域，普遍存在于真核基因组中，但其序列特征仍缺乏明确定义。现有的BDP识别方法依赖于距离阈值，无法从DNA推断其活性。在此，我们使用基因组语言模型Evo2来预测BDP活性，并揭示四种植物物种（拟南芥、玉米、水稻和小麦）中序列编码的调控原理。我们根据共表达强度对BDPs进行分层，并将Evo2衍生的嵌入与k-mer谱、转录因子结合位点矩阵以及基于序列训练的卷积神经网络进行比较。Evo2嵌入在所有基线方法中表现最优，表明基因组语言模型能够捕获BDP活性背后的调控信息。在单一或多个物种上训练的模型可迁移至未见的物种，且在互花米草（Spartina alterniflora）中的植物体内验证确认了预测的高活性BDPs。稀疏自编码器分析将Evo2嵌入与核小体定位及物种特异性转录因子景观联系起来，为BDP活性背后的序列决定因素提供了见解。本研究确立了基因组语言模型如何从序列中提取双向启动子逻辑，并识别植物间保守的调控规则。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193482/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43193482/",
+  "paper_page_path": "papers/pubmed/43193482/index.html"
+}
